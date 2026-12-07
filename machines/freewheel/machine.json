@@ -1,0 +1,2891 @@
+{
+  "rung": 60,
+  "id": "60-freewheel",
+  "title": "Roller freewheel",
+  "slug": "freewheel",
+  "description": "A printed roller freewheel: an outer ring, an inner hub with ramps, and six bought steel rollers, each pushed up its ramp by a bought spring.",
+  "axis": "drive one way, coast the other, no backlash to speak of",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "base",
+      "folder": "freewheel-base-d70",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/freewheel-base-d70/freewheel-base-d70.glb"
+    },
+    {
+      "name": "ring",
+      "folder": "freewheel-ring-d60",
+      "place": {
+        "translate": [
+          0,
+          0,
+          4.3
+        ]
+      },
+      "glb": "../../parts/freewheel-ring-d60/freewheel-ring-d60.glb"
+    },
+    {
+      "name": "hub",
+      "folder": "freewheel-hub-6r-d49",
+      "place": {
+        "translate": [
+          0,
+          0,
+          5
+        ]
+      },
+      "glb": "../../parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.glb"
+    },
+    {
+      "name": "cap",
+      "folder": "freewheel-cap-d49-bar",
+      "place": {
+        "translate": [
+          0,
+          0,
+          19.1
+        ]
+      },
+      "glb": "../../parts/freewheel-cap-d49-bar/freewheel-cap-d49-bar.glb"
+    },
+    {
+      "name": "roller-1",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          22.45,
+          0,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-2",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          11.225,
+          19.4423,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-3",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          -11.225,
+          19.4423,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-4",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          -22.45,
+          0,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-5",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          -11.225,
+          -19.4423,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-6",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          11.225,
+          -19.4423,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 84,
+    "total": 84,
+    "at": "2026-12-07T15:52:44.518Z",
+    "checks": [
+      {
+        "label": "contact solver placed every follower of engage",
+        "pass": true,
+        "measured": "6 follower(s), 6 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "roll-1 goes where its designed table says along engage (±0.05)",
+        "pass": true,
+        "measured": "all 6 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "roll-2 goes where its designed table says along engage (±0.05)",
+        "pass": true,
+        "measured": "all 6 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "roll-3 goes where its designed table says along engage (±0.05)",
+        "pass": true,
+        "measured": "all 6 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "roll-4 goes where its designed table says along engage (±0.05)",
+        "pass": true,
+        "measured": "all 6 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "roll-5 goes where its designed table says along engage (±0.05)",
+        "pass": true,
+        "measured": "all 6 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "roll-6 goes where its designed table says along engage (±0.05)",
+        "pass": true,
+        "measured": "all 6 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "roller-1 and ring never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-1 keeps a 0.05 mm gap to ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-1 and hub never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-1 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-1 and cap never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-1 keeps a 0.3 mm gap to cap where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "roller-1 and ring never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-1 keeps a 0.3 mm gap to ring where they touch (±0.03)",
+        "pass": true,
+        "measured": "18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "roller-1 and hub never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-1 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 2:0.05 4:0.05 6:0.05 8:0.05 10:0.05 12:0.05 14:0.05 16:0.05 18:0.05 20:0.05 22:0.05 24:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-2 and ring never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-2 keeps a 0.05 mm gap to ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-2 and hub never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-2 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-2 and cap never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-2 keeps a 0.3 mm gap to cap where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "roller-2 and ring never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-2 keeps a 0.3 mm gap to ring where they touch (±0.03)",
+        "pass": true,
+        "measured": "18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "roller-2 and hub never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-2 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 2:0.05 4:0.05 6:0.05 8:0.05 10:0.05 12:0.05 14:0.05 16:0.05 18:0.05 20:0.05 22:0.05 24:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-3 and ring never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-3 keeps a 0.05 mm gap to ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-3 and hub never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-3 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-3 and cap never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-3 keeps a 0.3 mm gap to cap where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "roller-3 and ring never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-3 keeps a 0.3 mm gap to ring where they touch (±0.03)",
+        "pass": true,
+        "measured": "18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "roller-3 and hub never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-3 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 2:0.05 4:0.05 6:0.05 8:0.05 10:0.05 12:0.05 14:0.05 16:0.05 18:0.05 20:0.05 22:0.05 24:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-4 and ring never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-4 keeps a 0.05 mm gap to ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-4 and hub never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-4 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-4 and cap never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-4 keeps a 0.3 mm gap to cap where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "roller-4 and ring never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-4 keeps a 0.3 mm gap to ring where they touch (±0.03)",
+        "pass": true,
+        "measured": "18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "roller-4 and hub never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-4 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 2:0.05 4:0.05 6:0.05 8:0.05 10:0.05 12:0.05 14:0.05 16:0.05 18:0.05 20:0.05 22:0.05 24:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-5 and ring never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-5 keeps a 0.05 mm gap to ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-5 and hub never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-5 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-5 and cap never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-5 keeps a 0.3 mm gap to cap where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "roller-5 and ring never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-5 keeps a 0.3 mm gap to ring where they touch (±0.03)",
+        "pass": true,
+        "measured": "18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "roller-5 and hub never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-5 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 2:0.05 4:0.05 6:0.05 8:0.05 10:0.05 12:0.05 14:0.05 16:0.05 18:0.05 20:0.05 22:0.05 24:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-6 and ring never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-6 keeps a 0.05 mm gap to ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-6 and hub never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-6 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 1:0.05 2:0.05 3:0.05 4:0.05 5:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "roller-6 and cap never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-6 keeps a 0.3 mm gap to cap where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "roller-6 and ring never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-6 keeps a 0.3 mm gap to ring where they touch (±0.03)",
+        "pass": true,
+        "measured": "18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "roller-6 and hub never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "roller-6 keeps a 0.05 mm gap to hub where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.05 2:0.05 4:0.05 6:0.05 8:0.05 10:0.05 12:0.05 14:0.05 16:0.05 18:0.05 20:0.05 22:0.05 24:0.05",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "hub and ring never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "hub keeps a 0.5 mm gap to ring where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 1:0.5 2:0.5 3:0.5 4:0.5 5:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cap and ring never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cap keeps a 0.5 mm gap to ring where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 1:0.5 2:0.5 3:0.5 4:0.5 5:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "hub and base never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "hub keeps a 0.3 mm gap to base where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "ring and base never overlap along engage",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "ring keeps a 0.3 mm gap to base where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "hub and ring never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "hub keeps a 0.5 mm gap to ring where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 4:0.5 8:0.5 12:0.5 16:0.5 20:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cap and ring never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cap keeps a 0.5 mm gap to ring where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 4:0.5 8:0.5 12:0.5 16:0.5 20:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "hub and base never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "hub keeps a 0.3 mm gap to base where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 4:0.3 8:0.3 12:0.3 16:0.3 20:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "ring and base never overlap along free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "ring keeps a 0.3 mm gap to base where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 4:0.3 8:0.3 12:0.3 16:0.3 20:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": {
+    "pass": true,
+    "passed": 72,
+    "total": 72,
+    "at": "2026-12-07T16:17:21.254Z",
+    "checks": [
+      {
+        "label": "Godot ran every scenario",
+        "pass": true,
+        "measured": {
+          "scenarios": 3,
+          "errors": [],
+          "exitCode": 0,
+          "ticks": 15360
+        },
+        "expected": 3
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact race-1 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.055 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact race-2 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.056 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact race-3 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.056 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact race-4 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.055 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact race-5 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.055 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact race-6 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.056 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact stop-1 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact stop-2 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact stop-3 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact stop-4 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact stop-5 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: contact stop-6 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 19800 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint cap-screwed held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint hub held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint ring held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint roll-1 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint roll-2 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint roll-3 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint roll-4 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint roll-5 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: joint roll-6 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "takes 300 N·mm within 1°: ring stays between -1 and 0.1",
+        "pass": true,
+        "measured": {
+          "min": -0.65,
+          "max": 0
+        },
+        "expected": [
+          -1,
+          0.1
+        ]
+      },
+      {
+        "label": "takes 300 N·mm within 1°: hub stays between -0.5 and 0.05",
+        "pass": true,
+        "measured": {
+          "min": 0,
+          "max": 0
+        },
+        "expected": [
+          -0.5,
+          0.05
+        ]
+      },
+      {
+        "label": "drives against 300 N·mm: contact race-1 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.073 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact race-2 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.074 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact race-3 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.074 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact race-4 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.073 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact race-5 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.074 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact race-6 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.074 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact stop-1 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact stop-2 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact stop-3 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact stop-4 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact stop-5 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: contact stop-6 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 23220 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint cap-screwed held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint hub held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint ring held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint roll-1 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint roll-2 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint roll-3 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint roll-4 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint roll-5 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: joint roll-6 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "drives against 300 N·mm: hub stays between -0.5 and 492",
+        "pass": true,
+        "measured": {
+          "min": 0,
+          "max": 489.15
+        },
+        "expected": [
+          -0.5,
+          492
+        ]
+      },
+      {
+        "label": "drives against 300 N·mm: hub reaches 480 by 0.5 s",
+        "pass": true,
+        "measured": {
+          "at": 0.5,
+          "value": 489.15
+        },
+        "expected": 480
+      },
+      {
+        "label": "drives against 300 N·mm: ring reaches 480 by 0.5 s",
+        "pass": true,
+        "measured": {
+          "at": 0.5,
+          "value": 488.44
+        },
+        "expected": 480
+      },
+      {
+        "label": "coasts on past the stopped hub: contact race-1 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.007 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact race-2 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.007 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact race-3 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.007 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact race-4 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.011 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact race-5 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.007 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact race-6 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.007 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact stop-1 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact stop-2 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact stop-3 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact stop-4 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact stop-5 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: contact stop-6 sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint cap-screwed held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint hub held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint ring held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint roll-1 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint roll-2 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint roll-3 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint roll-4 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint roll-5 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: joint roll-6 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "coasts on past the stopped hub: hub stays between -0.5 and 0.5",
+        "pass": true,
+        "measured": {
+          "min": 0,
+          "max": 0
+        },
+        "expected": [
+          -0.5,
+          0.5
+        ]
+      },
+      {
+        "label": "coasts on past the stopped hub: ring reaches 100 by 0.3 s",
+        "pass": true,
+        "measured": {
+          "at": 0.0667,
+          "value": 101.44
+        },
+        "expected": 100
+      },
+      {
+        "label": "coasts on past the stopped hub: ring settles at 120 ±36 within 0.25 s",
+        "pass": true,
+        "measured": {
+          "end": 137.71,
+          "worstAfter": 137.71,
+          "firstOffAt": null
+        },
+        "expected": 120
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "takes 300 N·mm within 1°",
+        "seconds": 0.6,
+        "trace": [
+          {
+            "t": 0,
+            "hub": 0,
+            "ring": 0,
+            "roll-1": 0.27,
+            "roll-2": 0.27,
+            "roll-3": 0.27,
+            "roll-4": 0.27,
+            "roll-5": 0.27,
+            "roll-6": 0.27
+          },
+          {
+            "t": 0.0333,
+            "hub": 0,
+            "ring": -0.03,
+            "roll-1": 0.28,
+            "roll-2": 0.28,
+            "roll-3": 0.28,
+            "roll-4": 0.28,
+            "roll-5": 0.28,
+            "roll-6": 0.28
+          },
+          {
+            "t": 0.0667,
+            "hub": 0,
+            "ring": -0.26,
+            "roll-1": 0.38,
+            "roll-2": 0.38,
+            "roll-3": 0.38,
+            "roll-4": 0.38,
+            "roll-5": 0.38,
+            "roll-6": 0.38
+          },
+          {
+            "t": 0.1,
+            "hub": 0,
+            "ring": -0.42,
+            "roll-1": 0.44,
+            "roll-2": 0.44,
+            "roll-3": 0.44,
+            "roll-4": 0.44,
+            "roll-5": 0.44,
+            "roll-6": 0.44
+          },
+          {
+            "t": 0.1333,
+            "hub": 0,
+            "ring": -0.6,
+            "roll-1": 0.52,
+            "roll-2": 0.52,
+            "roll-3": 0.52,
+            "roll-4": 0.52,
+            "roll-5": 0.52,
+            "roll-6": 0.52
+          },
+          {
+            "t": 0.1667,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.2,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.2333,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.2667,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.3,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.3333,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.3667,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.4,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.4333,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.4667,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.5,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.5333,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.5667,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          },
+          {
+            "t": 0.6,
+            "hub": 0,
+            "ring": -0.65,
+            "roll-1": 0.54,
+            "roll-2": 0.54,
+            "roll-3": 0.54,
+            "roll-4": 0.54,
+            "roll-5": 0.54,
+            "roll-6": 0.54
+          }
+        ]
+      },
+      {
+        "name": "drives against 300 N·mm",
+        "seconds": 0.5,
+        "trace": [
+          {
+            "t": 0,
+            "hub": 0,
+            "ring": 0,
+            "roll-1": 0.27,
+            "roll-2": 0.27,
+            "roll-3": 0.27,
+            "roll-4": 0.27,
+            "roll-5": 0.27,
+            "roll-6": 0.27
+          },
+          {
+            "t": 0.0333,
+            "hub": 29.02,
+            "ring": 28.32,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.0667,
+            "hub": 61.89,
+            "ring": 61.18,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.1,
+            "hub": 94.75,
+            "ring": 94.05,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.1333,
+            "hub": 127.62,
+            "ring": 126.91,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.1667,
+            "hub": 160.49,
+            "ring": 159.78,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.2,
+            "hub": 193.35,
+            "ring": 192.64,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.2333,
+            "hub": 226.22,
+            "ring": 225.51,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.2667,
+            "hub": 259.09,
+            "ring": 258.38,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.3,
+            "hub": 291.95,
+            "ring": 291.24,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.3333,
+            "hub": 324.82,
+            "ring": 324.11,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.3667,
+            "hub": 357.68,
+            "ring": 356.98,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.4,
+            "hub": 390.55,
+            "ring": 389.84,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.4333,
+            "hub": 423.42,
+            "ring": 422.71,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.4667,
+            "hub": 456.28,
+            "ring": 455.58,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          },
+          {
+            "t": 0.5,
+            "hub": 489.15,
+            "ring": 488.44,
+            "roll-1": 0.49,
+            "roll-2": 0.49,
+            "roll-3": 0.49,
+            "roll-4": 0.49,
+            "roll-5": 0.49,
+            "roll-6": 0.49
+          }
+        ]
+      },
+      {
+        "name": "coasts on past the stopped hub",
+        "seconds": 0.3,
+        "trace": [
+          {
+            "t": 0,
+            "hub": 0,
+            "ring": 0,
+            "roll-1": 0.27,
+            "roll-2": 0.27,
+            "roll-3": 0.27,
+            "roll-4": 0.27,
+            "roll-5": 0.27,
+            "roll-6": 0.27
+          },
+          {
+            "t": 0.0333,
+            "hub": 0,
+            "ring": 49.24,
+            "roll-1": 0.28,
+            "roll-2": 0.28,
+            "roll-3": 0.28,
+            "roll-4": 0.17,
+            "roll-5": 0.28,
+            "roll-6": 0.28
+          },
+          {
+            "t": 0.0667,
+            "hub": 0,
+            "ring": 101.44,
+            "roll-1": 0.28,
+            "roll-2": 0.28,
+            "roll-3": 0.28,
+            "roll-4": 0.29,
+            "roll-5": 0.28,
+            "roll-6": 0.28
+          },
+          {
+            "t": 0.1,
+            "hub": 0,
+            "ring": 130.75,
+            "roll-1": 0.28,
+            "roll-2": 0.28,
+            "roll-3": 0.28,
+            "roll-4": 0.28,
+            "roll-5": 0.28,
+            "roll-6": 0.28
+          },
+          {
+            "t": 0.1333,
+            "hub": 0,
+            "ring": 137.71,
+            "roll-1": 0.3,
+            "roll-2": 0.3,
+            "roll-3": 0.3,
+            "roll-4": 0.3,
+            "roll-5": 0.3,
+            "roll-6": 0.3
+          },
+          {
+            "t": 0.1667,
+            "hub": 0,
+            "ring": 137.71,
+            "roll-1": 0.3,
+            "roll-2": 0.3,
+            "roll-3": 0.3,
+            "roll-4": 0.3,
+            "roll-5": 0.3,
+            "roll-6": 0.3
+          },
+          {
+            "t": 0.2,
+            "hub": 0,
+            "ring": 137.71,
+            "roll-1": 0.3,
+            "roll-2": 0.3,
+            "roll-3": 0.3,
+            "roll-4": 0.3,
+            "roll-5": 0.3,
+            "roll-6": 0.3
+          },
+          {
+            "t": 0.2333,
+            "hub": 0,
+            "ring": 137.71,
+            "roll-1": 0.3,
+            "roll-2": 0.3,
+            "roll-3": 0.3,
+            "roll-4": 0.3,
+            "roll-5": 0.3,
+            "roll-6": 0.3
+          },
+          {
+            "t": 0.2667,
+            "hub": 0,
+            "ring": 137.71,
+            "roll-1": 0.3,
+            "roll-2": 0.3,
+            "roll-3": 0.3,
+            "roll-4": 0.3,
+            "roll-5": 0.3,
+            "roll-6": 0.3
+          },
+          {
+            "t": 0.3,
+            "hub": 0,
+            "ring": 137.71,
+            "roll-1": 0.3,
+            "roll-2": 0.3,
+            "roll-3": 0.3,
+            "roll-4": 0.3,
+            "roll-5": 0.3,
+            "roll-6": 0.3
+          }
+        ]
+      }
+    ]
+  },
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "hub",
+      "type": "revolute",
+      "a": {
+        "part": "base",
+        "point": [
+          0,
+          0,
+          5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "hub",
+        "point": [
+          0,
+          0,
+          5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring",
+      "type": "revolute",
+      "a": {
+        "part": "base",
+        "point": [
+          0,
+          0,
+          4.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring",
+        "point": [
+          0,
+          0,
+          4.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cap-screwed",
+      "type": "rigid",
+      "a": {
+        "part": "hub",
+        "point": [
+          0,
+          0,
+          19.1
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cap",
+        "point": [
+          0,
+          0,
+          19.1
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "roll-1",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          22.45,
+          0,
+          12.8
+        ],
+        "z": [
+          0.1736,
+          -0.9848,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-1",
+        "point": [
+          22.45,
+          0,
+          12.8
+        ],
+        "z": [
+          0.1736,
+          -0.9848,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-2",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          11.225,
+          19.4423,
+          12.8
+        ],
+        "z": [
+          0.9397,
+          -0.342,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-2",
+        "point": [
+          11.225,
+          19.4423,
+          12.8
+        ],
+        "z": [
+          0.9397,
+          -0.342,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-3",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          -11.225,
+          19.4423,
+          12.8
+        ],
+        "z": [
+          0.766,
+          0.6428,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-3",
+        "point": [
+          -11.225,
+          19.4423,
+          12.8
+        ],
+        "z": [
+          0.766,
+          0.6428,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-4",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          -22.45,
+          0,
+          12.8
+        ],
+        "z": [
+          -0.1736,
+          0.9848,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-4",
+        "point": [
+          -22.45,
+          0,
+          12.8
+        ],
+        "z": [
+          -0.1736,
+          0.9848,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-5",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          -11.225,
+          -19.4423,
+          12.8
+        ],
+        "z": [
+          -0.9397,
+          0.342,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-5",
+        "point": [
+          -11.225,
+          -19.4423,
+          12.8
+        ],
+        "z": [
+          -0.9397,
+          0.342,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-6",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          11.225,
+          -19.4423,
+          12.8
+        ],
+        "z": [
+          -0.766,
+          -0.6428,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-6",
+        "point": [
+          11.225,
+          -19.4423,
+          12.8
+        ],
+        "z": [
+          -0.766,
+          -0.6428,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "ring",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "ring drops into the base cup"
+    },
+    {
+      "part": "hub",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "hub lowers onto the post, inside the ring; springs go into the six slots"
+    },
+    {
+      "part": "roller-1",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-2",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-3",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-4",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-5",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-6",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "cap",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "cap down onto the hub over the rollers and springs; three M3 screws"
+    }
+  ],
+  "drives": [
+    {
+      "name": "engage",
+      "steps": 5,
+      "keys": [
+        {
+          "joint": "hub",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0.5
+            ]
+          ]
+        },
+        {
+          "joint": "roll-1",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-2",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-3",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-4",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-5",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-6",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "free",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "hub",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -12
+            ]
+          ]
+        },
+        {
+          "joint": "roll-1",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-2",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-3",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-4",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-5",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-6",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

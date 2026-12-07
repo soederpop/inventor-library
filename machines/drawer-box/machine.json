@@ -1,0 +1,881 @@
+{
+  "rung": 3,
+  "id": "03-drawer-box",
+  "title": "Sliding drawer box",
+  "slug": "drawer-box",
+  "description": "A small box with a drawer that slides out.",
+  "axis": "straight-line motion",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "drawer-shell",
+      "folder": "drawer-shell",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/drawer-shell/drawer-shell.glb"
+    },
+    {
+      "name": "drawer-tray",
+      "folder": "drawer-tray",
+      "place": {
+        "translate": [
+          0,
+          48,
+          2.3
+        ]
+      },
+      "glb": "../../parts/drawer-tray/drawer-tray.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 11,
+    "total": 11,
+    "at": "2026-12-05T04:00:01.591Z",
+    "checks": [
+      {
+        "label": "travel: reaches its stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 0,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "travel: blocked 1° past the stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -1,
+          "overlap": 256.36,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "travel: reaches its stop at 70 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 70,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "travel: blocked 1° past the stop at 70 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 71,
+          "overlap": 20,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "travel: moves freely 0.5 to 69.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "travel: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "5:0.300 10:0.300 15:0.300 20:0.300 25:0.300 30:0.300 35:0.300 40:0.300 45:0.300 50:0.300 55:0.300 60:0.300 65:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "travel: motion study checked the whole range -3 to 73",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to 73"
+      },
+      {
+        "label": "travel: blocked at -3 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -3,
+            -1
+          ],
+          [
+            71,
+            73
+          ]
+        ],
+        "expected": "collision at -3"
+      },
+      {
+        "label": "travel: blocked at 73 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -3,
+            -1
+          ],
+          [
+            71,
+            73
+          ]
+        ],
+        "expected": "collision at 73"
+      },
+      {
+        "label": "travel: no collision inside 0 to 70 (motion study)",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": {
+    "pass": true,
+    "passed": 11,
+    "total": 11,
+    "at": "2026-12-06T06:11:30.714Z",
+    "checks": [
+      {
+        "label": "Godot ran every scenario",
+        "pass": true,
+        "measured": {
+          "scenarios": 4,
+          "errors": [],
+          "exitCode": 0,
+          "ticks": 480
+        },
+        "expected": 4
+      },
+      {
+        "label": "a 0.4 N pull opens it to the stop: joint travel held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "a 0.4 N pull opens it to the stop: travel reaches 70 by 0.6 s",
+        "pass": true,
+        "measured": {
+          "at": 0.2333,
+          "value": 69.19
+        },
+        "expected": 70
+      },
+      {
+        "label": "a 0.4 N pull opens it to the stop: travel stays between -0.5 and 70.5",
+        "pass": true,
+        "measured": {
+          "min": 0,
+          "max": 70
+        },
+        "expected": [
+          -0.5,
+          70.5
+        ]
+      },
+      {
+        "label": "a 0.4 N push shuts it: joint travel held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "a 0.4 N push shuts it: travel reaches 0 by 0.6 s",
+        "pass": true,
+        "measured": {
+          "at": 0.2333,
+          "value": 0.81
+        },
+        "expected": 0
+      },
+      {
+        "label": "a 0.4 N push shuts it: travel settles at 0 ±0.5 within 0.8 s",
+        "pass": true,
+        "measured": {
+          "end": 0,
+          "worstAfter": 0,
+          "firstOffAt": null
+        },
+        "expected": 0
+      },
+      {
+        "label": "left half open, friction holds it: joint travel held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "left half open, friction holds it: travel stays between 34.5 and 35.5",
+        "pass": true,
+        "measured": {
+          "min": 35,
+          "max": 35
+        },
+        "expected": [
+          34.5,
+          35.5
+        ]
+      },
+      {
+        "label": "a 0.1 N nudge is below friction: joint travel held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "a 0.1 N nudge is below friction: travel stays between 19.5 and 20.5",
+        "pass": true,
+        "measured": {
+          "min": 20,
+          "max": 20
+        },
+        "expected": [
+          19.5,
+          20.5
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "a 0.4 N pull opens it to the stop",
+        "seconds": 1.2,
+        "trace": [
+          {
+            "t": 0,
+            "travel": 0
+          },
+          {
+            "t": 0.0333,
+            "travel": 2.45
+          },
+          {
+            "t": 0.0667,
+            "travel": 8.67
+          },
+          {
+            "t": 0.1,
+            "travel": 17.64
+          },
+          {
+            "t": 0.1333,
+            "travel": 28.66
+          },
+          {
+            "t": 0.1667,
+            "travel": 41.16
+          },
+          {
+            "t": 0.2,
+            "travel": 54.77
+          },
+          {
+            "t": 0.2333,
+            "travel": 69.19
+          },
+          {
+            "t": 0.2667,
+            "travel": 70
+          },
+          {
+            "t": 0.3,
+            "travel": 70
+          },
+          {
+            "t": 0.3333,
+            "travel": 70
+          },
+          {
+            "t": 0.3667,
+            "travel": 70
+          },
+          {
+            "t": 0.4,
+            "travel": 70
+          },
+          {
+            "t": 0.4333,
+            "travel": 70
+          },
+          {
+            "t": 0.4667,
+            "travel": 70
+          },
+          {
+            "t": 0.5,
+            "travel": 70
+          },
+          {
+            "t": 0.5333,
+            "travel": 70
+          },
+          {
+            "t": 0.5667,
+            "travel": 70
+          },
+          {
+            "t": 0.6,
+            "travel": 70
+          },
+          {
+            "t": 0.6333,
+            "travel": 70
+          },
+          {
+            "t": 0.6667,
+            "travel": 70
+          },
+          {
+            "t": 0.7,
+            "travel": 70
+          },
+          {
+            "t": 0.7333,
+            "travel": 70
+          },
+          {
+            "t": 0.7667,
+            "travel": 70
+          },
+          {
+            "t": 0.8,
+            "travel": 70
+          },
+          {
+            "t": 0.8333,
+            "travel": 70
+          },
+          {
+            "t": 0.8667,
+            "travel": 70
+          },
+          {
+            "t": 0.9,
+            "travel": 70
+          },
+          {
+            "t": 0.9333,
+            "travel": 70
+          },
+          {
+            "t": 0.9667,
+            "travel": 70
+          },
+          {
+            "t": 1,
+            "travel": 70
+          },
+          {
+            "t": 1.0333,
+            "travel": 70
+          },
+          {
+            "t": 1.0667,
+            "travel": 70
+          },
+          {
+            "t": 1.1,
+            "travel": 70
+          },
+          {
+            "t": 1.1333,
+            "travel": 70
+          },
+          {
+            "t": 1.1667,
+            "travel": 70
+          },
+          {
+            "t": 1.2,
+            "travel": 70
+          }
+        ]
+      },
+      {
+        "name": "a 0.4 N push shuts it",
+        "seconds": 1.2,
+        "trace": [
+          {
+            "t": 0,
+            "travel": 70
+          },
+          {
+            "t": 0.0333,
+            "travel": 67.55
+          },
+          {
+            "t": 0.0667,
+            "travel": 61.33
+          },
+          {
+            "t": 0.1,
+            "travel": 52.36
+          },
+          {
+            "t": 0.1333,
+            "travel": 41.34
+          },
+          {
+            "t": 0.1667,
+            "travel": 28.84
+          },
+          {
+            "t": 0.2,
+            "travel": 15.23
+          },
+          {
+            "t": 0.2333,
+            "travel": 0.81
+          },
+          {
+            "t": 0.2667,
+            "travel": 0
+          },
+          {
+            "t": 0.3,
+            "travel": 0
+          },
+          {
+            "t": 0.3333,
+            "travel": 0
+          },
+          {
+            "t": 0.3667,
+            "travel": 0
+          },
+          {
+            "t": 0.4,
+            "travel": 0
+          },
+          {
+            "t": 0.4333,
+            "travel": 0
+          },
+          {
+            "t": 0.4667,
+            "travel": 0
+          },
+          {
+            "t": 0.5,
+            "travel": 0
+          },
+          {
+            "t": 0.5333,
+            "travel": 0
+          },
+          {
+            "t": 0.5667,
+            "travel": 0
+          },
+          {
+            "t": 0.6,
+            "travel": 0
+          },
+          {
+            "t": 0.6333,
+            "travel": 0
+          },
+          {
+            "t": 0.6667,
+            "travel": 0
+          },
+          {
+            "t": 0.7,
+            "travel": 0
+          },
+          {
+            "t": 0.7333,
+            "travel": 0
+          },
+          {
+            "t": 0.7667,
+            "travel": 0
+          },
+          {
+            "t": 0.8,
+            "travel": 0
+          },
+          {
+            "t": 0.8333,
+            "travel": 0
+          },
+          {
+            "t": 0.8667,
+            "travel": 0
+          },
+          {
+            "t": 0.9,
+            "travel": 0
+          },
+          {
+            "t": 0.9333,
+            "travel": 0
+          },
+          {
+            "t": 0.9667,
+            "travel": 0
+          },
+          {
+            "t": 1,
+            "travel": 0
+          },
+          {
+            "t": 1.0333,
+            "travel": 0
+          },
+          {
+            "t": 1.0667,
+            "travel": 0
+          },
+          {
+            "t": 1.1,
+            "travel": 0
+          },
+          {
+            "t": 1.1333,
+            "travel": 0
+          },
+          {
+            "t": 1.1667,
+            "travel": 0
+          },
+          {
+            "t": 1.2,
+            "travel": 0
+          }
+        ]
+      },
+      {
+        "name": "left half open, friction holds it",
+        "seconds": 1,
+        "trace": [
+          {
+            "t": 0,
+            "travel": 35
+          },
+          {
+            "t": 0.0333,
+            "travel": 35
+          },
+          {
+            "t": 0.0667,
+            "travel": 35
+          },
+          {
+            "t": 0.1,
+            "travel": 35
+          },
+          {
+            "t": 0.1333,
+            "travel": 35
+          },
+          {
+            "t": 0.1667,
+            "travel": 35
+          },
+          {
+            "t": 0.2,
+            "travel": 35
+          },
+          {
+            "t": 0.2333,
+            "travel": 35
+          },
+          {
+            "t": 0.2667,
+            "travel": 35
+          },
+          {
+            "t": 0.3,
+            "travel": 35
+          },
+          {
+            "t": 0.3333,
+            "travel": 35
+          },
+          {
+            "t": 0.3667,
+            "travel": 35
+          },
+          {
+            "t": 0.4,
+            "travel": 35
+          },
+          {
+            "t": 0.4333,
+            "travel": 35
+          },
+          {
+            "t": 0.4667,
+            "travel": 35
+          },
+          {
+            "t": 0.5,
+            "travel": 35
+          },
+          {
+            "t": 0.5333,
+            "travel": 35
+          },
+          {
+            "t": 0.5667,
+            "travel": 35
+          },
+          {
+            "t": 0.6,
+            "travel": 35
+          },
+          {
+            "t": 0.6333,
+            "travel": 35
+          },
+          {
+            "t": 0.6667,
+            "travel": 35
+          },
+          {
+            "t": 0.7,
+            "travel": 35
+          },
+          {
+            "t": 0.7333,
+            "travel": 35
+          },
+          {
+            "t": 0.7667,
+            "travel": 35
+          },
+          {
+            "t": 0.8,
+            "travel": 35
+          },
+          {
+            "t": 0.8333,
+            "travel": 35
+          },
+          {
+            "t": 0.8667,
+            "travel": 35
+          },
+          {
+            "t": 0.9,
+            "travel": 35
+          },
+          {
+            "t": 0.9333,
+            "travel": 35
+          },
+          {
+            "t": 0.9667,
+            "travel": 35
+          },
+          {
+            "t": 1,
+            "travel": 35
+          }
+        ]
+      },
+      {
+        "name": "a 0.1 N nudge is below friction",
+        "seconds": 1,
+        "trace": [
+          {
+            "t": 0,
+            "travel": 20
+          },
+          {
+            "t": 0.0333,
+            "travel": 20
+          },
+          {
+            "t": 0.0667,
+            "travel": 20
+          },
+          {
+            "t": 0.1,
+            "travel": 20
+          },
+          {
+            "t": 0.1333,
+            "travel": 20
+          },
+          {
+            "t": 0.1667,
+            "travel": 20
+          },
+          {
+            "t": 0.2,
+            "travel": 20
+          },
+          {
+            "t": 0.2333,
+            "travel": 20
+          },
+          {
+            "t": 0.2667,
+            "travel": 20
+          },
+          {
+            "t": 0.3,
+            "travel": 20
+          },
+          {
+            "t": 0.3333,
+            "travel": 20
+          },
+          {
+            "t": 0.3667,
+            "travel": 20
+          },
+          {
+            "t": 0.4,
+            "travel": 20
+          },
+          {
+            "t": 0.4333,
+            "travel": 20
+          },
+          {
+            "t": 0.4667,
+            "travel": 20
+          },
+          {
+            "t": 0.5,
+            "travel": 20
+          },
+          {
+            "t": 0.5333,
+            "travel": 20
+          },
+          {
+            "t": 0.5667,
+            "travel": 20
+          },
+          {
+            "t": 0.6,
+            "travel": 20
+          },
+          {
+            "t": 0.6333,
+            "travel": 20
+          },
+          {
+            "t": 0.6667,
+            "travel": 20
+          },
+          {
+            "t": 0.7,
+            "travel": 20
+          },
+          {
+            "t": 0.7333,
+            "travel": 20
+          },
+          {
+            "t": 0.7667,
+            "travel": 20
+          },
+          {
+            "t": 0.8,
+            "travel": 20
+          },
+          {
+            "t": 0.8333,
+            "travel": 20
+          },
+          {
+            "t": 0.8667,
+            "travel": 20
+          },
+          {
+            "t": 0.9,
+            "travel": 20
+          },
+          {
+            "t": 0.9333,
+            "travel": 20
+          },
+          {
+            "t": 0.9667,
+            "travel": 20
+          },
+          {
+            "t": 1,
+            "travel": 20
+          }
+        ]
+      }
+    ]
+  },
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "travel",
+      "type": "slider",
+      "a": {
+        "part": "drawer-shell",
+        "point": [
+          0,
+          0,
+          20
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "drawer-tray",
+        "point": [
+          0,
+          0,
+          20
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [],
+  "drives": [],
+  "profiles": [],
+  "limits": [
+    {
+      "joint": "travel",
+      "min": 0,
+      "max": 70,
+      "tolerance": 0.5
+    }
+  ]
+}

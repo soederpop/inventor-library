@@ -1,0 +1,1677 @@
+{
+  "rung": 32,
+  "id": "32-spring-padlock",
+  "title": "Spring padlock",
+  "slug": "spring-padlock",
+  "description": "A printed padlock with no key: a U-shaped shackle that slides in the body, a spring that pushes the shackle up when it is free, and a latch that catches a notch in the shackle when the user pushes it shut.",
+  "axis": "a spring latch that catches on close and holds against a pull",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "padlock-body-64x66",
+      "folder": "padlock-body-64x66",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/padlock-body-64x66/padlock-body-64x66.glb"
+    },
+    {
+      "name": "shackle-u40-s10",
+      "folder": "shackle-u40-s10",
+      "place": {
+        "translate": [
+          0,
+          48,
+          3.3
+        ]
+      },
+      "glb": "../../parts/shackle-u40-s10/shackle-u40-s10.glb"
+    },
+    {
+      "name": "button-latch-bolt-t4",
+      "folder": "button-latch-bolt-t4",
+      "place": {
+        "translate": [
+          -8,
+          36,
+          3.3
+        ]
+      },
+      "glb": "../../parts/button-latch-bolt-t4/button-latch-bolt-t4.glb"
+    },
+    {
+      "name": "padlock-cover-64x66",
+      "folder": "padlock-cover-64x66",
+      "place": {
+        "translate": [
+          0,
+          0,
+          13.6
+        ]
+      },
+      "glb": "../../parts/padlock-cover-64x66/padlock-cover-64x66.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 39,
+    "total": 39,
+    "at": "2026-12-07T00:45:50.023Z",
+    "checks": [
+      {
+        "label": "shackle: reaches its stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 0,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "shackle: blocked 1° past the stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -1,
+          "overlap": 90,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "shackle: reaches its stop at 25 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 25,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "shackle: blocked 1° past the stop at 25 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 26,
+          "overlap": 27,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "latch: reaches its stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 0,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "latch: blocked 1° past the stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -1,
+          "overlap": 59.572,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "latch: reaches its stop at 4 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 4,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "latch: blocked 1° past the stop at 4 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 5,
+          "overlap": 43.9,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "contact solver placed every follower of close",
+        "pass": true,
+        "measured": "1 follower(s), 41 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "latch goes where its designed table says along close (±0.05)",
+        "pass": true,
+        "measured": "all 41 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of ramp",
+        "pass": true,
+        "measured": "1 follower(s), 31 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "latch goes where its designed table says along ramp (±0.05)",
+        "pass": true,
+        "measured": "all 31 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of hold-square",
+        "pass": true,
+        "measured": "1 follower(s), 12 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "shackle goes where its designed table says along hold-square (±0.02)",
+        "pass": true,
+        "measured": "all 12 steps",
+        "expected": "within 0.02"
+      },
+      {
+        "label": "contact solver placed every follower of press",
+        "pass": true,
+        "measured": "1 follower(s), 17 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "shackle goes where its designed table says along press (±0.05)",
+        "pass": true,
+        "measured": "all 17 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "shackle-u40-s10 and button-latch-bolt-t4 never overlap along close",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "shackle-u40-s10 keeps a 0.3 mm gap to button-latch-bolt-t4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "24:0.301 25:0.301 26:0.301 27:0.3 28:0.301 29:0.301 30:0.301 31:0.301 32:0.301 33:0.301 34:0.301 35:0.301 36:0.301 37:0.301 38:0.301 39:0.301",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "shackle-u40-s10 and button-latch-bolt-t4 never overlap along ramp",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "shackle-u40-s10 keeps a 0.3 mm gap to button-latch-bolt-t4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "6:0.301 7:0.301 8:0.301 9:0.3 10:0.301 11:0.301 12:0.301 13:0.301 14:0.3 15:0.301 16:0.301 17:0.301 18:0.301 19:0.3 20:0.301 21:0.301 22:0.301 23:0.301 24:0.3 25:0.301 26:0.301 27:0.301 28:0.301 29:0.301 30:0.301",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "shackle-u40-s10 and button-latch-bolt-t4 never overlap along hold-square",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "shackle-u40-s10 keeps a 0.3 mm gap to button-latch-bolt-t4 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.301 1:0.301 2:0.301 3:0.301 4:0.301 5:0.301 6:0.301 7:0.301 8:0.301 9:0.301 10:0.301 11:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "shackle-u40-s10 and button-latch-bolt-t4 never overlap along press",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "shackle-u40-s10 keeps a 0.3 mm gap to button-latch-bolt-t4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.301 1:0.301 2:0.301 3:0.301 4:0.301 5:0.301 6:0.301 7:0.301 8:0.301 9:0.301 10:0.301 11:0.301 12:0.301 13:0.301 14:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "shackle-u40-s10 and padlock-body-64x66 never overlap along open-free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "shackle-u40-s10 keeps a 0.3 mm gap to padlock-body-64x66 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 4:0.3 8:0.3 12:0.3 16:0.3 20:0.3 24:0.3 28:0.3 32:0.3 36:0.3 40:0.3 44:0.3 48:0.3 52:0.3 56:0.3 60:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "shackle-u40-s10 and button-latch-bolt-t4 never overlap along open-free",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "shackle-u40-s10 keeps a 0.99 mm gap to button-latch-bolt-t4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.99",
+        "expected": "0.99 ± 0.05"
+      },
+      {
+        "label": "motion study close checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 40"
+      },
+      {
+        "label": "no part passes into another along close",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study ramp checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 30"
+      },
+      {
+        "label": "no part passes into another along ramp",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study hold-square checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 11"
+      },
+      {
+        "label": "no part passes into another along hold-square",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study press checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 16"
+      },
+      {
+        "label": "no part passes into another along press",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study open-free checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 61"
+      },
+      {
+        "label": "no part passes into another along open-free",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": {
+    "pass": true,
+    "passed": 22,
+    "total": 22,
+    "at": "2026-12-07T00:45:54.373Z",
+    "checks": [
+      {
+        "label": "Godot ran every scenario",
+        "pass": true,
+        "measured": {
+          "scenarios": 3,
+          "errors": [],
+          "exitCode": 0,
+          "ticks": 20400
+        },
+        "expected": 3
+      },
+      {
+        "label": "pushed shut with 5 N, it latches and stays shut: contact tooth-on-leg sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.023 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "pushed shut with 5 N, it latches and stays shut: joint cover-fixed held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "pushed shut with 5 N, it latches and stays shut: joint latch held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "pushed shut with 5 N, it latches and stays shut: joint shackle held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "pushed shut with 5 N, it latches and stays shut: latch reaches 1 by 0.7 s",
+        "pass": true,
+        "measured": {
+          "at": 0.2167,
+          "value": 1
+        },
+        "expected": 1
+      },
+      {
+        "label": "pushed shut with 5 N, it latches and stays shut: shackle reaches 0 by 0.7 s",
+        "pass": true,
+        "measured": {
+          "at": 0.2667,
+          "value": 0
+        },
+        "expected": 0
+      },
+      {
+        "label": "pushed shut with 5 N, it latches and stays shut: latch settles at 4 ±0.3 within 1 s",
+        "pass": true,
+        "measured": {
+          "end": 4,
+          "worstAfter": 4,
+          "firstOffAt": null
+        },
+        "expected": 4
+      },
+      {
+        "label": "pushed shut with 5 N, it latches and stays shut: shackle settles at 1 ±0.4 within 1.2 s",
+        "pass": true,
+        "measured": {
+          "end": 1,
+          "worstAfter": 1,
+          "firstOffAt": null
+        },
+        "expected": 1
+      },
+      {
+        "label": "pulled with 50 N, it stays shut: contact tooth-on-leg sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.07 mm at 20400 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "pulled with 50 N, it stays shut: joint cover-fixed held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "pulled with 50 N, it stays shut: joint latch held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "pulled with 50 N, it stays shut: joint shackle held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "pulled with 50 N, it stays shut: shackle stays between 0.6 and 1.4",
+        "pass": true,
+        "measured": {
+          "min": 1,
+          "max": 1.07
+        },
+        "expected": [
+          0.6,
+          1.4
+        ]
+      },
+      {
+        "label": "pulled with 50 N, it stays shut: latch stays between 3.7 and 4.3",
+        "pass": true,
+        "measured": {
+          "min": 4,
+          "max": 4
+        },
+        "expected": [
+          3.7,
+          4.3
+        ]
+      },
+      {
+        "label": "button pressed, the spring lifts the shackle fully open: contact tooth-on-leg sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.014 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "button pressed, the spring lifts the shackle fully open: joint cover-fixed held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "button pressed, the spring lifts the shackle fully open: joint latch held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "button pressed, the spring lifts the shackle fully open: joint shackle held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "button pressed, the spring lifts the shackle fully open: latch reaches 0 by 0.4 s",
+        "pass": true,
+        "measured": {
+          "at": 0.0667,
+          "value": 0
+        },
+        "expected": 0
+      },
+      {
+        "label": "button pressed, the spring lifts the shackle fully open: shackle reaches 25 by 1.2 s",
+        "pass": true,
+        "measured": {
+          "at": 0.5,
+          "value": 24.5
+        },
+        "expected": 25
+      },
+      {
+        "label": "button pressed, the spring lifts the shackle fully open: shackle settles at 25 ±0.5 within 1.4 s",
+        "pass": true,
+        "measured": {
+          "end": 25,
+          "worstAfter": 25,
+          "firstOffAt": null
+        },
+        "expected": 25
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "pushed shut with 5 N, it latches and stays shut",
+        "seconds": 1.5,
+        "trace": [
+          {
+            "t": 0,
+            "shackle": 25,
+            "latch": 4
+          },
+          {
+            "t": 0.0333,
+            "shackle": 25,
+            "latch": 4
+          },
+          {
+            "t": 0.0667,
+            "shackle": 25,
+            "latch": 4
+          },
+          {
+            "t": 0.1,
+            "shackle": 25,
+            "latch": 4
+          },
+          {
+            "t": 0.1333,
+            "shackle": 18.59,
+            "latch": 4
+          },
+          {
+            "t": 0.1667,
+            "shackle": 12.65,
+            "latch": 4
+          },
+          {
+            "t": 0.2,
+            "shackle": 8.23,
+            "latch": 2.25
+          },
+          {
+            "t": 0.2333,
+            "shackle": 4.3,
+            "latch": 1
+          },
+          {
+            "t": 0.2667,
+            "shackle": 0,
+            "latch": 2.04
+          },
+          {
+            "t": 0.3,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.3333,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.3667,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.4,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.4333,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.4667,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.5,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.5333,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.5667,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.6,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.6333,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.6667,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.7,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.7333,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.7667,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.8,
+            "shackle": 0,
+            "latch": 4
+          },
+          {
+            "t": 0.8333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.8667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.9,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.9333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.9667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.0333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.0667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.1,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.1333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.1667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.2,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.2333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.2667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.3,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.3333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.3667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.4,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.4333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.4667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.5,
+            "shackle": 1,
+            "latch": 4
+          }
+        ]
+      },
+      {
+        "name": "pulled with 50 N, it stays shut",
+        "seconds": 1.2,
+        "trace": [
+          {
+            "t": 0,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.0333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.0667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.1,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.1333,
+            "shackle": 1.02,
+            "latch": 4
+          },
+          {
+            "t": 0.1667,
+            "shackle": 1.03,
+            "latch": 4
+          },
+          {
+            "t": 0.2,
+            "shackle": 1.03,
+            "latch": 4
+          },
+          {
+            "t": 0.2333,
+            "shackle": 1.04,
+            "latch": 4
+          },
+          {
+            "t": 0.2667,
+            "shackle": 1.05,
+            "latch": 4
+          },
+          {
+            "t": 0.3,
+            "shackle": 1.05,
+            "latch": 4
+          },
+          {
+            "t": 0.3333,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.3667,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.4,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.4333,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.4667,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.5,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.5333,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.5667,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.6,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.6333,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.6667,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.7,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.7333,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.7667,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.8,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.8333,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.8667,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.9,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.9333,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 0.9667,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 1,
+            "shackle": 1.07,
+            "latch": 4
+          },
+          {
+            "t": 1.0333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.0667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.1,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.1333,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.1667,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 1.2,
+            "shackle": 1,
+            "latch": 4
+          }
+        ]
+      },
+      {
+        "name": "button pressed, the spring lifts the shackle fully open",
+        "seconds": 1.8,
+        "trace": [
+          {
+            "t": 0,
+            "shackle": 1,
+            "latch": 4
+          },
+          {
+            "t": 0.0333,
+            "shackle": 1.01,
+            "latch": 4
+          },
+          {
+            "t": 0.0667,
+            "shackle": 1.88,
+            "latch": 0
+          },
+          {
+            "t": 0.1,
+            "shackle": 4.84,
+            "latch": 0
+          },
+          {
+            "t": 0.1333,
+            "shackle": 7.52,
+            "latch": 0
+          },
+          {
+            "t": 0.1667,
+            "shackle": 9.95,
+            "latch": 0
+          },
+          {
+            "t": 0.2,
+            "shackle": 12.14,
+            "latch": 0
+          },
+          {
+            "t": 0.2333,
+            "shackle": 14.12,
+            "latch": 0
+          },
+          {
+            "t": 0.2667,
+            "shackle": 15.92,
+            "latch": 0
+          },
+          {
+            "t": 0.3,
+            "shackle": 17.54,
+            "latch": 0
+          },
+          {
+            "t": 0.3333,
+            "shackle": 19.01,
+            "latch": 0
+          },
+          {
+            "t": 0.3667,
+            "shackle": 20.34,
+            "latch": 0
+          },
+          {
+            "t": 0.4,
+            "shackle": 21.54,
+            "latch": 0
+          },
+          {
+            "t": 0.4333,
+            "shackle": 22.63,
+            "latch": 0
+          },
+          {
+            "t": 0.4667,
+            "shackle": 23.61,
+            "latch": 0
+          },
+          {
+            "t": 0.5,
+            "shackle": 24.5,
+            "latch": 0
+          },
+          {
+            "t": 0.5333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.5667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.6,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.6333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.6667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.7,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.7333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.7667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.8,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.8333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.8667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.9,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.9333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 0.9667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.0333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.0667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.1,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.1333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.1667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.2,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.2333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.2667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.3,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.3333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.3667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.4,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.4333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.4667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.5,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.5333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.5667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.6,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.6333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.6667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.7,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.7333,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.7667,
+            "shackle": 25,
+            "latch": 0
+          },
+          {
+            "t": 1.8,
+            "shackle": 25,
+            "latch": 0
+          }
+        ]
+      }
+    ]
+  },
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "shackle",
+      "type": "slider",
+      "a": {
+        "part": "padlock-body-64x66",
+        "point": [
+          -20,
+          40,
+          8.3
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "shackle-u40-s10",
+        "point": [
+          -20,
+          40,
+          8.3
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "latch",
+      "type": "slider",
+      "a": {
+        "part": "padlock-body-64x66",
+        "point": [
+          10,
+          40,
+          8.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "button-latch-bolt-t4",
+        "point": [
+          10,
+          40,
+          8.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cover-fixed",
+      "type": "rigid",
+      "a": {
+        "part": "padlock-body-64x66",
+        "point": [
+          0,
+          0,
+          13.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "padlock-cover-64x66",
+        "point": [
+          0,
+          0,
+          13.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "shackle-u40-s10",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "shackle, with its spring in the long leg, goes down into the body from the front"
+    },
+    {
+      "part": "button-latch-bolt-t4",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "latch bolt, with its spring, goes down into the body with the button pressed"
+    },
+    {
+      "part": "padlock-cover-64x66",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "cover closes the front; five M3 screws hold it"
+    }
+  ],
+  "drives": [
+    {
+      "name": "close",
+      "steps": 40,
+      "keys": [
+        {
+          "joint": "shackle",
+          "points": [
+            [
+              0,
+              24.7
+            ],
+            [
+              40,
+              0.3
+            ]
+          ]
+        },
+        {
+          "joint": "latch",
+          "follow": {
+            "against": [
+              "shackle-u40-s10"
+            ],
+            "gap": 0.3,
+            "from": 0,
+            "to": 3.7,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              3.7
+            ],
+            [
+              23,
+              3.7
+            ],
+            [
+              24,
+              3.6357
+            ],
+            [
+              25,
+              3.0257
+            ],
+            [
+              26,
+              2.4157
+            ],
+            [
+              27,
+              1.8057
+            ],
+            [
+              28,
+              1.1957
+            ],
+            [
+              29,
+              0.7002
+            ],
+            [
+              30,
+              0.7
+            ],
+            [
+              38,
+              0.7
+            ],
+            [
+              39,
+              0.7138
+            ],
+            [
+              40,
+              3.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ramp",
+      "steps": 30,
+      "keys": [
+        {
+          "joint": "shackle",
+          "points": [
+            [
+              0,
+              11
+            ],
+            [
+              30,
+              6.5
+            ]
+          ]
+        },
+        {
+          "joint": "latch",
+          "follow": {
+            "against": [
+              "shackle-u40-s10"
+            ],
+            "gap": 0.3,
+            "from": 0,
+            "to": 3.7,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              3.7
+            ],
+            [
+              5,
+              3.7
+            ],
+            [
+              6,
+              3.6757
+            ],
+            [
+              25,
+              0.8257
+            ],
+            [
+              26,
+              0.7172
+            ],
+            [
+              27,
+              0.7
+            ],
+            [
+              30,
+              0.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hold-square",
+      "steps": 11,
+      "keys": [
+        {
+          "joint": "latch",
+          "points": [
+            [
+              0,
+              3.7
+            ],
+            [
+              11,
+              1.5
+            ]
+          ]
+        },
+        {
+          "joint": "shackle",
+          "follow": {
+            "against": [
+              "button-latch-bolt-t4"
+            ],
+            "gap": 0.3,
+            "from": 0,
+            "to": 24.7,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              0.7
+            ],
+            [
+              11,
+              0.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "press",
+      "steps": 16,
+      "keys": [
+        {
+          "joint": "latch",
+          "points": [
+            [
+              0,
+              3.6
+            ],
+            [
+              16,
+              0.4
+            ]
+          ]
+        },
+        {
+          "joint": "shackle",
+          "follow": {
+            "against": [
+              "button-latch-bolt-t4"
+            ],
+            "gap": 0.3,
+            "from": 0,
+            "to": 24.7,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              0.7
+            ],
+            [
+              13,
+              0.7
+            ],
+            [
+              14,
+              0.7764
+            ],
+            [
+              15,
+              24.7
+            ],
+            [
+              16,
+              24.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open-free",
+      "steps": 61,
+      "keys": [
+        {
+          "joint": "latch",
+          "points": [
+            [
+              0,
+              0.3
+            ],
+            [
+              61,
+              0.3
+            ]
+          ]
+        },
+        {
+          "joint": "shackle",
+          "points": [
+            [
+              0,
+              0.3
+            ],
+            [
+              61,
+              24.7
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": [
+    {
+      "joint": "shackle",
+      "min": 0,
+      "max": 25,
+      "tolerance": 0.5
+    },
+    {
+      "joint": "latch",
+      "min": 0,
+      "max": 4,
+      "tolerance": 0.5
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "rung": 12,
+  "id": "12-print-in-place-hinge",
+  "title": "Print-in-place hinge",
+  "slug": "print-in-place-hinge",
+  "description": "A three-knuckle hinge that prints as one job, already assembled, with its pin formed in place: nothing is put together after printing.",
+  "axis": "assembled in the print, no assembly step",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "pip-leaf-pins-l40",
+      "folder": "pip-leaf-pins-l40",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/pip-leaf-pins-l40/pip-leaf-pins-l40.glb"
+    },
+    {
+      "name": "pip-leaf-sockets-l40",
+      "folder": "pip-leaf-sockets-l40",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/pip-leaf-sockets-l40/pip-leaf-sockets-l40.glb"
+    },
+    {
+      "name": "slide-check-pins",
+      "folder": "pip-leaf-pins-l40",
+      "place": {
+        "translate": [
+          100,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/pip-leaf-pins-l40/pip-leaf-pins-l40.glb"
+    },
+    {
+      "name": "slide-check-sockets",
+      "folder": "pip-leaf-sockets-l40",
+      "place": {
+        "translate": [
+          100,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/pip-leaf-sockets-l40/pip-leaf-sockets-l40.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 18,
+    "total": 18,
+    "at": "2026-12-05T19:29:11.159Z",
+    "checks": [
+      {
+        "label": "fold: reaches its stop at -4.2 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -4.2,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "fold: blocked 1° past the stop at -4.2 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -5.2,
+          "overlap": 4.017,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "fold: reaches its stop at 180 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 180,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "fold: blocked 1° past the stop at 180 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 181,
+          "overlap": 303.608,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "fold: moves freely 0.5 to 174.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "fold: exact nearest gap 0.4 mm every 5 inside the range",
+        "pass": true,
+        "measured": "5:0.400 10:0.400 15:0.400 20:0.400 25:0.400 30:0.400 35:0.400 40:0.400 45:0.400 50:0.400 55:0.400 60:0.400 65:0.400 70:0.400 75:0.400 80:0.400 85:0.400 90:0.400 95:0.400 100:0.400 105:0.400 110:0.400 115:0.400 120:0.400 125:0.400 130:0.400 135:0.400 140:0.400 145:0.400 150:0.400 155:0.400 160:0.400 165:0.400 170:0.400",
+        "expected": 0.4
+      },
+      {
+        "label": "slide: motion study checked the whole range -2 to 2",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to 2"
+      },
+      {
+        "label": "slide: blocked at -2 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -2,
+            -1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": "collision at -2"
+      },
+      {
+        "label": "slide: blocked at -1 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -2,
+            -1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": "collision at -1"
+      },
+      {
+        "label": "slide: blocked at 1 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -2,
+            -1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": "collision at 1"
+      },
+      {
+        "label": "slide: blocked at 2 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -2,
+            -1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": "collision at 2"
+      },
+      {
+        "label": "pip-leaf-pins-l40 and pip-leaf-sockets-l40 never overlap along fold-angles",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "pip-leaf-pins-l40 keeps a 0.4 mm gap to pip-leaf-sockets-l40 where they touch (±0.01)",
+        "pass": true,
+        "measured": "0:0.4 1:0.4 2:0.4 3:0.4 4:0.4 5:0.4 6:0.4 7:0.4 8:0.4 9:0.4 10:0.4 11:0.4 12:0.4 13:0.4 14:0.4 15:0.4 16:0.4 17:0.4",
+        "expected": "0.4 ± 0.01"
+      },
+      {
+        "label": "slide-check-pins and slide-check-sockets never overlap along slide-play",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-check-pins keeps a 0.4 mm gap to slide-check-sockets where they touch (±0.01)",
+        "pass": true,
+        "measured": "3:0.4",
+        "expected": "0.4 ± 0.01"
+      },
+      {
+        "label": "motion study fold-range checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 179"
+      },
+      {
+        "label": "no part passes into another along fold-range",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "fold",
+      "type": "revolute",
+      "a": {
+        "part": "pip-leaf-pins-l40",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "pip-leaf-sockets-l40",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "slide-check-fixed",
+      "type": "rigid",
+      "a": {
+        "part": "pip-leaf-pins-l40",
+        "point": [
+          100,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "slide-check-pins",
+        "point": [
+          100,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "slide",
+      "type": "slider",
+      "a": {
+        "part": "slide-check-pins",
+        "point": [
+          100,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "slide-check-sockets",
+        "point": [
+          100,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "pip-leaf-sockets-l40",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "note": "nothing to put together: the sockets leaf prints in place, its middle knuckle already around both cone pins"
+    },
+    {
+      "part": "slide-check-pins",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "note": "proof fixture only: a second printed hinge, used to push the sockets leaf along the axis"
+    },
+    {
+      "part": "slide-check-sockets",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "note": "proof fixture only: printed in place with its pins leaf"
+    }
+  ],
+  "drives": [
+    {
+      "name": "fold-angles",
+      "steps": 18,
+      "keys": [
+        {
+          "joint": "fold",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              180
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fold-range",
+      "steps": 179,
+      "keys": [
+        {
+          "joint": "fold",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              179,
+              179
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "slide-play",
+      "steps": 6,
+      "keys": [
+        {
+          "joint": "slide",
+          "points": [
+            [
+              0,
+              -0.3
+            ],
+            [
+              6,
+              0.3
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": [
+    {
+      "joint": "fold",
+      "min": -4.2,
+      "max": 180,
+      "tolerance": 0.5
+    }
+  ]
+}

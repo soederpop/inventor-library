@@ -1,0 +1,5165 @@
+{
+  "rung": 37,
+  "id": "37-push-latch-drawer",
+  "title": "Secret drawer with a push latch",
+  "slug": "push-latch-drawer",
+  "description": "A hidden drawer in a block with no handle and no visible gap.",
+  "axis": "two-state memory in a cam track, push once to lock, push again to open",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "latch-base-120x120",
+      "folder": "latch-base-120x120",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/latch-base-120x120/latch-base-120x120.glb"
+    },
+    {
+      "name": "latch-shell-120x120",
+      "folder": "latch-shell-120x120",
+      "place": {
+        "translate": [
+          0,
+          0,
+          6
+        ]
+      },
+      "glb": "../../parts/latch-shell-120x120/latch-shell-120x120.glb"
+    },
+    {
+      "name": "latch-arm-l40-pin4",
+      "folder": "latch-arm-l40-pin4",
+      "place": {
+        "translate": [
+          0,
+          30,
+          1.8
+        ]
+      },
+      "glb": "../../parts/latch-arm-l40-pin4/latch-arm-l40-pin4.glb"
+    },
+    {
+      "name": "heart-drawer-113",
+      "folder": "heart-drawer-113",
+      "place": {
+        "translate": [
+          0,
+          -60,
+          6.3
+        ]
+      },
+      "glb": "../../parts/heart-drawer-113/heart-drawer-113.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 45,
+    "total": 45,
+    "at": "2026-12-07T08:26:49.449Z",
+    "checks": [
+      {
+        "label": "contact solver placed every follower of stop-out",
+        "pass": true,
+        "measured": "1 follower(s), 2 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "drawer goes where its designed table says along stop-out (±0.05)",
+        "pass": true,
+        "measured": "all 2 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of stop-in",
+        "pass": true,
+        "measured": "1 follower(s), 2 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "drawer goes where its designed table says along stop-in (±0.05)",
+        "pass": true,
+        "measured": "all 2 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along push-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.3 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.305 19:0.3 20:0.299 21:0.301 22:0.3 23:0.301 24:0.3 25:0.301 26:0.299 27:0.3 28:0.3 29:0.3 30:0.3 31:0.299 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.299 38:0.3 39:0.299 40:0.3 41:0.299 42:0.3 43:0.301 44:0.301 45:0.301 46:0.301 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.299 62:0.3 63:0.299 64:0.3 65:0.299 66:0.299 67:0.3 68:0.3 69:0.299 70:0.299",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along release-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.3 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.299 16:0.301 17:0.302 18:0.302 19:0.301 20:0.302 21:0.302 22:0.301 23:0.301 24:0.301 25:0.301 26:0.302 27:0.302 28:0.301 29:0.301 30:0.302 31:0.301 32:0.302 33:0.302 34:0.301 35:0.301 36:0.301 37:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along push-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.3 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.301 12:0.3 13:0.301 14:0.3 15:0.301 16:0.3 17:0.301 18:0.3 19:0.3 20:0.3 21:0.3 22:0.299 23:0.299 24:0.299 25:0.3 26:0.299 27:0.3 28:0.299 29:0.299 30:0.299 31:0.298 32:0.299 33:0.299 34:0.299 35:0.298 36:0.299 37:0.299",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along release-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.3 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.299 14:0.3 15:0.301 16:0.301 17:0.301 18:0.301 19:0.3 20:0.3 21:0.302 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.303 46:0.303 47:0.304 48:0.303 49:0.303 50:0.303 51:0.303 52:0.304 53:0.303 54:0.304 55:0.303 56:0.303 57:0.303 58:0.302 59:0.304 60:0.303 61:0.303 62:0.303 63:0.303 64:0.304 65:0.303 66:0.303 67:0.302 68:0.301 69:0.303 70:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along partial-open",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.3 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.305 10:0.299 11:0.3 12:0.3 13:0.299 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.301 23:0.301 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 34:0.301 35:0.301 36:0.3 37:0.302 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.305 47:0.305 48:0.304 49:0.304 50:0.304 51:0.305 52:0.304 53:0.304 54:0.304 55:0.304 56:0.304 57:0.303 58:0.302 59:0.302 60:0.302 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along partial-latched",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.3 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.301 12:0.3 13:0.301 14:0.301 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.299 21:0.3 22:0.3 23:0.3 24:0.299 25:0.299 39:0.299 40:0.3 41:0.301 42:0.3 43:0.301 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.301 51:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along stem-right-turns-left",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.05 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "20:0.05 21:0.05 22:0.05 23:0.049 24:0.049 25:0.05 26:0.05 27:0.05 28:0.049 29:0.05 30:0.049 31:0.05 32:0.05 33:0.05 34:0.05 35:0.049 36:0.05 37:0.05 38:0.049 39:0.05 40:0.049",
+        "expected": "0.05 ± 0.02"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along reverse-push",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.3 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "latch-arm-l40-pin4 and heart-drawer-113 never overlap along reverse-release",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "latch-arm-l40-pin4 keeps a 0.3 mm gap to heart-drawer-113 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.303 46:0.303 47:0.304 48:0.303 49:0.303 50:0.303 51:0.303 52:0.304 53:0.303 54:0.304 55:0.303 56:0.303 57:0.303 58:0.302 59:0.304 60:0.303 61:0.303 62:0.303 63:0.303 64:0.304 65:0.303 66:0.303 67:0.302 68:0.301 69:0.303 70:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "motion study push-1 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 70"
+      },
+      {
+        "label": "no part passes into another along push-1",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study release-1 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 37"
+      },
+      {
+        "label": "no part passes into another along release-1",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study push-2 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 37"
+      },
+      {
+        "label": "no part passes into another along push-2",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study release-2 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 70"
+      },
+      {
+        "label": "no part passes into another along release-2",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study partial-open checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 65"
+      },
+      {
+        "label": "no part passes into another along partial-open",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study partial-latched checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 51"
+      },
+      {
+        "label": "no part passes into another along partial-latched",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study stem-right-turns-left checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 40"
+      },
+      {
+        "label": "no part passes into another along stem-right-turns-left",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study reverse-push checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 40"
+      },
+      {
+        "label": "no part passes into another along reverse-push",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study reverse-release checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 70"
+      },
+      {
+        "label": "no part passes into another along reverse-release",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study stop-out checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 1"
+      },
+      {
+        "label": "no part passes into another along stop-out",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study stop-in checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 1"
+      },
+      {
+        "label": "no part passes into another along stop-in",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": {
+    "pass": true,
+    "passed": 15,
+    "total": 15,
+    "at": "2026-12-07T08:27:03.479Z",
+    "checks": [
+      {
+        "label": "Godot ran every scenario",
+        "pass": true,
+        "measured": {
+          "scenarios": 2,
+          "errors": [],
+          "exitCode": 0,
+          "ticks": 21060
+        },
+        "expected": 2
+      },
+      {
+        "label": "first push latches: contact pin-in-heart sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.097 mm at 21060 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "first push latches: contact stop-block-in-slot sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.021 mm at 21060 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "first push latches: joint arm held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "first push latches: joint drawer held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "first push latches: joint shell-on-base held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "first push latches: drawer settles at 0 ±0.3 within 0.8 s",
+        "pass": true,
+        "measured": {
+          "end": 0.01,
+          "worstAfter": 0.01,
+          "firstOffAt": null
+        },
+        "expected": 0
+      },
+      {
+        "label": "first push latches: arm settles at 0 ±1 within 0.8 s",
+        "pass": true,
+        "measured": {
+          "end": 0,
+          "worstAfter": 0,
+          "firstOffAt": null
+        },
+        "expected": 0
+      },
+      {
+        "label": "second push opens: contact pin-in-heart sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.084 mm at 18900 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "second push opens: contact stop-block-in-slot sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.033 mm at 18900 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "second push opens: joint arm held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "second push opens: joint drawer held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "second push opens: joint shell-on-base held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "second push opens: drawer settles at 10 ±0.3 within 0.8 s",
+        "pass": true,
+        "measured": {
+          "end": 10,
+          "worstAfter": 10,
+          "firstOffAt": null
+        },
+        "expected": 10
+      },
+      {
+        "label": "second push opens: drawer reaches -3.5 by 0.3 s",
+        "pass": true,
+        "measured": {
+          "at": 0.0333,
+          "value": -3.92
+        },
+        "expected": -3.5
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "first push latches",
+        "seconds": 1.2,
+        "trace": [
+          {
+            "t": 0,
+            "drawer": 10,
+            "arm": -1.15
+          },
+          {
+            "t": 0.0333,
+            "drawer": -2.47,
+            "arm": -9.89
+          },
+          {
+            "t": 0.0667,
+            "drawer": -4,
+            "arm": -4.56
+          },
+          {
+            "t": 0.1,
+            "drawer": -4,
+            "arm": -4.56
+          },
+          {
+            "t": 0.1333,
+            "drawer": -4,
+            "arm": -4.56
+          },
+          {
+            "t": 0.1667,
+            "drawer": -4,
+            "arm": -4.56
+          },
+          {
+            "t": 0.2,
+            "drawer": -4,
+            "arm": -4.56
+          },
+          {
+            "t": 0.2333,
+            "drawer": -4,
+            "arm": -4.56
+          },
+          {
+            "t": 0.2667,
+            "drawer": -4,
+            "arm": -4.56
+          },
+          {
+            "t": 0.3,
+            "drawer": -4,
+            "arm": -4.56
+          },
+          {
+            "t": 0.3333,
+            "drawer": -0.12,
+            "arm": 0
+          },
+          {
+            "t": 0.3667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.4,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.4333,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.4667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.5,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.5333,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.5667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.6,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.6333,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.6667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.7,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.7333,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.7667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.8,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.8333,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.8667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.9,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.9333,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 0.9667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 1,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 1.0333,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 1.0667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 1.1,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 1.1333,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 1.1667,
+            "drawer": 0.01,
+            "arm": 0
+          },
+          {
+            "t": 1.2,
+            "drawer": 0.01,
+            "arm": 0
+          }
+        ]
+      },
+      {
+        "name": "second push opens",
+        "seconds": 1.2,
+        "trace": [
+          {
+            "t": 0,
+            "drawer": 0,
+            "arm": 0
+          },
+          {
+            "t": 0.0333,
+            "drawer": -3.92,
+            "arm": 5.83
+          },
+          {
+            "t": 0.0667,
+            "drawer": -4,
+            "arm": 6.73
+          },
+          {
+            "t": 0.1,
+            "drawer": -4,
+            "arm": 6.73
+          },
+          {
+            "t": 0.1333,
+            "drawer": -4,
+            "arm": 6.73
+          },
+          {
+            "t": 0.1667,
+            "drawer": -4,
+            "arm": 6.73
+          },
+          {
+            "t": 0.2,
+            "drawer": -4,
+            "arm": 6.73
+          },
+          {
+            "t": 0.2333,
+            "drawer": -4,
+            "arm": 6.73
+          },
+          {
+            "t": 0.2667,
+            "drawer": -4,
+            "arm": 6.73
+          },
+          {
+            "t": 0.3,
+            "drawer": -4,
+            "arm": 6.73
+          },
+          {
+            "t": 0.3333,
+            "drawer": 7.18,
+            "arm": 3.41
+          },
+          {
+            "t": 0.3667,
+            "drawer": 9.98,
+            "arm": -1.57
+          },
+          {
+            "t": 0.4,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.4333,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.4667,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.5,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.5333,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.5667,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.6,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.6333,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.6667,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.7,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.7333,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.7667,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.8,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.8333,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.8667,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.9,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.9333,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 0.9667,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 1,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 1.0333,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 1.0667,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 1.1,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 1.1333,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 1.1667,
+            "drawer": 10,
+            "arm": -1.57
+          },
+          {
+            "t": 1.2,
+            "drawer": 10,
+            "arm": -1.57
+          }
+        ]
+      }
+    ]
+  },
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "shell-on-base",
+      "type": "rigid",
+      "a": {
+        "part": "latch-base-120x120",
+        "point": [
+          0,
+          0,
+          6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "latch-shell-120x120",
+        "point": [
+          0,
+          0,
+          6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "drawer",
+      "type": "slider",
+      "a": {
+        "part": "latch-base-120x120",
+        "point": [
+          0,
+          0,
+          30
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "heart-drawer-113",
+        "point": [
+          0,
+          0,
+          30
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "arm",
+      "type": "revolute",
+      "a": {
+        "part": "latch-base-120x120",
+        "point": [
+          0,
+          30,
+          4
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "latch-arm-l40-pin4",
+        "point": [
+          0,
+          30,
+          4
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "latch-arm-l40-pin4",
+      "from": [
+        0,
+        0,
+        25
+      ],
+      "note": "arm drops onto the base post, pin up"
+    },
+    {
+      "part": "heart-drawer-113",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "drawer lowers straight down: lug into the base slot, pin into the notch of the heart; hold the spring into its bore while it goes down"
+    },
+    {
+      "part": "latch-shell-120x120",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "shell lowers over the drawer onto the base"
+    }
+  ],
+  "drives": [
+    {
+      "name": "push-1",
+      "steps": 70,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              9.8
+            ],
+            [
+              2,
+              9.6
+            ],
+            [
+              3,
+              9.4
+            ],
+            [
+              4,
+              9.2
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              8.8
+            ],
+            [
+              7,
+              8.6
+            ],
+            [
+              8,
+              8.4
+            ],
+            [
+              9,
+              8.2
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              11,
+              7.8
+            ],
+            [
+              12,
+              7.6
+            ],
+            [
+              13,
+              7.4
+            ],
+            [
+              14,
+              7.2
+            ],
+            [
+              15,
+              7
+            ],
+            [
+              16,
+              6.8
+            ],
+            [
+              17,
+              6.6
+            ],
+            [
+              18,
+              6.4
+            ],
+            [
+              19,
+              6.2
+            ],
+            [
+              20,
+              6
+            ],
+            [
+              21,
+              5.8
+            ],
+            [
+              22,
+              5.6
+            ],
+            [
+              23,
+              5.4
+            ],
+            [
+              24,
+              5.2
+            ],
+            [
+              25,
+              5
+            ],
+            [
+              26,
+              4.8
+            ],
+            [
+              27,
+              4.6
+            ],
+            [
+              28,
+              4.4
+            ],
+            [
+              29,
+              4.2
+            ],
+            [
+              30,
+              4
+            ],
+            [
+              31,
+              3.8
+            ],
+            [
+              32,
+              3.6
+            ],
+            [
+              33,
+              3.4
+            ],
+            [
+              34,
+              3.2
+            ],
+            [
+              35,
+              3
+            ],
+            [
+              36,
+              2.8
+            ],
+            [
+              37,
+              2.6
+            ],
+            [
+              38,
+              2.4
+            ],
+            [
+              39,
+              2.2
+            ],
+            [
+              40,
+              2
+            ],
+            [
+              41,
+              1.8
+            ],
+            [
+              42,
+              1.6
+            ],
+            [
+              43,
+              1.4
+            ],
+            [
+              44,
+              1.2
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              46,
+              0.8
+            ],
+            [
+              47,
+              0.6
+            ],
+            [
+              48,
+              0.4
+            ],
+            [
+              49,
+              0.2
+            ],
+            [
+              50,
+              0
+            ],
+            [
+              51,
+              -0.2
+            ],
+            [
+              52,
+              -0.4
+            ],
+            [
+              53,
+              -0.6
+            ],
+            [
+              54,
+              -0.8
+            ],
+            [
+              55,
+              -1
+            ],
+            [
+              56,
+              -1.2
+            ],
+            [
+              57,
+              -1.4
+            ],
+            [
+              58,
+              -1.6
+            ],
+            [
+              59,
+              -1.8
+            ],
+            [
+              60,
+              -2
+            ],
+            [
+              61,
+              -2.2
+            ],
+            [
+              62,
+              -2.4
+            ],
+            [
+              63,
+              -2.6
+            ],
+            [
+              64,
+              -2.8
+            ],
+            [
+              65,
+              -3
+            ],
+            [
+              66,
+              -3.2
+            ],
+            [
+              67,
+              -3.4
+            ],
+            [
+              68,
+              -3.6
+            ],
+            [
+              69,
+              -3.8
+            ],
+            [
+              70,
+              -4
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              -1.146
+            ],
+            [
+              1,
+              -1.146
+            ],
+            [
+              2,
+              -1.146
+            ],
+            [
+              3,
+              -1.146
+            ],
+            [
+              4,
+              -1.146
+            ],
+            [
+              5,
+              -1.146
+            ],
+            [
+              6,
+              -1.146
+            ],
+            [
+              7,
+              -1.146
+            ],
+            [
+              8,
+              -1.146
+            ],
+            [
+              9,
+              -1.146
+            ],
+            [
+              10,
+              -1.146
+            ],
+            [
+              11,
+              -1.146
+            ],
+            [
+              12,
+              -1.146
+            ],
+            [
+              13,
+              -1.146
+            ],
+            [
+              14,
+              -1.146
+            ],
+            [
+              15,
+              -1.146
+            ],
+            [
+              16,
+              -1.146
+            ],
+            [
+              17,
+              -1.146
+            ],
+            [
+              18,
+              -1.146
+            ],
+            [
+              19,
+              -1.185
+            ],
+            [
+              20,
+              -1.579
+            ],
+            [
+              21,
+              -1.974
+            ],
+            [
+              22,
+              -2.361
+            ],
+            [
+              23,
+              -2.748
+            ],
+            [
+              24,
+              -3.128
+            ],
+            [
+              25,
+              -3.508
+            ],
+            [
+              26,
+              -3.881
+            ],
+            [
+              27,
+              -4.255
+            ],
+            [
+              28,
+              -4.624
+            ],
+            [
+              29,
+              -4.991
+            ],
+            [
+              30,
+              -5.354
+            ],
+            [
+              31,
+              -5.714
+            ],
+            [
+              32,
+              -6.074
+            ],
+            [
+              33,
+              -6.431
+            ],
+            [
+              34,
+              -6.784
+            ],
+            [
+              35,
+              -7.134
+            ],
+            [
+              36,
+              -7.484
+            ],
+            [
+              37,
+              -7.827
+            ],
+            [
+              38,
+              -8.174
+            ],
+            [
+              39,
+              -8.489
+            ],
+            [
+              40,
+              -8.75
+            ],
+            [
+              41,
+              -8.964
+            ],
+            [
+              42,
+              -9.145
+            ],
+            [
+              43,
+              -9.294
+            ],
+            [
+              44,
+              -9.414
+            ],
+            [
+              45,
+              -9.508
+            ],
+            [
+              46,
+              -9.577
+            ],
+            [
+              47,
+              -9.621
+            ],
+            [
+              48,
+              -9.642
+            ],
+            [
+              49,
+              -9.642
+            ],
+            [
+              50,
+              -9.642
+            ],
+            [
+              51,
+              -9.642
+            ],
+            [
+              52,
+              -9.642
+            ],
+            [
+              53,
+              -9.642
+            ],
+            [
+              54,
+              -9.642
+            ],
+            [
+              55,
+              -9.642
+            ],
+            [
+              56,
+              -9.642
+            ],
+            [
+              57,
+              -9.642
+            ],
+            [
+              58,
+              -9.642
+            ],
+            [
+              59,
+              -9.642
+            ],
+            [
+              60,
+              -9.642
+            ],
+            [
+              61,
+              -9.396
+            ],
+            [
+              62,
+              -8.855
+            ],
+            [
+              63,
+              -8.33
+            ],
+            [
+              64,
+              -7.809
+            ],
+            [
+              65,
+              -7.303
+            ],
+            [
+              66,
+              -6.802
+            ],
+            [
+              67,
+              -6.308
+            ],
+            [
+              68,
+              -5.822
+            ],
+            [
+              69,
+              -5.347
+            ],
+            [
+              70,
+              -4.876
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "release-1",
+      "steps": 37,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              -4
+            ],
+            [
+              1,
+              -3.9
+            ],
+            [
+              2,
+              -3.8
+            ],
+            [
+              3,
+              -3.7
+            ],
+            [
+              4,
+              -3.61
+            ],
+            [
+              5,
+              -3.51
+            ],
+            [
+              6,
+              -3.41
+            ],
+            [
+              7,
+              -3.31
+            ],
+            [
+              8,
+              -3.21
+            ],
+            [
+              9,
+              -3.11
+            ],
+            [
+              10,
+              -3.01
+            ],
+            [
+              11,
+              -2.91
+            ],
+            [
+              12,
+              -2.82
+            ],
+            [
+              13,
+              -2.72
+            ],
+            [
+              14,
+              -2.62
+            ],
+            [
+              15,
+              -2.52
+            ],
+            [
+              16,
+              -2.42
+            ],
+            [
+              17,
+              -2.32
+            ],
+            [
+              18,
+              -2.22
+            ],
+            [
+              19,
+              -2.13
+            ],
+            [
+              20,
+              -2.03
+            ],
+            [
+              21,
+              -1.93
+            ],
+            [
+              22,
+              -1.83
+            ],
+            [
+              23,
+              -1.73
+            ],
+            [
+              24,
+              -1.63
+            ],
+            [
+              25,
+              -1.53
+            ],
+            [
+              26,
+              -1.44
+            ],
+            [
+              27,
+              -1.34
+            ],
+            [
+              28,
+              -1.24
+            ],
+            [
+              29,
+              -1.14
+            ],
+            [
+              30,
+              -1.04
+            ],
+            [
+              31,
+              -0.94
+            ],
+            [
+              32,
+              -0.84
+            ],
+            [
+              33,
+              -0.74
+            ],
+            [
+              34,
+              -0.65
+            ],
+            [
+              35,
+              -0.55
+            ],
+            [
+              36,
+              -0.45
+            ],
+            [
+              37,
+              -0.35
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              -4.876
+            ],
+            [
+              1,
+              -4.876
+            ],
+            [
+              2,
+              -4.876
+            ],
+            [
+              3,
+              -4.876
+            ],
+            [
+              4,
+              -4.876
+            ],
+            [
+              5,
+              -4.876
+            ],
+            [
+              6,
+              -4.876
+            ],
+            [
+              7,
+              -4.876
+            ],
+            [
+              8,
+              -4.876
+            ],
+            [
+              9,
+              -4.876
+            ],
+            [
+              10,
+              -4.876
+            ],
+            [
+              11,
+              -4.876
+            ],
+            [
+              12,
+              -4.876
+            ],
+            [
+              13,
+              -4.876
+            ],
+            [
+              14,
+              -4.876
+            ],
+            [
+              15,
+              -4.876
+            ],
+            [
+              16,
+              -4.808
+            ],
+            [
+              17,
+              -4.581
+            ],
+            [
+              18,
+              -4.362
+            ],
+            [
+              19,
+              -4.165
+            ],
+            [
+              20,
+              -3.942
+            ],
+            [
+              21,
+              -3.72
+            ],
+            [
+              22,
+              -3.497
+            ],
+            [
+              23,
+              -3.271
+            ],
+            [
+              24,
+              -3.045
+            ],
+            [
+              25,
+              -2.816
+            ],
+            [
+              26,
+              -2.608
+            ],
+            [
+              27,
+              -2.378
+            ],
+            [
+              28,
+              -2.146
+            ],
+            [
+              29,
+              -1.913
+            ],
+            [
+              30,
+              -1.676
+            ],
+            [
+              31,
+              -1.44
+            ],
+            [
+              32,
+              -1.2
+            ],
+            [
+              33,
+              -0.96
+            ],
+            [
+              34,
+              -0.745
+            ],
+            [
+              35,
+              -0.501
+            ],
+            [
+              36,
+              -0.254
+            ],
+            [
+              37,
+              -0.007
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "push-2",
+      "steps": 37,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              -0.35
+            ],
+            [
+              1,
+              -0.45
+            ],
+            [
+              2,
+              -0.55
+            ],
+            [
+              3,
+              -0.65
+            ],
+            [
+              4,
+              -0.74
+            ],
+            [
+              5,
+              -0.84
+            ],
+            [
+              6,
+              -0.94
+            ],
+            [
+              7,
+              -1.04
+            ],
+            [
+              8,
+              -1.14
+            ],
+            [
+              9,
+              -1.24
+            ],
+            [
+              10,
+              -1.34
+            ],
+            [
+              11,
+              -1.44
+            ],
+            [
+              12,
+              -1.53
+            ],
+            [
+              13,
+              -1.63
+            ],
+            [
+              14,
+              -1.73
+            ],
+            [
+              15,
+              -1.83
+            ],
+            [
+              16,
+              -1.93
+            ],
+            [
+              17,
+              -2.03
+            ],
+            [
+              18,
+              -2.13
+            ],
+            [
+              19,
+              -2.22
+            ],
+            [
+              20,
+              -2.32
+            ],
+            [
+              21,
+              -2.42
+            ],
+            [
+              22,
+              -2.52
+            ],
+            [
+              23,
+              -2.62
+            ],
+            [
+              24,
+              -2.72
+            ],
+            [
+              25,
+              -2.82
+            ],
+            [
+              26,
+              -2.91
+            ],
+            [
+              27,
+              -3.01
+            ],
+            [
+              28,
+              -3.11
+            ],
+            [
+              29,
+              -3.21
+            ],
+            [
+              30,
+              -3.31
+            ],
+            [
+              31,
+              -3.41
+            ],
+            [
+              32,
+              -3.51
+            ],
+            [
+              33,
+              -3.61
+            ],
+            [
+              34,
+              -3.7
+            ],
+            [
+              35,
+              -3.8
+            ],
+            [
+              36,
+              -3.9
+            ],
+            [
+              37,
+              -4
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              -0.007
+            ],
+            [
+              1,
+              -0.007
+            ],
+            [
+              2,
+              -0.007
+            ],
+            [
+              3,
+              -0.007
+            ],
+            [
+              4,
+              -0.007
+            ],
+            [
+              5,
+              -0.007
+            ],
+            [
+              6,
+              -0.007
+            ],
+            [
+              7,
+              -0.007
+            ],
+            [
+              8,
+              -0.007
+            ],
+            [
+              9,
+              -0.007
+            ],
+            [
+              10,
+              -0.007
+            ],
+            [
+              11,
+              -0.007
+            ],
+            [
+              12,
+              0.147
+            ],
+            [
+              13,
+              0.412
+            ],
+            [
+              14,
+              0.655
+            ],
+            [
+              15,
+              0.899
+            ],
+            [
+              16,
+              1.139
+            ],
+            [
+              17,
+              1.379
+            ],
+            [
+              18,
+              1.615
+            ],
+            [
+              19,
+              1.827
+            ],
+            [
+              20,
+              2.063
+            ],
+            [
+              21,
+              2.296
+            ],
+            [
+              22,
+              2.525
+            ],
+            [
+              23,
+              2.755
+            ],
+            [
+              24,
+              2.984
+            ],
+            [
+              25,
+              3.214
+            ],
+            [
+              26,
+              3.415
+            ],
+            [
+              27,
+              3.641
+            ],
+            [
+              28,
+              3.863
+            ],
+            [
+              29,
+              4.086
+            ],
+            [
+              30,
+              4.305
+            ],
+            [
+              31,
+              4.524
+            ],
+            [
+              32,
+              4.743
+            ],
+            [
+              33,
+              4.962
+            ],
+            [
+              34,
+              5.156
+            ],
+            [
+              35,
+              5.369
+            ],
+            [
+              36,
+              5.584
+            ],
+            [
+              37,
+              5.797
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "release-2",
+      "steps": 70,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              -4
+            ],
+            [
+              1,
+              -3.8
+            ],
+            [
+              2,
+              -3.6
+            ],
+            [
+              3,
+              -3.4
+            ],
+            [
+              4,
+              -3.2
+            ],
+            [
+              5,
+              -3
+            ],
+            [
+              6,
+              -2.8
+            ],
+            [
+              7,
+              -2.6
+            ],
+            [
+              8,
+              -2.4
+            ],
+            [
+              9,
+              -2.2
+            ],
+            [
+              10,
+              -2
+            ],
+            [
+              11,
+              -1.8
+            ],
+            [
+              12,
+              -1.6
+            ],
+            [
+              13,
+              -1.4
+            ],
+            [
+              14,
+              -1.2
+            ],
+            [
+              15,
+              -1
+            ],
+            [
+              16,
+              -0.8
+            ],
+            [
+              17,
+              -0.6
+            ],
+            [
+              18,
+              -0.4
+            ],
+            [
+              19,
+              -0.2
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              21,
+              0.2
+            ],
+            [
+              22,
+              0.4
+            ],
+            [
+              23,
+              0.6
+            ],
+            [
+              24,
+              0.8
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              26,
+              1.2
+            ],
+            [
+              27,
+              1.4
+            ],
+            [
+              28,
+              1.6
+            ],
+            [
+              29,
+              1.8
+            ],
+            [
+              30,
+              2
+            ],
+            [
+              31,
+              2.2
+            ],
+            [
+              32,
+              2.4
+            ],
+            [
+              33,
+              2.6
+            ],
+            [
+              34,
+              2.8
+            ],
+            [
+              35,
+              3
+            ],
+            [
+              36,
+              3.2
+            ],
+            [
+              37,
+              3.4
+            ],
+            [
+              38,
+              3.6
+            ],
+            [
+              39,
+              3.8
+            ],
+            [
+              40,
+              4
+            ],
+            [
+              41,
+              4.2
+            ],
+            [
+              42,
+              4.4
+            ],
+            [
+              43,
+              4.6
+            ],
+            [
+              44,
+              4.8
+            ],
+            [
+              45,
+              5
+            ],
+            [
+              46,
+              5.2
+            ],
+            [
+              47,
+              5.4
+            ],
+            [
+              48,
+              5.6
+            ],
+            [
+              49,
+              5.8
+            ],
+            [
+              50,
+              6
+            ],
+            [
+              51,
+              6.2
+            ],
+            [
+              52,
+              6.4
+            ],
+            [
+              53,
+              6.6
+            ],
+            [
+              54,
+              6.8
+            ],
+            [
+              55,
+              7
+            ],
+            [
+              56,
+              7.2
+            ],
+            [
+              57,
+              7.4
+            ],
+            [
+              58,
+              7.6
+            ],
+            [
+              59,
+              7.8
+            ],
+            [
+              60,
+              8
+            ],
+            [
+              61,
+              8.2
+            ],
+            [
+              62,
+              8.4
+            ],
+            [
+              63,
+              8.6
+            ],
+            [
+              64,
+              8.8
+            ],
+            [
+              65,
+              9
+            ],
+            [
+              66,
+              9.2
+            ],
+            [
+              67,
+              9.4
+            ],
+            [
+              68,
+              9.6
+            ],
+            [
+              69,
+              9.8
+            ],
+            [
+              70,
+              10
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              5.797
+            ],
+            [
+              1,
+              5.797
+            ],
+            [
+              2,
+              5.797
+            ],
+            [
+              3,
+              5.797
+            ],
+            [
+              4,
+              5.797
+            ],
+            [
+              5,
+              5.797
+            ],
+            [
+              6,
+              5.797
+            ],
+            [
+              7,
+              5.797
+            ],
+            [
+              8,
+              5.797
+            ],
+            [
+              9,
+              5.797
+            ],
+            [
+              10,
+              5.797
+            ],
+            [
+              11,
+              5.797
+            ],
+            [
+              12,
+              5.797
+            ],
+            [
+              13,
+              5.797
+            ],
+            [
+              14,
+              6.056
+            ],
+            [
+              15,
+              6.377
+            ],
+            [
+              16,
+              6.618
+            ],
+            [
+              17,
+              6.802
+            ],
+            [
+              18,
+              6.943
+            ],
+            [
+              19,
+              7.047
+            ],
+            [
+              20,
+              7.119
+            ],
+            [
+              21,
+              7.166
+            ],
+            [
+              22,
+              7.181
+            ],
+            [
+              23,
+              7.181
+            ],
+            [
+              24,
+              7.181
+            ],
+            [
+              25,
+              7.181
+            ],
+            [
+              26,
+              7.181
+            ],
+            [
+              27,
+              7.181
+            ],
+            [
+              28,
+              7.181
+            ],
+            [
+              29,
+              7.181
+            ],
+            [
+              30,
+              7.181
+            ],
+            [
+              31,
+              7.181
+            ],
+            [
+              32,
+              7.181
+            ],
+            [
+              33,
+              7.181
+            ],
+            [
+              34,
+              7.181
+            ],
+            [
+              35,
+              7.181
+            ],
+            [
+              36,
+              7.181
+            ],
+            [
+              37,
+              7.181
+            ],
+            [
+              38,
+              7.181
+            ],
+            [
+              39,
+              7.181
+            ],
+            [
+              40,
+              7.181
+            ],
+            [
+              41,
+              7.181
+            ],
+            [
+              42,
+              7.181
+            ],
+            [
+              43,
+              7.181
+            ],
+            [
+              44,
+              7.181
+            ],
+            [
+              45,
+              6.874
+            ],
+            [
+              46,
+              6.521
+            ],
+            [
+              47,
+              6.164
+            ],
+            [
+              48,
+              5.808
+            ],
+            [
+              49,
+              5.448
+            ],
+            [
+              50,
+              5.085
+            ],
+            [
+              51,
+              4.718
+            ],
+            [
+              52,
+              4.348
+            ],
+            [
+              53,
+              3.978
+            ],
+            [
+              54,
+              3.601
+            ],
+            [
+              55,
+              3.225
+            ],
+            [
+              56,
+              2.844
+            ],
+            [
+              57,
+              2.461
+            ],
+            [
+              58,
+              2.074
+            ],
+            [
+              59,
+              1.68
+            ],
+            [
+              60,
+              1.286
+            ],
+            [
+              61,
+              0.888
+            ],
+            [
+              62,
+              0.487
+            ],
+            [
+              63,
+              0.09
+            ],
+            [
+              64,
+              -0.226
+            ],
+            [
+              65,
+              -0.473
+            ],
+            [
+              66,
+              -0.67
+            ],
+            [
+              67,
+              -0.824
+            ],
+            [
+              68,
+              -0.945
+            ],
+            [
+              69,
+              -1.039
+            ],
+            [
+              70,
+              -1.099
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "partial-open",
+      "steps": 65,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              9.6
+            ],
+            [
+              2,
+              9.2
+            ],
+            [
+              3,
+              8.8
+            ],
+            [
+              4,
+              8.4
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7.6
+            ],
+            [
+              7,
+              7.2
+            ],
+            [
+              8,
+              6.8
+            ],
+            [
+              9,
+              6.4
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              5.6
+            ],
+            [
+              12,
+              5.2
+            ],
+            [
+              13,
+              4.8
+            ],
+            [
+              14,
+              4.4
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              16,
+              3.6
+            ],
+            [
+              17,
+              3.2
+            ],
+            [
+              18,
+              2.8
+            ],
+            [
+              19,
+              2.4
+            ],
+            [
+              20,
+              2
+            ],
+            [
+              21,
+              1.6
+            ],
+            [
+              22,
+              1.2
+            ],
+            [
+              23,
+              0.8
+            ],
+            [
+              24,
+              0.4
+            ],
+            [
+              25,
+              0
+            ],
+            [
+              26,
+              -0.4
+            ],
+            [
+              27,
+              -0.8
+            ],
+            [
+              28,
+              -1.2
+            ],
+            [
+              29,
+              -1.6
+            ],
+            [
+              30,
+              -2
+            ],
+            [
+              31,
+              -2.4
+            ],
+            [
+              32,
+              -2.8
+            ],
+            [
+              33,
+              -2.8
+            ],
+            [
+              34,
+              -2.4
+            ],
+            [
+              35,
+              -2
+            ],
+            [
+              36,
+              -1.6
+            ],
+            [
+              37,
+              -1.2
+            ],
+            [
+              38,
+              -0.8
+            ],
+            [
+              39,
+              -0.4
+            ],
+            [
+              40,
+              0
+            ],
+            [
+              41,
+              0.4
+            ],
+            [
+              42,
+              0.8
+            ],
+            [
+              43,
+              1.2
+            ],
+            [
+              44,
+              1.6
+            ],
+            [
+              45,
+              2
+            ],
+            [
+              46,
+              2.4
+            ],
+            [
+              47,
+              2.8
+            ],
+            [
+              48,
+              3.2
+            ],
+            [
+              49,
+              3.6
+            ],
+            [
+              50,
+              4
+            ],
+            [
+              51,
+              4.4
+            ],
+            [
+              52,
+              4.8
+            ],
+            [
+              53,
+              5.2
+            ],
+            [
+              54,
+              5.6
+            ],
+            [
+              55,
+              6
+            ],
+            [
+              56,
+              6.4
+            ],
+            [
+              57,
+              6.8
+            ],
+            [
+              58,
+              7.2
+            ],
+            [
+              59,
+              7.6
+            ],
+            [
+              60,
+              8
+            ],
+            [
+              61,
+              8.4
+            ],
+            [
+              62,
+              8.8
+            ],
+            [
+              63,
+              9.2
+            ],
+            [
+              64,
+              9.6
+            ],
+            [
+              65,
+              10
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              -1.146
+            ],
+            [
+              1,
+              -1.146
+            ],
+            [
+              2,
+              -1.146
+            ],
+            [
+              3,
+              -1.146
+            ],
+            [
+              4,
+              -1.146
+            ],
+            [
+              5,
+              -1.146
+            ],
+            [
+              6,
+              -1.146
+            ],
+            [
+              7,
+              -1.146
+            ],
+            [
+              8,
+              -1.146
+            ],
+            [
+              9,
+              -1.146
+            ],
+            [
+              10,
+              -1.579
+            ],
+            [
+              11,
+              -2.361
+            ],
+            [
+              12,
+              -3.128
+            ],
+            [
+              13,
+              -3.881
+            ],
+            [
+              14,
+              -4.624
+            ],
+            [
+              15,
+              -5.354
+            ],
+            [
+              16,
+              -6.074
+            ],
+            [
+              17,
+              -6.784
+            ],
+            [
+              18,
+              -7.484
+            ],
+            [
+              19,
+              -8.174
+            ],
+            [
+              20,
+              -8.75
+            ],
+            [
+              21,
+              -9.145
+            ],
+            [
+              22,
+              -9.414
+            ],
+            [
+              23,
+              -9.577
+            ],
+            [
+              24,
+              -9.642
+            ],
+            [
+              25,
+              -9.642
+            ],
+            [
+              26,
+              -9.642
+            ],
+            [
+              27,
+              -9.642
+            ],
+            [
+              28,
+              -9.642
+            ],
+            [
+              29,
+              -9.642
+            ],
+            [
+              30,
+              -9.642
+            ],
+            [
+              31,
+              -8.855
+            ],
+            [
+              32,
+              -7.809
+            ],
+            [
+              33,
+              -7.303
+            ],
+            [
+              34,
+              -8.507
+            ],
+            [
+              35,
+              -9.091
+            ],
+            [
+              36,
+              -9.417
+            ],
+            [
+              37,
+              -9.592
+            ],
+            [
+              38,
+              -9.642
+            ],
+            [
+              39,
+              -9.642
+            ],
+            [
+              40,
+              -9.642
+            ],
+            [
+              41,
+              -9.642
+            ],
+            [
+              42,
+              -9.642
+            ],
+            [
+              43,
+              -9.642
+            ],
+            [
+              44,
+              -9.642
+            ],
+            [
+              45,
+              -9.642
+            ],
+            [
+              46,
+              -9.41
+            ],
+            [
+              47,
+              -8.736
+            ],
+            [
+              48,
+              -8.055
+            ],
+            [
+              49,
+              -7.361
+            ],
+            [
+              50,
+              -6.661
+            ],
+            [
+              51,
+              -5.948
+            ],
+            [
+              52,
+              -5.228
+            ],
+            [
+              53,
+              -4.495
+            ],
+            [
+              54,
+              -3.752
+            ],
+            [
+              55,
+              -2.995
+            ],
+            [
+              56,
+              -2.26
+            ],
+            [
+              57,
+              -1.759
+            ],
+            [
+              58,
+              -1.436
+            ],
+            [
+              59,
+              -1.239
+            ],
+            [
+              60,
+              -1.15
+            ],
+            [
+              61,
+              -1.146
+            ],
+            [
+              62,
+              -1.146
+            ],
+            [
+              63,
+              -1.146
+            ],
+            [
+              64,
+              -1.146
+            ],
+            [
+              65,
+              -1.146
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "partial-latched",
+      "steps": 51,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              -0.35
+            ],
+            [
+              1,
+              -0.45
+            ],
+            [
+              2,
+              -0.55
+            ],
+            [
+              3,
+              -0.65
+            ],
+            [
+              4,
+              -0.75
+            ],
+            [
+              5,
+              -0.85
+            ],
+            [
+              6,
+              -0.95
+            ],
+            [
+              7,
+              -1.05
+            ],
+            [
+              8,
+              -1.15
+            ],
+            [
+              9,
+              -1.25
+            ],
+            [
+              10,
+              -1.35
+            ],
+            [
+              11,
+              -1.45
+            ],
+            [
+              12,
+              -1.55
+            ],
+            [
+              13,
+              -1.65
+            ],
+            [
+              14,
+              -1.75
+            ],
+            [
+              15,
+              -1.85
+            ],
+            [
+              16,
+              -1.95
+            ],
+            [
+              17,
+              -2.05
+            ],
+            [
+              18,
+              -2.15
+            ],
+            [
+              19,
+              -2.25
+            ],
+            [
+              20,
+              -2.35
+            ],
+            [
+              21,
+              -2.45
+            ],
+            [
+              22,
+              -2.55
+            ],
+            [
+              23,
+              -2.65
+            ],
+            [
+              24,
+              -2.75
+            ],
+            [
+              25,
+              -2.85
+            ],
+            [
+              26,
+              -2.85
+            ],
+            [
+              27,
+              -2.75
+            ],
+            [
+              28,
+              -2.65
+            ],
+            [
+              29,
+              -2.55
+            ],
+            [
+              30,
+              -2.45
+            ],
+            [
+              31,
+              -2.35
+            ],
+            [
+              32,
+              -2.25
+            ],
+            [
+              33,
+              -2.15
+            ],
+            [
+              34,
+              -2.05
+            ],
+            [
+              35,
+              -1.95
+            ],
+            [
+              36,
+              -1.85
+            ],
+            [
+              37,
+              -1.75
+            ],
+            [
+              38,
+              -1.65
+            ],
+            [
+              39,
+              -1.55
+            ],
+            [
+              40,
+              -1.45
+            ],
+            [
+              41,
+              -1.35
+            ],
+            [
+              42,
+              -1.25
+            ],
+            [
+              43,
+              -1.15
+            ],
+            [
+              44,
+              -1.05
+            ],
+            [
+              45,
+              -0.95
+            ],
+            [
+              46,
+              -0.85
+            ],
+            [
+              47,
+              -0.75
+            ],
+            [
+              48,
+              -0.65
+            ],
+            [
+              49,
+              -0.55
+            ],
+            [
+              50,
+              -0.45
+            ],
+            [
+              51,
+              -0.35
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              -0.007
+            ],
+            [
+              1,
+              -0.007
+            ],
+            [
+              2,
+              -0.007
+            ],
+            [
+              3,
+              -0.007
+            ],
+            [
+              4,
+              -0.007
+            ],
+            [
+              5,
+              -0.007
+            ],
+            [
+              6,
+              -0.007
+            ],
+            [
+              7,
+              -0.007
+            ],
+            [
+              8,
+              -0.007
+            ],
+            [
+              9,
+              -0.007
+            ],
+            [
+              10,
+              -0.007
+            ],
+            [
+              11,
+              -0.007
+            ],
+            [
+              12,
+              0.204
+            ],
+            [
+              13,
+              0.462
+            ],
+            [
+              14,
+              0.705
+            ],
+            [
+              15,
+              0.945
+            ],
+            [
+              16,
+              1.185
+            ],
+            [
+              17,
+              1.425
+            ],
+            [
+              18,
+              1.662
+            ],
+            [
+              19,
+              1.898
+            ],
+            [
+              20,
+              2.131
+            ],
+            [
+              21,
+              2.364
+            ],
+            [
+              22,
+              2.597
+            ],
+            [
+              23,
+              2.827
+            ],
+            [
+              24,
+              3.052
+            ],
+            [
+              25,
+              3.278
+            ],
+            [
+              26,
+              3.393
+            ],
+            [
+              27,
+              3.393
+            ],
+            [
+              28,
+              3.393
+            ],
+            [
+              29,
+              3.393
+            ],
+            [
+              30,
+              3.393
+            ],
+            [
+              31,
+              3.393
+            ],
+            [
+              32,
+              3.393
+            ],
+            [
+              33,
+              3.393
+            ],
+            [
+              34,
+              3.393
+            ],
+            [
+              35,
+              3.393
+            ],
+            [
+              36,
+              3.393
+            ],
+            [
+              37,
+              3.393
+            ],
+            [
+              38,
+              3.393
+            ],
+            [
+              39,
+              3.128
+            ],
+            [
+              40,
+              2.719
+            ],
+            [
+              41,
+              2.414
+            ],
+            [
+              42,
+              2.171
+            ],
+            [
+              43,
+              1.934
+            ],
+            [
+              44,
+              1.701
+            ],
+            [
+              45,
+              1.465
+            ],
+            [
+              46,
+              1.225
+            ],
+            [
+              47,
+              0.985
+            ],
+            [
+              48,
+              0.745
+            ],
+            [
+              49,
+              0.501
+            ],
+            [
+              50,
+              0.254
+            ],
+            [
+              51,
+              0.007
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stem-right-turns-left",
+      "steps": 40,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              9.8
+            ],
+            [
+              2,
+              9.6
+            ],
+            [
+              3,
+              9.4
+            ],
+            [
+              4,
+              9.2
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              8.8
+            ],
+            [
+              7,
+              8.6
+            ],
+            [
+              8,
+              8.4
+            ],
+            [
+              9,
+              8.2
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              11,
+              7.8
+            ],
+            [
+              12,
+              7.6
+            ],
+            [
+              13,
+              7.4
+            ],
+            [
+              14,
+              7.2
+            ],
+            [
+              15,
+              7
+            ],
+            [
+              16,
+              6.8
+            ],
+            [
+              17,
+              6.6
+            ],
+            [
+              18,
+              6.4
+            ],
+            [
+              19,
+              6.2
+            ],
+            [
+              20,
+              6
+            ],
+            [
+              21,
+              5.8
+            ],
+            [
+              22,
+              5.6
+            ],
+            [
+              23,
+              5.4
+            ],
+            [
+              24,
+              5.2
+            ],
+            [
+              25,
+              5
+            ],
+            [
+              26,
+              4.8
+            ],
+            [
+              27,
+              4.6
+            ],
+            [
+              28,
+              4.4
+            ],
+            [
+              29,
+              4.2
+            ],
+            [
+              30,
+              4
+            ],
+            [
+              31,
+              3.8
+            ],
+            [
+              32,
+              3.6
+            ],
+            [
+              33,
+              3.4
+            ],
+            [
+              34,
+              3.2
+            ],
+            [
+              35,
+              3
+            ],
+            [
+              36,
+              2.8
+            ],
+            [
+              37,
+              2.6
+            ],
+            [
+              38,
+              2.4
+            ],
+            [
+              39,
+              2.2
+            ],
+            [
+              40,
+              2
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              -0.788
+            ],
+            [
+              1,
+              -0.788
+            ],
+            [
+              2,
+              -0.788
+            ],
+            [
+              3,
+              -0.788
+            ],
+            [
+              4,
+              -0.788
+            ],
+            [
+              5,
+              -0.788
+            ],
+            [
+              6,
+              -0.788
+            ],
+            [
+              7,
+              -0.788
+            ],
+            [
+              8,
+              -0.788
+            ],
+            [
+              9,
+              -0.788
+            ],
+            [
+              10,
+              -0.788
+            ],
+            [
+              11,
+              -0.788
+            ],
+            [
+              12,
+              -0.788
+            ],
+            [
+              13,
+              -0.788
+            ],
+            [
+              14,
+              -0.788
+            ],
+            [
+              15,
+              -0.788
+            ],
+            [
+              16,
+              -0.788
+            ],
+            [
+              17,
+              -0.788
+            ],
+            [
+              18,
+              -0.788
+            ],
+            [
+              19,
+              -0.788
+            ],
+            [
+              20,
+              -0.974
+            ],
+            [
+              21,
+              -1.372
+            ],
+            [
+              22,
+              -1.766
+            ],
+            [
+              23,
+              -2.156
+            ],
+            [
+              24,
+              -2.543
+            ],
+            [
+              25,
+              -2.927
+            ],
+            [
+              26,
+              -3.307
+            ],
+            [
+              27,
+              -3.684
+            ],
+            [
+              28,
+              -4.057
+            ],
+            [
+              29,
+              -4.431
+            ],
+            [
+              30,
+              -4.797
+            ],
+            [
+              31,
+              -5.164
+            ],
+            [
+              32,
+              -5.527
+            ],
+            [
+              33,
+              -5.887
+            ],
+            [
+              34,
+              -6.243
+            ],
+            [
+              35,
+              -6.596
+            ],
+            [
+              36,
+              -6.95
+            ],
+            [
+              37,
+              -7.3
+            ],
+            [
+              38,
+              -7.647
+            ],
+            [
+              39,
+              -7.994
+            ],
+            [
+              40,
+              -8.301
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reverse-push",
+      "steps": 40,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3.8
+            ],
+            [
+              2,
+              3.6
+            ],
+            [
+              3,
+              3.4
+            ],
+            [
+              4,
+              3.2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2.8
+            ],
+            [
+              7,
+              2.6
+            ],
+            [
+              8,
+              2.4
+            ],
+            [
+              9,
+              2.2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              11,
+              1.8
+            ],
+            [
+              12,
+              1.6
+            ],
+            [
+              13,
+              1.4
+            ],
+            [
+              14,
+              1.2
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              0.8
+            ],
+            [
+              17,
+              0.6
+            ],
+            [
+              18,
+              0.4
+            ],
+            [
+              19,
+              0.2
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              21,
+              -0.2
+            ],
+            [
+              22,
+              -0.4
+            ],
+            [
+              23,
+              -0.6
+            ],
+            [
+              24,
+              -0.8
+            ],
+            [
+              25,
+              -1
+            ],
+            [
+              26,
+              -1.2
+            ],
+            [
+              27,
+              -1.4
+            ],
+            [
+              28,
+              -1.6
+            ],
+            [
+              29,
+              -1.8
+            ],
+            [
+              30,
+              -2
+            ],
+            [
+              31,
+              -2.2
+            ],
+            [
+              32,
+              -2.4
+            ],
+            [
+              33,
+              -2.6
+            ],
+            [
+              34,
+              -2.8
+            ],
+            [
+              35,
+              -3
+            ],
+            [
+              36,
+              -3.2
+            ],
+            [
+              37,
+              -3.4
+            ],
+            [
+              38,
+              -3.6
+            ],
+            [
+              39,
+              -3.8
+            ],
+            [
+              40,
+              -4
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              7.181
+            ],
+            [
+              1,
+              7.181
+            ],
+            [
+              2,
+              7.181
+            ],
+            [
+              3,
+              7.181
+            ],
+            [
+              4,
+              7.181
+            ],
+            [
+              5,
+              7.181
+            ],
+            [
+              6,
+              7.181
+            ],
+            [
+              7,
+              7.181
+            ],
+            [
+              8,
+              7.181
+            ],
+            [
+              9,
+              7.181
+            ],
+            [
+              10,
+              7.181
+            ],
+            [
+              11,
+              7.181
+            ],
+            [
+              12,
+              7.181
+            ],
+            [
+              13,
+              7.181
+            ],
+            [
+              14,
+              7.181
+            ],
+            [
+              15,
+              7.181
+            ],
+            [
+              16,
+              7.181
+            ],
+            [
+              17,
+              7.181
+            ],
+            [
+              18,
+              7.181
+            ],
+            [
+              19,
+              7.181
+            ],
+            [
+              20,
+              7.181
+            ],
+            [
+              21,
+              7.181
+            ],
+            [
+              22,
+              7.181
+            ],
+            [
+              23,
+              7.181
+            ],
+            [
+              24,
+              7.181
+            ],
+            [
+              25,
+              7.181
+            ],
+            [
+              26,
+              7.181
+            ],
+            [
+              27,
+              7.181
+            ],
+            [
+              28,
+              7.181
+            ],
+            [
+              29,
+              7.181
+            ],
+            [
+              30,
+              7.181
+            ],
+            [
+              31,
+              7.181
+            ],
+            [
+              32,
+              7.181
+            ],
+            [
+              33,
+              7.181
+            ],
+            [
+              34,
+              7.181
+            ],
+            [
+              35,
+              7.181
+            ],
+            [
+              36,
+              7.181
+            ],
+            [
+              37,
+              7.181
+            ],
+            [
+              38,
+              7.181
+            ],
+            [
+              39,
+              7.181
+            ],
+            [
+              40,
+              7.181
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reverse-release",
+      "steps": 70,
+      "keys": [
+        {
+          "joint": "drawer",
+          "points": [
+            [
+              0,
+              -4
+            ],
+            [
+              1,
+              -3.8
+            ],
+            [
+              2,
+              -3.6
+            ],
+            [
+              3,
+              -3.4
+            ],
+            [
+              4,
+              -3.2
+            ],
+            [
+              5,
+              -3
+            ],
+            [
+              6,
+              -2.8
+            ],
+            [
+              7,
+              -2.6
+            ],
+            [
+              8,
+              -2.4
+            ],
+            [
+              9,
+              -2.2
+            ],
+            [
+              10,
+              -2
+            ],
+            [
+              11,
+              -1.8
+            ],
+            [
+              12,
+              -1.6
+            ],
+            [
+              13,
+              -1.4
+            ],
+            [
+              14,
+              -1.2
+            ],
+            [
+              15,
+              -1
+            ],
+            [
+              16,
+              -0.8
+            ],
+            [
+              17,
+              -0.6
+            ],
+            [
+              18,
+              -0.4
+            ],
+            [
+              19,
+              -0.2
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              21,
+              0.2
+            ],
+            [
+              22,
+              0.4
+            ],
+            [
+              23,
+              0.6
+            ],
+            [
+              24,
+              0.8
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              26,
+              1.2
+            ],
+            [
+              27,
+              1.4
+            ],
+            [
+              28,
+              1.6
+            ],
+            [
+              29,
+              1.8
+            ],
+            [
+              30,
+              2
+            ],
+            [
+              31,
+              2.2
+            ],
+            [
+              32,
+              2.4
+            ],
+            [
+              33,
+              2.6
+            ],
+            [
+              34,
+              2.8
+            ],
+            [
+              35,
+              3
+            ],
+            [
+              36,
+              3.2
+            ],
+            [
+              37,
+              3.4
+            ],
+            [
+              38,
+              3.6
+            ],
+            [
+              39,
+              3.8
+            ],
+            [
+              40,
+              4
+            ],
+            [
+              41,
+              4.2
+            ],
+            [
+              42,
+              4.4
+            ],
+            [
+              43,
+              4.6
+            ],
+            [
+              44,
+              4.8
+            ],
+            [
+              45,
+              5
+            ],
+            [
+              46,
+              5.2
+            ],
+            [
+              47,
+              5.4
+            ],
+            [
+              48,
+              5.6
+            ],
+            [
+              49,
+              5.8
+            ],
+            [
+              50,
+              6
+            ],
+            [
+              51,
+              6.2
+            ],
+            [
+              52,
+              6.4
+            ],
+            [
+              53,
+              6.6
+            ],
+            [
+              54,
+              6.8
+            ],
+            [
+              55,
+              7
+            ],
+            [
+              56,
+              7.2
+            ],
+            [
+              57,
+              7.4
+            ],
+            [
+              58,
+              7.6
+            ],
+            [
+              59,
+              7.8
+            ],
+            [
+              60,
+              8
+            ],
+            [
+              61,
+              8.2
+            ],
+            [
+              62,
+              8.4
+            ],
+            [
+              63,
+              8.6
+            ],
+            [
+              64,
+              8.8
+            ],
+            [
+              65,
+              9
+            ],
+            [
+              66,
+              9.2
+            ],
+            [
+              67,
+              9.4
+            ],
+            [
+              68,
+              9.6
+            ],
+            [
+              69,
+              9.8
+            ],
+            [
+              70,
+              10
+            ]
+          ]
+        },
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              7.181
+            ],
+            [
+              1,
+              7.181
+            ],
+            [
+              2,
+              7.181
+            ],
+            [
+              3,
+              7.181
+            ],
+            [
+              4,
+              7.181
+            ],
+            [
+              5,
+              7.181
+            ],
+            [
+              6,
+              7.181
+            ],
+            [
+              7,
+              7.181
+            ],
+            [
+              8,
+              7.181
+            ],
+            [
+              9,
+              7.181
+            ],
+            [
+              10,
+              7.181
+            ],
+            [
+              11,
+              7.181
+            ],
+            [
+              12,
+              7.181
+            ],
+            [
+              13,
+              7.181
+            ],
+            [
+              14,
+              7.181
+            ],
+            [
+              15,
+              7.181
+            ],
+            [
+              16,
+              7.181
+            ],
+            [
+              17,
+              7.181
+            ],
+            [
+              18,
+              7.181
+            ],
+            [
+              19,
+              7.181
+            ],
+            [
+              20,
+              7.181
+            ],
+            [
+              21,
+              7.181
+            ],
+            [
+              22,
+              7.181
+            ],
+            [
+              23,
+              7.181
+            ],
+            [
+              24,
+              7.181
+            ],
+            [
+              25,
+              7.181
+            ],
+            [
+              26,
+              7.181
+            ],
+            [
+              27,
+              7.181
+            ],
+            [
+              28,
+              7.181
+            ],
+            [
+              29,
+              7.181
+            ],
+            [
+              30,
+              7.181
+            ],
+            [
+              31,
+              7.181
+            ],
+            [
+              32,
+              7.181
+            ],
+            [
+              33,
+              7.181
+            ],
+            [
+              34,
+              7.181
+            ],
+            [
+              35,
+              7.181
+            ],
+            [
+              36,
+              7.181
+            ],
+            [
+              37,
+              7.181
+            ],
+            [
+              38,
+              7.181
+            ],
+            [
+              39,
+              7.181
+            ],
+            [
+              40,
+              7.181
+            ],
+            [
+              41,
+              7.181
+            ],
+            [
+              42,
+              7.181
+            ],
+            [
+              43,
+              7.181
+            ],
+            [
+              44,
+              7.181
+            ],
+            [
+              45,
+              6.874
+            ],
+            [
+              46,
+              6.521
+            ],
+            [
+              47,
+              6.164
+            ],
+            [
+              48,
+              5.808
+            ],
+            [
+              49,
+              5.448
+            ],
+            [
+              50,
+              5.085
+            ],
+            [
+              51,
+              4.718
+            ],
+            [
+              52,
+              4.348
+            ],
+            [
+              53,
+              3.978
+            ],
+            [
+              54,
+              3.601
+            ],
+            [
+              55,
+              3.225
+            ],
+            [
+              56,
+              2.844
+            ],
+            [
+              57,
+              2.461
+            ],
+            [
+              58,
+              2.074
+            ],
+            [
+              59,
+              1.68
+            ],
+            [
+              60,
+              1.286
+            ],
+            [
+              61,
+              0.888
+            ],
+            [
+              62,
+              0.487
+            ],
+            [
+              63,
+              0.09
+            ],
+            [
+              64,
+              -0.226
+            ],
+            [
+              65,
+              -0.473
+            ],
+            [
+              66,
+              -0.67
+            ],
+            [
+              67,
+              -0.824
+            ],
+            [
+              68,
+              -0.945
+            ],
+            [
+              69,
+              -1.039
+            ],
+            [
+              70,
+              -1.099
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stop-out",
+      "steps": 1,
+      "keys": [
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              -1.146
+            ],
+            [
+              1,
+              -1.146
+            ]
+          ]
+        },
+        {
+          "joint": "drawer",
+          "follow": {
+            "against": [
+              "latch-base-120x120"
+            ],
+            "gap": 0.1,
+            "from": 8,
+            "to": 12
+          },
+          "points": [
+            [
+              0,
+              9.9
+            ],
+            [
+              1,
+              9.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stop-in",
+      "steps": 1,
+      "keys": [
+        {
+          "joint": "arm",
+          "points": [
+            [
+              0,
+              -4.876
+            ],
+            [
+              1,
+              -4.876
+            ]
+          ]
+        },
+        {
+          "joint": "drawer",
+          "follow": {
+            "against": [
+              "latch-base-120x120"
+            ],
+            "gap": 0.1,
+            "from": -2,
+            "to": -6
+          },
+          "points": [
+            [
+              0,
+              -3.9
+            ],
+            [
+              1,
+              -3.9
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

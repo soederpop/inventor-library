@@ -1,0 +1,426 @@
+{
+  "rung": 9,
+  "id": "09-compound-train",
+  "title": "Three-stage compound gear train",
+  "slug": "compound-train",
+  "description": "A gear train in an open frame with three stages of reduction, about 27:1 overall, so the output turns once for every 27 turns of the input.",
+  "axis": "scale, repeated parts, parallel builds",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "quad-pin-frame",
+      "folder": "quad-pin-frame",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/quad-pin-frame/quad-pin-frame.glb"
+    },
+    {
+      "name": "spur-gear-m2-z18",
+      "folder": "spur-gear-m2-z18",
+      "place": {
+        "translate": [
+          -36,
+          -36,
+          1.3
+        ]
+      },
+      "glb": "../../parts/spur-gear-m2-z18/spur-gear-m2-z18.glb"
+    },
+    {
+      "name": "cluster-1",
+      "folder": "cluster-gear-m2-z54-z18",
+      "place": {
+        "translate": [
+          36,
+          -36,
+          1.3
+        ]
+      },
+      "glb": "../../parts/cluster-gear-m2-z54-z18/cluster-gear-m2-z54-z18.glb"
+    },
+    {
+      "name": "cluster-2",
+      "folder": "cluster-gear-m2-z54-z18",
+      "place": {
+        "translate": [
+          36,
+          36,
+          10.3
+        ]
+      },
+      "glb": "../../parts/cluster-gear-m2-z54-z18/cluster-gear-m2-z54-z18.glb"
+    },
+    {
+      "name": "spur-gear-m2-z54",
+      "folder": "spur-gear-m2-z54",
+      "place": {
+        "translate": [
+          -36,
+          36,
+          19.3
+        ]
+      },
+      "glb": "../../parts/spur-gear-m2-z54/spur-gear-m2-z54.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 16,
+    "total": 16,
+    "at": "2026-12-05T07:44:46.730Z",
+    "checks": [
+      {
+        "label": "in: moves freely 0.5 to 359.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "in: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "5:0.300 10:0.300 15:0.300 20:0.300 25:0.300 30:0.300 35:0.300 40:0.300 45:0.300 50:0.300 55:0.300 60:0.300 65:0.300 70:0.300 75:0.300 80:0.300 85:0.300 90:0.300 95:0.300 100:0.300 105:0.300 110:0.300 115:0.300 120:0.300 125:0.300 130:0.300 135:0.300 140:0.300 145:0.300 150:0.300 155:0.300 160:0.300 165:0.300 170:0.300 175:0.300 180:0.300 185:0.300 190:0.300 195:0.300 200:0.300 205:0.300 210:0.300 215:0.300 220:0.300 225:0.300 230:0.300 235:0.300 240:0.300 245:0.300 250:0.300 255:0.300 260:0.300 265:0.300 270:0.300 275:0.300 280:0.300 285:0.300 290:0.300 295:0.300 300:0.300 305:0.300 310:0.300 315:0.300 320:0.300 325:0.300 330:0.300 335:0.300 340:0.300 345:0.300 350:0.300 355:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "c1 follows in at ratio -0.3333333333",
+        "pass": true,
+        "measured": "0→0 20→-6.667 90→-30 180→-60 270→-90 360→-120 450→-150 525→-175",
+        "expected": -0.3333333333
+      },
+      {
+        "label": "c2 follows in at ratio 0.1111111111",
+        "pass": true,
+        "measured": "0→0 90→10 360→40 720→80 1080→120 1440→160 1575→175",
+        "expected": 0.1111111111
+      },
+      {
+        "label": "out follows in at ratio -0.037037037",
+        "pass": true,
+        "measured": "0→0 360→-13.333 1080→-40 2160→-80 3240→-120 4320→-160 4725→-175",
+        "expected": -0.037037037
+      },
+      {
+        "label": "spur-gear-m2-z18 and cluster-1 never overlap along tooth-cycles",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "spur-gear-m2-z18 keeps a 0.3 mm gap to cluster-1 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3 90:0.3 91:0.3 92:0.3 93:0.3 94:0.3 95:0.3 96:0.3 97:0.3 98:0.3 99:0.3 100:0.3 101:0.3 102:0.3 103:0.3 104:0.3 105:0.3 106:0.3 107:0.3 108:0.3 109:0.3 110:0.3 111:0.3 112:0.3 113:0.3 114:0.3 115:0.3 116:0.3 117:0.3 118:0.3 119:0.3 120:0.3 121:0.3 122:0.3 123:0.3 124:0.3 125:0.3 126:0.3 127:0.3 128:0.3 129:0.3 130:0.3 131:0.3 132:0.3 133:0.3 134:0.3 135:0.3 136:0.3 137:0.3 138:0.3 139:0.3 140:0.3 141:0.3 142:0.3 143:0.3 144:0.3 145:0.3 146:0.3 147:0.3 148:0.3 149:0.3 150:0.3 151:0.3 152:0.3 153:0.3 154:0.3 155:0.3 156:0.3 157:0.3 158:0.3 159:0.3 160:0.3 161:0.3 162:0.3 163:0.3 164:0.3 165:0.3 166:0.3 167:0.3 168:0.3 169:0.3 170:0.3 171:0.3 172:0.3 173:0.3 174:0.3 175:0.3 176:0.3 177:0.3 178:0.3 179:0.3 180:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "cluster-1 and cluster-2 never overlap along tooth-cycles",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cluster-1 keeps a 0.3 mm gap to cluster-2 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.301 2:0.301 4:0.301 6:0.301 8:0.301 10:0.301 12:0.301 14:0.301 16:0.301 18:0.3 20:0.3 22:0.3 24:0.3 26:0.301 28:0.301 30:0.301 32:0.301 34:0.301 36:0.3 38:0.3 40:0.3 42:0.3 44:0.3 46:0.301 48:0.301 50:0.301 52:0.301 54:0.301 56:0.301 58:0.301 60:0.301 62:0.301 64:0.301 66:0.301 68:0.301 70:0.301 72:0.301 74:0.301 76:0.301 78:0.3 80:0.3 82:0.3 84:0.3 86:0.301 88:0.301 90:0.301 92:0.301 94:0.301 96:0.3 98:0.3 100:0.3 102:0.3 104:0.3 106:0.301 108:0.301 110:0.301 112:0.301 114:0.301 116:0.301 118:0.301 120:0.301 122:0.301 124:0.301 126:0.301 128:0.301 130:0.301 132:0.301 134:0.301 136:0.301 138:0.3 140:0.3 142:0.3 144:0.3 146:0.301 148:0.301 150:0.301 152:0.301 154:0.301 156:0.3 158:0.3 160:0.3 162:0.3 164:0.3 166:0.301 168:0.301 170:0.301 172:0.301 174:0.301 176:0.301 178:0.301 180:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "cluster-2 and spur-gear-m2-z54 never overlap along tooth-cycles",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cluster-2 keeps a 0.3 mm gap to spur-gear-m2-z54 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.301 2:0.301 4:0.301 6:0.301 8:0.301 10:0.301 12:0.301 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3 26:0.3 28:0.3 30:0.3 32:0.3 34:0.3 36:0.3 38:0.3 40:0.3 42:0.301 44:0.301 46:0.301 48:0.301 50:0.301 52:0.301 54:0.301 56:0.301 58:0.301 60:0.301 62:0.301 64:0.301 66:0.301 68:0.301 70:0.301 72:0.301 74:0.301 76:0.301 78:0.301 80:0.301 82:0.301 84:0.301 86:0.301 88:0.301 90:0.301 92:0.301 94:0.301 96:0.301 98:0.301 100:0.301 102:0.301 104:0.301 106:0.301 108:0.301 110:0.301 112:0.301 114:0.301 116:0.301 118:0.301 120:0.301 122:0.301 124:0.301 126:0.301 128:0.301 130:0.301 132:0.301 134:0.301 136:0.301 138:0.301 140:0.3 142:0.3 144:0.3 146:0.3 148:0.3 150:0.3 152:0.3 154:0.3 156:0.3 158:0.3 160:0.3 162:0.3 164:0.3 166:0.3 168:0.301 170:0.301 172:0.301 174:0.301 176:0.301 178:0.301 180:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "cluster-1 and spur-gear-m2-z54 never overlap along tooth-cycles",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cluster-1 keeps a 10 mm gap to spur-gear-m2-z54 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:10 10:10 20:10 30:10 40:10 50:10 60:10 70:10 80:10 90:10 100:10 110:10 120:10 130:10 140:10 150:10 160:10 170:10 180:10",
+        "expected": "10 ± 0.05"
+      },
+      {
+        "label": "motion study tooth-cycles checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 180"
+      },
+      {
+        "label": "no part passes into another along tooth-cycles",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "in",
+      "type": "revolute",
+      "a": {
+        "part": "quad-pin-frame",
+        "point": [
+          -36,
+          -36,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "spur-gear-m2-z18",
+        "point": [
+          -36,
+          -36,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "c1",
+      "type": "revolute",
+      "a": {
+        "part": "quad-pin-frame",
+        "point": [
+          36,
+          -36,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cluster-1",
+        "point": [
+          36,
+          -36,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "c2",
+      "type": "revolute",
+      "a": {
+        "part": "quad-pin-frame",
+        "point": [
+          36,
+          36,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cluster-2",
+        "point": [
+          36,
+          36,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "out",
+      "type": "revolute",
+      "a": {
+        "part": "quad-pin-frame",
+        "point": [
+          -36,
+          36,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "spur-gear-m2-z54",
+        "point": [
+          -36,
+          36,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "stage-1",
+      "a": "in",
+      "b": "c1",
+      "ratio": -0.3333333333
+    },
+    {
+      "name": "stages-1-2",
+      "a": "in",
+      "b": "c2",
+      "ratio": 0.1111111111
+    },
+    {
+      "name": "stages-1-3",
+      "a": "in",
+      "b": "out",
+      "ratio": -0.037037037
+    }
+  ],
+  "assembly": [
+    {
+      "part": "spur-gear-m2-z18",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "input gear drops onto pin A and snaps over its barb"
+    },
+    {
+      "part": "cluster-1",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "cluster 1 drops onto pin B; its big gear slides into mesh with the input"
+    },
+    {
+      "part": "cluster-2",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "cluster 2 drops onto pin C, its big gear over cluster 1's, in mesh with cluster 1's pinion"
+    },
+    {
+      "part": "spur-gear-m2-z54",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "output drops onto pin D, in mesh with cluster 2's pinion"
+    }
+  ],
+  "drives": [
+    {
+      "name": "tooth-cycles",
+      "steps": 180,
+      "keys": [
+        {
+          "joint": "in",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              180,
+              180
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

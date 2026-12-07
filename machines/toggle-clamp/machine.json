@@ -1,0 +1,1072 @@
+{
+  "rung": 16,
+  "id": "16-toggle-clamp",
+  "title": "Toggle clamp",
+  "slug": "toggle-clamp",
+  "description": "A hand toggle clamp on a base: pull the handle down and a clamp arm swings down onto a 10 mm thick part and locks there, because the linkage passes just over its centre and stops on a hard stop.",
+  "axis": "over-centre lock",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "channel-base-150x46",
+      "folder": "channel-base-150x46",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/channel-base-150x46/channel-base-150x46.glb"
+    },
+    {
+      "name": "work-block-10",
+      "folder": "work-block-10",
+      "place": {
+        "translate": [
+          60,
+          23.4,
+          0
+        ]
+      },
+      "glb": "../../parts/work-block-10/work-block-10.glb"
+    },
+    {
+      "name": "clamp-handle-c18",
+      "folder": "clamp-handle-c18",
+      "place": {
+        "translate": [
+          -10,
+          0.3,
+          32
+        ]
+      },
+      "glb": "../../parts/clamp-handle-c18/clamp-handle-c18.glb"
+    },
+    {
+      "name": "toggle-link-c27",
+      "folder": "toggle-link-c27",
+      "place": {
+        "translate": [
+          -10,
+          9.6,
+          50
+        ]
+      },
+      "glb": "../../parts/toggle-link-c27/toggle-link-c27.glb"
+    },
+    {
+      "name": "clamp-arm-r60",
+      "folder": "clamp-arm-r60",
+      "place": {
+        "translate": [
+          0,
+          18.9,
+          70
+        ]
+      },
+      "glb": "../../parts/clamp-arm-r60/clamp-arm-r60.glb"
+    },
+    {
+      "name": "axle-handle",
+      "folder": "snap-axle-d6-tip-py",
+      "place": {
+        "translate": [
+          -10,
+          -6.7,
+          32
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.glb"
+    },
+    {
+      "name": "axle-toggle",
+      "folder": "snap-axle-d6-tip-py",
+      "place": {
+        "translate": [
+          -10,
+          2.6,
+          50
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.glb"
+    },
+    {
+      "name": "axle-arm",
+      "folder": "snap-axle-d6-tip-ny",
+      "place": {
+        "translate": [
+          0,
+          34.9,
+          70
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-ny/snap-axle-d6-tip-ny.glb"
+    },
+    {
+      "name": "axle-tail",
+      "folder": "snap-axle-d6-tip-ny",
+      "place": {
+        "translate": [
+          -10,
+          25.6,
+          77
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-ny/snap-axle-d6-tip-ny.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 33,
+    "total": 33,
+    "at": "2026-12-05T21:12:17.247Z",
+    "checks": [
+      {
+        "label": "handle: reaches its stop at -80 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -80,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "handle: blocked 1° past the stop at -80 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -81,
+          "overlap": 3.404,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "handle: reaches its stop at 2.5 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 2.5,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "handle: blocked 1° past the stop at 2.5 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 3.5,
+          "overlap": 25.102,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "handle: motion study checked the whole range -81.5 to 3.5",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to 3.5"
+      },
+      {
+        "label": "handle: blocked at -81.5 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -81.5,
+            -80.5
+          ],
+          [
+            3.5,
+            3.5
+          ]
+        ],
+        "expected": "collision at -81.5"
+      },
+      {
+        "label": "handle: blocked at 3.5 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -81.5,
+            -80.5
+          ],
+          [
+            3.5,
+            3.5
+          ]
+        ],
+        "expected": "collision at 3.5"
+      },
+      {
+        "label": "handle: no collision inside -80 to 2.5 (motion study)",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "arm follows its profile as handle moves (±0.02)",
+        "pass": true,
+        "measured": "0→0 (want 0) -2→0.106 (want 0.106) -5→0.679 (want 0.679) -10→2.792 (want 2.792) -20→11.333 (want 11.333) -30→24.384 (want 24.384) -40→39.539 (want 39.539) -50→54.914 (want 54.914) -60→69.81 (want 69.81) -70→84.521 (want 84.521) -75→92.163 (want 92.163) -80→100.428 (want 100.428) 0→0 (want 0) 1→0.026 (want 0.026) 2→0.103 (want 0.103) 2.5→0.16 (want 0.16)",
+        "expected": "every point within 0.02"
+      },
+      {
+        "label": "toggle follows its profile as handle moves (±0.02)",
+        "pass": true,
+        "measured": "0→0 (want 0) -2→3.361 (want 3.361) -10→17.351 (want 17.351) -40→70.586 (want 70.586) -80→108.302 (want 108.302) 0→0 (want 0) 1→-1.66 (want -1.66) 2→-3.307 (want -3.307) 2.5→-4.125 (want -4.125)",
+        "expected": "every point within 0.02"
+      },
+      {
+        "label": "clamp-arm-r60 and work-block-10 never overlap along lock-in",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "clamp-arm-r60 keeps a 0 mm gap to work-block-10 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0",
+        "expected": "0 ± 0.02"
+      },
+      {
+        "label": "clamp-arm-r60 and work-block-10 never overlap along lock-in",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "clamp-arm-r60 keeps a 0.148 mm gap to work-block-10 where they touch (±0.02)",
+        "pass": true,
+        "measured": "5:0.148",
+        "expected": "0.148 ± 0.02"
+      },
+      {
+        "label": "clamp-handle-c18 and toggle-link-c27 never overlap along stroke",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "clamp-handle-c18 keeps a 0.3 mm gap to toggle-link-c27 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 10:0.3 20:0.3 30:0.3 40:0.3 50:0.3 60:0.3 70:0.3 80:0.3 90:0.3 100:0.3 110:0.3 120:0.3 130:0.3 140:0.3 150:0.3 160:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "toggle-link-c27 and clamp-arm-r60 never overlap along stroke",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "toggle-link-c27 keeps a 0.3 mm gap to clamp-arm-r60 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 10:0.3 20:0.3 30:0.3 40:0.3 50:0.3 60:0.3 70:0.3 80:0.3 90:0.3 100:0.3 110:0.3 120:0.3 130:0.3 140:0.3 150:0.3 160:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "channel-base-150x46 and clamp-arm-r60 never overlap along stroke",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "channel-base-150x46 keeps a 0.3 mm gap to clamp-arm-r60 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 10:0.3 20:0.3 30:0.3 40:0.3 50:0.3 60:0.3 70:0.3 80:0.3 90:0.3 100:0.3 110:0.3 120:0.3 130:0.3 140:0.3 150:0.3 160:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "channel-base-150x46 and clamp-handle-c18 never overlap along stroke",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "channel-base-150x46 keeps a 0.3 mm gap to clamp-handle-c18 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 10:0.3 20:0.3 30:0.3 40:0.3 50:0.3 60:0.3 70:0.3 90:0.3 100:0.3 110:0.3 120:0.3 130:0.3 140:0.3 150:0.3 160:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "motion study lock-in checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 5"
+      },
+      {
+        "label": "no part passes into another along lock-in",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study clear-a checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 20"
+      },
+      {
+        "label": "no part passes into another along clear-a",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study clear-b checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 22"
+      },
+      {
+        "label": "no part passes into another along clear-b",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study clear-c checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 24"
+      },
+      {
+        "label": "no part passes into another along clear-c",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study clear-d checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 26"
+      },
+      {
+        "label": "no part passes into another along clear-d",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "block-on-base",
+      "type": "rigid",
+      "a": {
+        "part": "channel-base-150x46",
+        "point": [
+          60,
+          23.4,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "work-block-10",
+        "point": [
+          60,
+          23.4,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-handle-in-base",
+      "type": "rigid",
+      "a": {
+        "part": "channel-base-150x46",
+        "point": [
+          -10,
+          -6.7,
+          32
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-handle",
+        "point": [
+          -10,
+          -6.7,
+          32
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-arm-in-base",
+      "type": "rigid",
+      "a": {
+        "part": "channel-base-150x46",
+        "point": [
+          0,
+          34.9,
+          70
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-arm",
+        "point": [
+          0,
+          34.9,
+          70
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-toggle-in-handle",
+      "type": "rigid",
+      "a": {
+        "part": "clamp-handle-c18",
+        "point": [
+          -10,
+          2.6,
+          50
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-toggle",
+        "point": [
+          -10,
+          2.6,
+          50
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-tail-in-arm",
+      "type": "rigid",
+      "a": {
+        "part": "clamp-arm-r60",
+        "point": [
+          -10,
+          25.6,
+          77
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-tail",
+        "point": [
+          -10,
+          25.6,
+          77
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "handle",
+      "type": "revolute",
+      "a": {
+        "part": "channel-base-150x46",
+        "point": [
+          -10,
+          0.3,
+          32
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "clamp-handle-c18",
+        "point": [
+          -10,
+          0.3,
+          32
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "toggle",
+      "type": "revolute",
+      "a": {
+        "part": "clamp-handle-c18",
+        "point": [
+          -10,
+          9.6,
+          50
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "toggle-link-c27",
+        "point": [
+          -10,
+          9.6,
+          50
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "tail-pin",
+      "type": "revolute",
+      "a": {
+        "part": "toggle-link-c27",
+        "point": [
+          -10,
+          18.9,
+          77
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "clamp-arm-r60",
+        "point": [
+          -10,
+          18.9,
+          77
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "arm",
+      "type": "revolute",
+      "a": {
+        "part": "channel-base-150x46",
+        "point": [
+          0,
+          18.9,
+          70
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "clamp-arm-r60",
+        "point": [
+          0,
+          18.9,
+          70
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "work-block-10",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "the 10 mm work block drops onto the plate in front of the walls"
+    },
+    {
+      "part": "clamp-handle-c18",
+      "from": [
+        0,
+        0,
+        110
+      ],
+      "note": "handle drops into the channel against the left wall, crank up, grip back over the low post"
+    },
+    {
+      "part": "axle-handle",
+      "from": [
+        0,
+        -40,
+        0
+      ],
+      "note": "axle goes in through the left wall and clicks on the handle hub"
+    },
+    {
+      "part": "toggle-link-c27",
+      "from": [
+        0,
+        0,
+        110
+      ],
+      "note": "link drops onto the handle's front face, its lower bore over the crank-pin bore"
+    },
+    {
+      "part": "axle-toggle",
+      "from": [
+        0,
+        -40,
+        0
+      ],
+      "note": "axle goes in through the left wall's access hole, the handle and the link, and clicks"
+    },
+    {
+      "part": "clamp-arm-r60",
+      "from": [
+        0,
+        0,
+        110
+      ],
+      "note": "arm drops in against the right wall, pad onto the work block, tail bore over the link's upper bore"
+    },
+    {
+      "part": "axle-arm",
+      "from": [
+        0,
+        40,
+        0
+      ],
+      "note": "axle goes in through the right wall and clicks on the arm hub"
+    },
+    {
+      "part": "axle-tail",
+      "from": [
+        0,
+        40,
+        0
+      ],
+      "note": "axle goes in through the right wall's access hole, the arm tail and the link, and clicks"
+    }
+  ],
+  "drives": [
+    {
+      "name": "stroke",
+      "steps": 163,
+      "keys": [
+        {
+          "joint": "handle",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              80,
+              -80
+            ],
+            [
+              163,
+              2.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lock-in",
+      "steps": 5,
+      "keys": [
+        {
+          "joint": "handle",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              2.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-a",
+      "steps": 20,
+      "keys": [
+        {
+          "joint": "handle",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              -20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-b",
+      "steps": 22,
+      "keys": [
+        {
+          "joint": "handle",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              -20
+            ],
+            [
+              22,
+              -40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-c",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "handle",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              -40
+            ],
+            [
+              24,
+              -60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-d",
+      "steps": 26,
+      "keys": [
+        {
+          "joint": "handle",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              -60
+            ],
+            [
+              26,
+              -80
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "drive": "handle",
+      "follow": "arm",
+      "tolerance": 0.02,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0.106
+        ],
+        [
+          -5,
+          0.679
+        ],
+        [
+          -10,
+          2.792
+        ],
+        [
+          -20,
+          11.333
+        ],
+        [
+          -30,
+          24.384
+        ],
+        [
+          -40,
+          39.539
+        ],
+        [
+          -50,
+          54.914
+        ],
+        [
+          -60,
+          69.81
+        ],
+        [
+          -70,
+          84.521
+        ],
+        [
+          -75,
+          92.163
+        ],
+        [
+          -80,
+          100.428
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0.026
+        ],
+        [
+          2,
+          0.103
+        ],
+        [
+          2.5,
+          0.16
+        ]
+      ]
+    },
+    {
+      "drive": "handle",
+      "follow": "toggle",
+      "tolerance": 0.02,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          3.361
+        ],
+        [
+          -10,
+          17.351
+        ],
+        [
+          -40,
+          70.586
+        ],
+        [
+          -80,
+          108.302
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -1.66
+        ],
+        [
+          2,
+          -3.307
+        ],
+        [
+          2.5,
+          -4.125
+        ]
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "joint": "handle",
+      "min": -80,
+      "max": 2.5,
+      "tolerance": 0.5
+    }
+  ]
+}

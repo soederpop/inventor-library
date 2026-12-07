@@ -1,0 +1,3603 @@
+{
+  "rung": 57,
+  "id": "57-planetary-gearbox",
+  "title": "Planetary gearbox",
+  "slug": "planetary-gearbox",
+  "description": "A printed single-stage planetary gearbox with a ratio of 4:1: a sun gear on the input shaft, three or four planets on a carrier, and a fixed ring gear in the housing.",
+  "axis": "an epicyclic train, three members and one held",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "housing",
+      "folder": "ring-housing-m1p25-z60-stub-d80",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/ring-housing-m1p25-z60-stub-d80/ring-housing-m1p25-z60-stub-d80.glb"
+    },
+    {
+      "name": "sun-shaft",
+      "folder": "sun-shaft-m1p25-z20-stub",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/sun-shaft-m1p25-z20-stub/sun-shaft-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "planet-gear-1",
+      "folder": "planet-gear-m1p25-z20-stub",
+      "place": {
+        "translate": [
+          25,
+          0,
+          6
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "planet-gear-2",
+      "folder": "planet-gear-m1p25-z20-stub",
+      "place": {
+        "translate": [
+          0,
+          25,
+          6
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "planet-gear-3",
+      "folder": "planet-gear-m1p25-z20-stub",
+      "place": {
+        "translate": [
+          -25,
+          0,
+          6
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "planet-gear-4",
+      "folder": "planet-gear-m1p25-z20-stub",
+      "place": {
+        "translate": [
+          0,
+          -25,
+          6
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "planet-carrier",
+      "folder": "planet-carrier-4p-r25",
+      "place": {
+        "translate": [
+          0,
+          0,
+          14.7
+        ]
+      },
+      "glb": "../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.glb"
+    },
+    {
+      "name": "axle-1",
+      "folder": "snap-axle-d6-tip-down",
+      "place": {
+        "translate": [
+          25,
+          0,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "axle-2",
+      "folder": "snap-axle-d6-tip-down",
+      "place": {
+        "translate": [
+          0,
+          25,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "axle-3",
+      "folder": "snap-axle-d6-tip-down",
+      "place": {
+        "translate": [
+          -25,
+          0,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "axle-4",
+      "folder": "snap-axle-d6-tip-down",
+      "place": {
+        "translate": [
+          0,
+          -25,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "twist-cover",
+      "folder": "twist-cover-d80",
+      "place": {
+        "translate": [
+          0,
+          0,
+          21.3
+        ]
+      },
+      "glb": "../../parts/twist-cover-d80/twist-cover-d80.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 78,
+    "total": 78,
+    "at": "2026-12-07T08:05:25.480Z",
+    "checks": [
+      {
+        "label": "input: moves freely -4.5 to 364.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "input: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "0:0.300 5:0.300 10:0.300 15:0.300 20:0.300 25:0.300 30:0.300 35:0.300 40:0.300 45:0.300 50:0.300 55:0.300 60:0.300 65:0.300 70:0.300 75:0.300 80:0.300 85:0.300 90:0.300 95:0.300 100:0.300 105:0.300 110:0.300 115:0.300 120:0.300 125:0.300 130:0.300 135:0.300 140:0.300 145:0.300 150:0.300 155:0.300 160:0.300 165:0.300 170:0.300 175:0.300 180:0.300 185:0.300 190:0.300 195:0.300 200:0.300 205:0.300 210:0.300 215:0.300 220:0.300 225:0.300 230:0.300 235:0.300 240:0.300 245:0.300 250:0.300 255:0.300 260:0.300 265:0.300 270:0.300 275:0.300 280:0.300 285:0.300 290:0.300 295:0.300 300:0.300 305:0.300 310:0.300 315:0.300 320:0.300 325:0.300 330:0.300 335:0.300 340:0.300 345:0.300 350:0.300 355:0.300 360:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "input: moves freely 355.5 to 724.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "input: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "360:0.300 365:0.300 370:0.300 375:0.300 380:0.300 385:0.300 390:0.300 395:0.300 400:0.300 405:0.300 410:0.300 415:0.300 420:0.300 425:0.300 430:0.300 435:0.300 440:0.300 445:0.300 450:0.300 455:0.300 460:0.300 465:0.300 470:0.300 475:0.300 480:0.300 485:0.300 490:0.300 495:0.300 500:0.300 505:0.300 510:0.300 515:0.300 520:0.300 525:0.300 530:0.300 535:0.300 540:0.300 545:0.300 550:0.300 555:0.300 560:0.300 565:0.300 570:0.300 575:0.300 580:0.300 585:0.300 590:0.300 595:0.300 600:0.300 605:0.300 610:0.300 615:0.300 620:0.300 625:0.300 630:0.300 635:0.300 640:0.300 645:0.300 650:0.300 655:0.300 660:0.300 665:0.300 670:0.300 675:0.300 680:0.300 685:0.300 690:0.300 695:0.300 700:0.300 705:0.300 710:0.300 715:0.300 720:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "input: moves freely 715.5 to 1084.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "input: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "720:0.300 725:0.300 730:0.300 735:0.300 740:0.300 745:0.300 750:0.300 755:0.300 760:0.300 765:0.300 770:0.300 775:0.300 780:0.300 785:0.300 790:0.300 795:0.300 800:0.300 805:0.300 810:0.300 815:0.300 820:0.300 825:0.300 830:0.300 835:0.300 840:0.300 845:0.300 850:0.300 855:0.300 860:0.300 865:0.300 870:0.300 875:0.300 880:0.300 885:0.300 890:0.300 895:0.300 900:0.300 905:0.300 910:0.300 915:0.300 920:0.300 925:0.300 930:0.300 935:0.300 940:0.300 945:0.300 950:0.300 955:0.300 960:0.300 965:0.300 970:0.300 975:0.300 980:0.300 985:0.300 990:0.300 995:0.300 1000:0.300 1005:0.300 1010:0.300 1015:0.300 1020:0.300 1025:0.300 1030:0.300 1035:0.300 1040:0.300 1045:0.300 1050:0.300 1055:0.300 1060:0.300 1065:0.300 1070:0.300 1075:0.300 1080:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "input: moves freely 1075.5 to 1444.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "input: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "1080:0.300 1085:0.300 1090:0.300 1095:0.300 1100:0.300 1105:0.300 1110:0.300 1115:0.300 1120:0.300 1125:0.300 1130:0.300 1135:0.300 1140:0.300 1145:0.300 1150:0.300 1155:0.300 1160:0.300 1165:0.300 1170:0.300 1175:0.300 1180:0.300 1185:0.300 1190:0.300 1195:0.300 1200:0.300 1205:0.300 1210:0.300 1215:0.300 1220:0.300 1225:0.300 1230:0.300 1235:0.300 1240:0.300 1245:0.300 1250:0.300 1255:0.300 1260:0.300 1265:0.300 1270:0.300 1275:0.300 1280:0.300 1285:0.300 1290:0.300 1295:0.300 1300:0.300 1305:0.300 1310:0.300 1315:0.300 1320:0.300 1325:0.300 1330:0.300 1335:0.300 1340:0.300 1345:0.300 1350:0.300 1355:0.300 1360:0.300 1365:0.300 1370:0.300 1375:0.300 1380:0.300 1385:0.300 1390:0.300 1395:0.300 1400:0.300 1405:0.300 1410:0.300 1415:0.300 1420:0.300 1425:0.300 1430:0.300 1435:0.300 1440:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "output follows input at ratio 0.25",
+        "pass": true,
+        "measured": "0→0 360→90 720→180 1080→270 1440→360",
+        "expected": 0.25
+      },
+      {
+        "label": "planet-1 follows input at ratio -0.75",
+        "pass": true,
+        "measured": "0→0 360→-270 720→-540 1080→-810 1440→-1080",
+        "expected": -0.75
+      },
+      {
+        "label": "planet-2 follows input at ratio -0.75",
+        "pass": true,
+        "measured": "0→0 360→-270 720→-540 1080→-810 1440→-1080",
+        "expected": -0.75
+      },
+      {
+        "label": "planet-3 follows input at ratio -0.75",
+        "pass": true,
+        "measured": "0→0 360→-270 720→-540 1080→-810 1440→-1080",
+        "expected": -0.75
+      },
+      {
+        "label": "planet-4 follows input at ratio -0.75",
+        "pass": true,
+        "measured": "0→0 360→-270 720→-540 1080→-810 1440→-1080",
+        "expected": -0.75
+      },
+      {
+        "label": "sun-shaft and planet-gear-1 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-1 and housing never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-1 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-2 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-2 and housing never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-2 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-3 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-3 and housing never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-3 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-4 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-4 and housing never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-4 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-1 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-1 and housing never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-1 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-2 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-2 and housing never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-2 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-3 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-3 and housing never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-3 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-4 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-4 and housing never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-4 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-1 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-1 and housing never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-1 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-2 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-2 and housing never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-2 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-3 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-3 and housing never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-3 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-4 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-4 and housing never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-4 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-1 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-1 and housing never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-1 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-2 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-2 and housing never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-2 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-3 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-3 and housing never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-3 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "sun-shaft and planet-gear-4 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "sun-shaft keeps a 0.35 mm gap to planet-gear-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "planet-gear-4 and housing never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "planet-gear-4 keeps a 0.35 mm gap to housing where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.35 ± 0.15"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": {
+    "pass": true,
+    "passed": 55,
+    "total": 55,
+    "at": "2026-12-07T08:13:40.096Z",
+    "checks": [
+      {
+        "label": "Godot ran every scenario",
+        "pass": true,
+        "measured": {
+          "scenarios": 3,
+          "errors": [],
+          "exitCode": 0,
+          "ticks": 480
+        },
+        "expected": 3
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: coupling input>output held within 1",
+        "pass": true,
+        "measured": 0.58,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: coupling input>planet-1 held within 1",
+        "pass": true,
+        "measured": 0.194,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: coupling input>planet-2 held within 1",
+        "pass": true,
+        "measured": 0.194,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: coupling input>planet-3 held within 1",
+        "pass": true,
+        "measured": 0.194,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: coupling input>planet-4 held within 1",
+        "pass": true,
+        "measured": 0.194,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint axle-1-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint axle-2-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint axle-3-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint axle-4-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint cover-lock held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint planet-1 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint planet-2 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint planet-3 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: joint planet-4 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: input stays between -2 and 2",
+        "pass": true,
+        "measured": {
+          "min": 0,
+          "max": 0.79
+        },
+        "expected": [
+          -2,
+          2
+        ]
+      },
+      {
+        "label": "stalls at 57 N·mm against 200 N·mm: output stays between -1 and 1",
+        "pass": true,
+        "measured": {
+          "min": -0.23,
+          "max": 0
+        },
+        "expected": [
+          -1,
+          1
+        ]
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: coupling input>output held within 1",
+        "pass": true,
+        "measured": 0.57,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: coupling input>planet-1 held within 1",
+        "pass": true,
+        "measured": 0.214,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: coupling input>planet-2 held within 1",
+        "pass": true,
+        "measured": 0.214,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: coupling input>planet-3 held within 1",
+        "pass": true,
+        "measured": 0.214,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: coupling input>planet-4 held within 1",
+        "pass": true,
+        "measured": 0.214,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint axle-1-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint axle-2-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint axle-3-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint axle-4-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint cover-lock held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint planet-1 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint planet-2 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint planet-3 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: joint planet-4 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: input reaches 30 by 1.4 s",
+        "pass": true,
+        "measured": {
+          "at": 0.2333,
+          "value": 30.49
+        },
+        "expected": 30
+      },
+      {
+        "label": "starts at 64 N·mm against 200 N·mm: output reaches 7.5 by 1.4 s",
+        "pass": true,
+        "measured": {
+          "at": 0.2167,
+          "value": 6.67
+        },
+        "expected": 7.5
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: coupling input>output held within 1",
+        "pass": true,
+        "measured": 0.593,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: coupling input>planet-1 held within 1",
+        "pass": true,
+        "measured": 0.251,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: coupling input>planet-2 held within 1",
+        "pass": true,
+        "measured": 0.251,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: coupling input>planet-3 held within 1",
+        "pass": true,
+        "measured": 0.251,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: coupling input>planet-4 held within 1",
+        "pass": true,
+        "measured": 0.251,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint axle-1-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint axle-2-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint axle-3-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint axle-4-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint cover-lock held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint planet-1 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint planet-2 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint planet-3 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: joint planet-4 held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: input reaches 1440 by 4 s",
+        "pass": true,
+        "measured": {
+          "at": 2.55,
+          "value": 1447.63
+        },
+        "expected": 1440
+      },
+      {
+        "label": "four input turns at 75 N·mm against 200 N·mm: output reaches 360 by 4 s",
+        "pass": true,
+        "measured": {
+          "at": 2.5333,
+          "value": 359.11
+        },
+        "expected": 360
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "stalls at 57 N·mm against 200 N·mm",
+        "seconds": 1,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "output": 0,
+            "planet-1": 0,
+            "planet-2": 0,
+            "planet-3": 0,
+            "planet-4": 0
+          },
+          {
+            "t": 0.0333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.0667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.1,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.1333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.1667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.2,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.2333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.2667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.3,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.3333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.3667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.4,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.4333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.4667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.5,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.5333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.5667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.6,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.6333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.6667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.7,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.7333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.7667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.8,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.8333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.8667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.9,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.9333,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 0.9667,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          },
+          {
+            "t": 1,
+            "input": 0.79,
+            "output": -0.23,
+            "planet-1": -0.53,
+            "planet-2": -0.53,
+            "planet-3": -0.53,
+            "planet-4": -0.53
+          }
+        ]
+      },
+      {
+        "name": "starts at 64 N·mm against 200 N·mm",
+        "seconds": 1.5,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "output": 0,
+            "planet-1": 0,
+            "planet-2": 0,
+            "planet-3": 0,
+            "planet-4": 0
+          },
+          {
+            "t": 0.0333,
+            "input": 4.89,
+            "output": 0.8,
+            "planet-1": -3.6,
+            "planet-2": -3.6,
+            "planet-3": -3.6,
+            "planet-4": -3.6
+          },
+          {
+            "t": 0.0667,
+            "input": 9.16,
+            "output": 1.87,
+            "planet-1": -6.8,
+            "planet-2": -6.8,
+            "planet-3": -6.8,
+            "planet-4": -6.8
+          },
+          {
+            "t": 0.1,
+            "input": 13.43,
+            "output": 2.93,
+            "planet-1": -10,
+            "planet-2": -10,
+            "planet-3": -10,
+            "planet-4": -10
+          },
+          {
+            "t": 0.1333,
+            "input": 17.69,
+            "output": 4,
+            "planet-1": -13.2,
+            "planet-2": -13.2,
+            "planet-3": -13.2,
+            "planet-4": -13.2
+          },
+          {
+            "t": 0.1667,
+            "input": 21.96,
+            "output": 5.07,
+            "planet-1": -16.4,
+            "planet-2": -16.4,
+            "planet-3": -16.4,
+            "planet-4": -16.4
+          },
+          {
+            "t": 0.2,
+            "input": 26.22,
+            "output": 6.13,
+            "planet-1": -19.6,
+            "planet-2": -19.6,
+            "planet-3": -19.6,
+            "planet-4": -19.6
+          },
+          {
+            "t": 0.2333,
+            "input": 30.49,
+            "output": 7.2,
+            "planet-1": -22.8,
+            "planet-2": -22.8,
+            "planet-3": -22.8,
+            "planet-4": -22.8
+          },
+          {
+            "t": 0.2667,
+            "input": 34.76,
+            "output": 8.27,
+            "planet-1": -26,
+            "planet-2": -26,
+            "planet-3": -26,
+            "planet-4": -26
+          },
+          {
+            "t": 0.3,
+            "input": 39.02,
+            "output": 9.33,
+            "planet-1": -29.2,
+            "planet-2": -29.2,
+            "planet-3": -29.2,
+            "planet-4": -29.2
+          },
+          {
+            "t": 0.3333,
+            "input": 43.29,
+            "output": 10.4,
+            "planet-1": -32.4,
+            "planet-2": -32.4,
+            "planet-3": -32.4,
+            "planet-4": -32.4
+          },
+          {
+            "t": 0.3667,
+            "input": 47.56,
+            "output": 11.47,
+            "planet-1": -35.6,
+            "planet-2": -35.6,
+            "planet-3": -35.6,
+            "planet-4": -35.6
+          },
+          {
+            "t": 0.4,
+            "input": 51.82,
+            "output": 12.53,
+            "planet-1": -38.8,
+            "planet-2": -38.8,
+            "planet-3": -38.8,
+            "planet-4": -38.8
+          },
+          {
+            "t": 0.4333,
+            "input": 56.09,
+            "output": 13.6,
+            "planet-1": -42,
+            "planet-2": -42,
+            "planet-3": -42,
+            "planet-4": -42
+          },
+          {
+            "t": 0.4667,
+            "input": 60.36,
+            "output": 14.67,
+            "planet-1": -45.2,
+            "planet-2": -45.2,
+            "planet-3": -45.2,
+            "planet-4": -45.2
+          },
+          {
+            "t": 0.5,
+            "input": 64.62,
+            "output": 15.73,
+            "planet-1": -48.4,
+            "planet-2": -48.4,
+            "planet-3": -48.4,
+            "planet-4": -48.4
+          },
+          {
+            "t": 0.5333,
+            "input": 68.89,
+            "output": 16.8,
+            "planet-1": -51.59,
+            "planet-2": -51.59,
+            "planet-3": -51.59,
+            "planet-4": -51.59
+          },
+          {
+            "t": 0.5667,
+            "input": 73.16,
+            "output": 17.87,
+            "planet-1": -54.79,
+            "planet-2": -54.79,
+            "planet-3": -54.79,
+            "planet-4": -54.79
+          },
+          {
+            "t": 0.6,
+            "input": 77.42,
+            "output": 18.93,
+            "planet-1": -57.99,
+            "planet-2": -57.99,
+            "planet-3": -57.99,
+            "planet-4": -57.99
+          },
+          {
+            "t": 0.6333,
+            "input": 81.69,
+            "output": 20,
+            "planet-1": -61.19,
+            "planet-2": -61.19,
+            "planet-3": -61.19,
+            "planet-4": -61.19
+          },
+          {
+            "t": 0.6667,
+            "input": 85.96,
+            "output": 21.07,
+            "planet-1": -64.39,
+            "planet-2": -64.39,
+            "planet-3": -64.39,
+            "planet-4": -64.39
+          },
+          {
+            "t": 0.7,
+            "input": 90.22,
+            "output": 22.13,
+            "planet-1": -67.59,
+            "planet-2": -67.59,
+            "planet-3": -67.59,
+            "planet-4": -67.59
+          },
+          {
+            "t": 0.7333,
+            "input": 94.49,
+            "output": 23.2,
+            "planet-1": -70.79,
+            "planet-2": -70.79,
+            "planet-3": -70.79,
+            "planet-4": -70.79
+          },
+          {
+            "t": 0.7667,
+            "input": 98.76,
+            "output": 24.27,
+            "planet-1": -73.99,
+            "planet-2": -73.99,
+            "planet-3": -73.99,
+            "planet-4": -73.99
+          },
+          {
+            "t": 0.8,
+            "input": 103.02,
+            "output": 25.33,
+            "planet-1": -77.19,
+            "planet-2": -77.19,
+            "planet-3": -77.19,
+            "planet-4": -77.19
+          },
+          {
+            "t": 0.8333,
+            "input": 107.29,
+            "output": 26.4,
+            "planet-1": -80.39,
+            "planet-2": -80.39,
+            "planet-3": -80.39,
+            "planet-4": -80.39
+          },
+          {
+            "t": 0.8667,
+            "input": 111.56,
+            "output": 27.47,
+            "planet-1": -83.59,
+            "planet-2": -83.59,
+            "planet-3": -83.59,
+            "planet-4": -83.59
+          },
+          {
+            "t": 0.9,
+            "input": 115.82,
+            "output": 28.53,
+            "planet-1": -86.79,
+            "planet-2": -86.79,
+            "planet-3": -86.79,
+            "planet-4": -86.79
+          },
+          {
+            "t": 0.9333,
+            "input": 120.09,
+            "output": 29.6,
+            "planet-1": -89.99,
+            "planet-2": -89.99,
+            "planet-3": -89.99,
+            "planet-4": -89.99
+          },
+          {
+            "t": 0.9667,
+            "input": 124.36,
+            "output": 30.67,
+            "planet-1": -93.19,
+            "planet-2": -93.2,
+            "planet-3": -93.19,
+            "planet-4": -93.19
+          },
+          {
+            "t": 1,
+            "input": 128.62,
+            "output": 31.73,
+            "planet-1": -96.39,
+            "planet-2": -96.39,
+            "planet-3": -96.4,
+            "planet-4": -96.4
+          },
+          {
+            "t": 1.0333,
+            "input": 132.89,
+            "output": 32.8,
+            "planet-1": -99.6,
+            "planet-2": -99.6,
+            "planet-3": -99.6,
+            "planet-4": -99.6
+          },
+          {
+            "t": 1.0667,
+            "input": 137.16,
+            "output": 33.87,
+            "planet-1": -102.8,
+            "planet-2": -102.8,
+            "planet-3": -102.8,
+            "planet-4": -102.8
+          },
+          {
+            "t": 1.1,
+            "input": 141.42,
+            "output": 34.93,
+            "planet-1": -106,
+            "planet-2": -106,
+            "planet-3": -106,
+            "planet-4": -106
+          },
+          {
+            "t": 1.1333,
+            "input": 145.69,
+            "output": 36,
+            "planet-1": -109.2,
+            "planet-2": -109.2,
+            "planet-3": -109.2,
+            "planet-4": -109.2
+          },
+          {
+            "t": 1.1667,
+            "input": 149.96,
+            "output": 37.07,
+            "planet-1": -112.4,
+            "planet-2": -112.4,
+            "planet-3": -112.4,
+            "planet-4": -112.4
+          },
+          {
+            "t": 1.2,
+            "input": 154.22,
+            "output": 38.13,
+            "planet-1": -115.6,
+            "planet-2": -115.6,
+            "planet-3": -115.6,
+            "planet-4": -115.6
+          },
+          {
+            "t": 1.2333,
+            "input": 158.49,
+            "output": 39.2,
+            "planet-1": -118.8,
+            "planet-2": -118.8,
+            "planet-3": -118.8,
+            "planet-4": -118.8
+          },
+          {
+            "t": 1.2667,
+            "input": 162.76,
+            "output": 40.27,
+            "planet-1": -122,
+            "planet-2": -122,
+            "planet-3": -122,
+            "planet-4": -122
+          },
+          {
+            "t": 1.3,
+            "input": 167.02,
+            "output": 41.33,
+            "planet-1": -125.2,
+            "planet-2": -125.2,
+            "planet-3": -125.2,
+            "planet-4": -125.2
+          },
+          {
+            "t": 1.3333,
+            "input": 171.29,
+            "output": 42.4,
+            "planet-1": -128.4,
+            "planet-2": -128.4,
+            "planet-3": -128.4,
+            "planet-4": -128.4
+          },
+          {
+            "t": 1.3667,
+            "input": 175.56,
+            "output": 43.47,
+            "planet-1": -131.6,
+            "planet-2": -131.6,
+            "planet-3": -131.6,
+            "planet-4": -131.6
+          },
+          {
+            "t": 1.4,
+            "input": 179.82,
+            "output": 44.53,
+            "planet-1": -134.8,
+            "planet-2": -134.8,
+            "planet-3": -134.8,
+            "planet-4": -134.8
+          },
+          {
+            "t": 1.4333,
+            "input": 184.09,
+            "output": 45.6,
+            "planet-1": -138,
+            "planet-2": -138,
+            "planet-3": -138,
+            "planet-4": -138
+          },
+          {
+            "t": 1.4667,
+            "input": 188.36,
+            "output": 46.67,
+            "planet-1": -141.2,
+            "planet-2": -141.2,
+            "planet-3": -141.2,
+            "planet-4": -141.2
+          },
+          {
+            "t": 1.5,
+            "input": 192.62,
+            "output": 47.73,
+            "planet-1": -144.4,
+            "planet-2": -144.4,
+            "planet-3": -144.4,
+            "planet-4": -144.4
+          }
+        ]
+      },
+      {
+        "name": "four input turns at 75 N·mm against 200 N·mm",
+        "seconds": 4.5,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "output": 0,
+            "planet-1": 0,
+            "planet-2": 0,
+            "planet-3": 0,
+            "planet-4": 0
+          },
+          {
+            "t": 0.0333,
+            "input": 18.16,
+            "output": 4.11,
+            "planet-1": -13.55,
+            "planet-2": -13.55,
+            "planet-3": -13.55,
+            "planet-4": -13.55
+          },
+          {
+            "t": 0.0667,
+            "input": 37.1,
+            "output": 8.85,
+            "planet-1": -27.75,
+            "planet-2": -27.75,
+            "planet-3": -27.75,
+            "planet-4": -27.75
+          },
+          {
+            "t": 0.1,
+            "input": 56.03,
+            "output": 13.58,
+            "planet-1": -41.95,
+            "planet-2": -41.95,
+            "planet-3": -41.95,
+            "planet-4": -41.95
+          },
+          {
+            "t": 0.1333,
+            "input": 74.96,
+            "output": 18.31,
+            "planet-1": -56.15,
+            "planet-2": -56.15,
+            "planet-3": -56.15,
+            "planet-4": -56.15
+          },
+          {
+            "t": 0.1667,
+            "input": 93.9,
+            "output": 23.05,
+            "planet-1": -70.35,
+            "planet-2": -70.35,
+            "planet-3": -70.35,
+            "planet-4": -70.35
+          },
+          {
+            "t": 0.2,
+            "input": 112.83,
+            "output": 27.78,
+            "planet-1": -84.55,
+            "planet-2": -84.55,
+            "planet-3": -84.55,
+            "planet-4": -84.55
+          },
+          {
+            "t": 0.2333,
+            "input": 131.76,
+            "output": 32.51,
+            "planet-1": -98.75,
+            "planet-2": -98.75,
+            "planet-3": -98.75,
+            "planet-4": -98.75
+          },
+          {
+            "t": 0.2667,
+            "input": 150.7,
+            "output": 37.25,
+            "planet-1": -112.95,
+            "planet-2": -112.95,
+            "planet-3": -112.95,
+            "planet-4": -112.95
+          },
+          {
+            "t": 0.3,
+            "input": 169.63,
+            "output": 41.98,
+            "planet-1": -127.15,
+            "planet-2": -127.15,
+            "planet-3": -127.15,
+            "planet-4": -127.15
+          },
+          {
+            "t": 0.3333,
+            "input": 188.56,
+            "output": 46.71,
+            "planet-1": -141.35,
+            "planet-2": -141.35,
+            "planet-3": -141.35,
+            "planet-4": -141.35
+          },
+          {
+            "t": 0.3667,
+            "input": 207.5,
+            "output": 51.45,
+            "planet-1": -155.55,
+            "planet-2": -155.55,
+            "planet-3": -155.55,
+            "planet-4": -155.55
+          },
+          {
+            "t": 0.4,
+            "input": 226.43,
+            "output": 56.18,
+            "planet-1": -169.75,
+            "planet-2": -169.75,
+            "planet-3": -169.75,
+            "planet-4": -169.75
+          },
+          {
+            "t": 0.4333,
+            "input": 245.36,
+            "output": 60.91,
+            "planet-1": -183.95,
+            "planet-2": -183.95,
+            "planet-3": -183.95,
+            "planet-4": -183.95
+          },
+          {
+            "t": 0.4667,
+            "input": 264.3,
+            "output": 65.65,
+            "planet-1": -198.15,
+            "planet-2": -198.15,
+            "planet-3": -198.15,
+            "planet-4": -198.15
+          },
+          {
+            "t": 0.5,
+            "input": 283.23,
+            "output": 70.38,
+            "planet-1": -212.35,
+            "planet-2": -212.35,
+            "planet-3": -212.35,
+            "planet-4": -212.35
+          },
+          {
+            "t": 0.5333,
+            "input": 302.16,
+            "output": 75.11,
+            "planet-1": -226.55,
+            "planet-2": -226.55,
+            "planet-3": -226.55,
+            "planet-4": -226.55
+          },
+          {
+            "t": 0.5667,
+            "input": 321.1,
+            "output": 79.85,
+            "planet-1": -240.75,
+            "planet-2": -240.75,
+            "planet-3": -240.75,
+            "planet-4": -240.75
+          },
+          {
+            "t": 0.6,
+            "input": 340.03,
+            "output": 84.58,
+            "planet-1": -254.95,
+            "planet-2": -254.95,
+            "planet-3": -254.95,
+            "planet-4": -254.95
+          },
+          {
+            "t": 0.6333,
+            "input": 358.96,
+            "output": 89.31,
+            "planet-1": -269.15,
+            "planet-2": -269.15,
+            "planet-3": -269.15,
+            "planet-4": -269.15
+          },
+          {
+            "t": 0.6667,
+            "input": 377.9,
+            "output": 94.05,
+            "planet-1": -283.35,
+            "planet-2": -283.35,
+            "planet-3": -283.35,
+            "planet-4": -283.35
+          },
+          {
+            "t": 0.7,
+            "input": 396.83,
+            "output": 98.78,
+            "planet-1": -297.55,
+            "planet-2": -297.55,
+            "planet-3": -297.55,
+            "planet-4": -297.55
+          },
+          {
+            "t": 0.7333,
+            "input": 415.76,
+            "output": 103.51,
+            "planet-1": -311.75,
+            "planet-2": -311.75,
+            "planet-3": -311.75,
+            "planet-4": -311.75
+          },
+          {
+            "t": 0.7667,
+            "input": 434.7,
+            "output": 108.25,
+            "planet-1": -325.95,
+            "planet-2": -325.95,
+            "planet-3": -325.95,
+            "planet-4": -325.95
+          },
+          {
+            "t": 0.8,
+            "input": 453.63,
+            "output": 112.98,
+            "planet-1": -340.15,
+            "planet-2": -340.15,
+            "planet-3": -340.15,
+            "planet-4": -340.15
+          },
+          {
+            "t": 0.8333,
+            "input": 472.56,
+            "output": 117.71,
+            "planet-1": -354.35,
+            "planet-2": -354.35,
+            "planet-3": -354.35,
+            "planet-4": -354.35
+          },
+          {
+            "t": 0.8667,
+            "input": 491.5,
+            "output": 122.45,
+            "planet-1": -368.55,
+            "planet-2": -368.55,
+            "planet-3": -368.55,
+            "planet-4": -368.55
+          },
+          {
+            "t": 0.9,
+            "input": 510.43,
+            "output": 127.18,
+            "planet-1": -382.75,
+            "planet-2": -382.75,
+            "planet-3": -382.75,
+            "planet-4": -382.75
+          },
+          {
+            "t": 0.9333,
+            "input": 529.36,
+            "output": 131.91,
+            "planet-1": -396.95,
+            "planet-2": -396.95,
+            "planet-3": -396.95,
+            "planet-4": -396.95
+          },
+          {
+            "t": 0.9667,
+            "input": 548.3,
+            "output": 136.65,
+            "planet-1": -411.15,
+            "planet-2": -411.15,
+            "planet-3": -411.15,
+            "planet-4": -411.15
+          },
+          {
+            "t": 1,
+            "input": 567.23,
+            "output": 141.38,
+            "planet-1": -425.35,
+            "planet-2": -425.35,
+            "planet-3": -425.35,
+            "planet-4": -425.35
+          },
+          {
+            "t": 1.0333,
+            "input": 586.16,
+            "output": 146.11,
+            "planet-1": -439.55,
+            "planet-2": -439.55,
+            "planet-3": -439.55,
+            "planet-4": -439.55
+          },
+          {
+            "t": 1.0667,
+            "input": 605.1,
+            "output": 150.85,
+            "planet-1": -453.75,
+            "planet-2": -453.75,
+            "planet-3": -453.75,
+            "planet-4": -453.75
+          },
+          {
+            "t": 1.1,
+            "input": 624.03,
+            "output": 155.58,
+            "planet-1": -467.95,
+            "planet-2": -467.95,
+            "planet-3": -467.95,
+            "planet-4": -467.95
+          },
+          {
+            "t": 1.1333,
+            "input": 642.96,
+            "output": 160.31,
+            "planet-1": -482.15,
+            "planet-2": -482.15,
+            "planet-3": -482.15,
+            "planet-4": -482.15
+          },
+          {
+            "t": 1.1667,
+            "input": 661.9,
+            "output": 165.05,
+            "planet-1": -496.35,
+            "planet-2": -496.35,
+            "planet-3": -496.35,
+            "planet-4": -496.35
+          },
+          {
+            "t": 1.2,
+            "input": 680.83,
+            "output": 169.78,
+            "planet-1": -510.55,
+            "planet-2": -510.55,
+            "planet-3": -510.55,
+            "planet-4": -510.55
+          },
+          {
+            "t": 1.2333,
+            "input": 699.76,
+            "output": 174.51,
+            "planet-1": -524.75,
+            "planet-2": -524.75,
+            "planet-3": -524.75,
+            "planet-4": -524.75
+          },
+          {
+            "t": 1.2667,
+            "input": 718.7,
+            "output": 179.25,
+            "planet-1": -538.95,
+            "planet-2": -538.95,
+            "planet-3": -538.95,
+            "planet-4": -538.95
+          },
+          {
+            "t": 1.3,
+            "input": 737.63,
+            "output": 183.98,
+            "planet-1": -553.15,
+            "planet-2": -553.15,
+            "planet-3": -553.15,
+            "planet-4": -553.15
+          },
+          {
+            "t": 1.3333,
+            "input": 756.56,
+            "output": 188.71,
+            "planet-1": -567.35,
+            "planet-2": -567.35,
+            "planet-3": -567.35,
+            "planet-4": -567.35
+          },
+          {
+            "t": 1.3667,
+            "input": 775.5,
+            "output": 193.45,
+            "planet-1": -581.55,
+            "planet-2": -581.55,
+            "planet-3": -581.55,
+            "planet-4": -581.55
+          },
+          {
+            "t": 1.4,
+            "input": 794.43,
+            "output": 198.18,
+            "planet-1": -595.75,
+            "planet-2": -595.75,
+            "planet-3": -595.75,
+            "planet-4": -595.75
+          },
+          {
+            "t": 1.4333,
+            "input": 813.36,
+            "output": 202.91,
+            "planet-1": -609.95,
+            "planet-2": -609.95,
+            "planet-3": -609.95,
+            "planet-4": -609.95
+          },
+          {
+            "t": 1.4667,
+            "input": 832.3,
+            "output": 207.65,
+            "planet-1": -624.15,
+            "planet-2": -624.15,
+            "planet-3": -624.15,
+            "planet-4": -624.15
+          },
+          {
+            "t": 1.5,
+            "input": 851.23,
+            "output": 212.38,
+            "planet-1": -638.35,
+            "planet-2": -638.35,
+            "planet-3": -638.35,
+            "planet-4": -638.35
+          },
+          {
+            "t": 1.5333,
+            "input": 870.16,
+            "output": 217.11,
+            "planet-1": -652.55,
+            "planet-2": -652.55,
+            "planet-3": -652.55,
+            "planet-4": -652.55
+          },
+          {
+            "t": 1.5667,
+            "input": 889.1,
+            "output": 221.85,
+            "planet-1": -666.75,
+            "planet-2": -666.75,
+            "planet-3": -666.75,
+            "planet-4": -666.75
+          },
+          {
+            "t": 1.6,
+            "input": 908.03,
+            "output": 226.58,
+            "planet-1": -680.95,
+            "planet-2": -680.95,
+            "planet-3": -680.95,
+            "planet-4": -680.95
+          },
+          {
+            "t": 1.6333,
+            "input": 926.96,
+            "output": 231.31,
+            "planet-1": -695.15,
+            "planet-2": -695.15,
+            "planet-3": -695.15,
+            "planet-4": -695.15
+          },
+          {
+            "t": 1.6667,
+            "input": 945.9,
+            "output": 236.05,
+            "planet-1": -709.35,
+            "planet-2": -709.35,
+            "planet-3": -709.35,
+            "planet-4": -709.35
+          },
+          {
+            "t": 1.7,
+            "input": 964.83,
+            "output": 240.78,
+            "planet-1": -723.55,
+            "planet-2": -723.55,
+            "planet-3": -723.55,
+            "planet-4": -723.55
+          },
+          {
+            "t": 1.7333,
+            "input": 983.76,
+            "output": 245.51,
+            "planet-1": -737.75,
+            "planet-2": -737.75,
+            "planet-3": -737.75,
+            "planet-4": -737.75
+          },
+          {
+            "t": 1.7667,
+            "input": 1002.7,
+            "output": 250.25,
+            "planet-1": -751.95,
+            "planet-2": -751.95,
+            "planet-3": -751.95,
+            "planet-4": -751.95
+          },
+          {
+            "t": 1.8,
+            "input": 1021.63,
+            "output": 254.98,
+            "planet-1": -766.15,
+            "planet-2": -766.15,
+            "planet-3": -766.15,
+            "planet-4": -766.15
+          },
+          {
+            "t": 1.8333,
+            "input": 1040.56,
+            "output": 259.71,
+            "planet-1": -780.35,
+            "planet-2": -780.35,
+            "planet-3": -780.35,
+            "planet-4": -780.35
+          },
+          {
+            "t": 1.8667,
+            "input": 1059.5,
+            "output": 264.45,
+            "planet-1": -794.55,
+            "planet-2": -794.55,
+            "planet-3": -794.55,
+            "planet-4": -794.55
+          },
+          {
+            "t": 1.9,
+            "input": 1078.43,
+            "output": 269.18,
+            "planet-1": -808.75,
+            "planet-2": -808.75,
+            "planet-3": -808.75,
+            "planet-4": -808.75
+          },
+          {
+            "t": 1.9333,
+            "input": 1097.36,
+            "output": 273.91,
+            "planet-1": -822.95,
+            "planet-2": -822.95,
+            "planet-3": -822.95,
+            "planet-4": -822.95
+          },
+          {
+            "t": 1.9667,
+            "input": 1116.3,
+            "output": 278.65,
+            "planet-1": -837.15,
+            "planet-2": -837.15,
+            "planet-3": -837.15,
+            "planet-4": -837.15
+          },
+          {
+            "t": 2,
+            "input": 1135.23,
+            "output": 283.38,
+            "planet-1": -851.35,
+            "planet-2": -851.35,
+            "planet-3": -851.35,
+            "planet-4": -851.35
+          },
+          {
+            "t": 2.0333,
+            "input": 1154.16,
+            "output": 288.11,
+            "planet-1": -865.55,
+            "planet-2": -865.55,
+            "planet-3": -865.55,
+            "planet-4": -865.55
+          },
+          {
+            "t": 2.0667,
+            "input": 1173.1,
+            "output": 292.85,
+            "planet-1": -879.75,
+            "planet-2": -879.75,
+            "planet-3": -879.75,
+            "planet-4": -879.75
+          },
+          {
+            "t": 2.1,
+            "input": 1192.03,
+            "output": 297.58,
+            "planet-1": -893.95,
+            "planet-2": -893.95,
+            "planet-3": -893.95,
+            "planet-4": -893.95
+          },
+          {
+            "t": 2.1333,
+            "input": 1210.96,
+            "output": 302.31,
+            "planet-1": -908.15,
+            "planet-2": -908.15,
+            "planet-3": -908.15,
+            "planet-4": -908.15
+          },
+          {
+            "t": 2.1667,
+            "input": 1229.9,
+            "output": 307.05,
+            "planet-1": -922.35,
+            "planet-2": -922.35,
+            "planet-3": -922.35,
+            "planet-4": -922.35
+          },
+          {
+            "t": 2.2,
+            "input": 1248.83,
+            "output": 311.78,
+            "planet-1": -936.55,
+            "planet-2": -936.55,
+            "planet-3": -936.55,
+            "planet-4": -936.55
+          },
+          {
+            "t": 2.2333,
+            "input": 1267.76,
+            "output": 316.51,
+            "planet-1": -950.75,
+            "planet-2": -950.75,
+            "planet-3": -950.75,
+            "planet-4": -950.75
+          },
+          {
+            "t": 2.2667,
+            "input": 1286.7,
+            "output": 321.25,
+            "planet-1": -964.95,
+            "planet-2": -964.95,
+            "planet-3": -964.95,
+            "planet-4": -964.95
+          },
+          {
+            "t": 2.3,
+            "input": 1305.63,
+            "output": 325.98,
+            "planet-1": -979.15,
+            "planet-2": -979.15,
+            "planet-3": -979.15,
+            "planet-4": -979.15
+          },
+          {
+            "t": 2.3333,
+            "input": 1324.56,
+            "output": 330.71,
+            "planet-1": -993.35,
+            "planet-2": -993.35,
+            "planet-3": -993.35,
+            "planet-4": -993.35
+          },
+          {
+            "t": 2.3667,
+            "input": 1343.5,
+            "output": 335.45,
+            "planet-1": -1007.55,
+            "planet-2": -1007.55,
+            "planet-3": -1007.55,
+            "planet-4": -1007.55
+          },
+          {
+            "t": 2.4,
+            "input": 1362.43,
+            "output": 340.18,
+            "planet-1": -1021.75,
+            "planet-2": -1021.75,
+            "planet-3": -1021.75,
+            "planet-4": -1021.75
+          },
+          {
+            "t": 2.4333,
+            "input": 1381.36,
+            "output": 344.91,
+            "planet-1": -1035.95,
+            "planet-2": -1035.95,
+            "planet-3": -1035.95,
+            "planet-4": -1035.95
+          },
+          {
+            "t": 2.4667,
+            "input": 1400.3,
+            "output": 349.65,
+            "planet-1": -1050.15,
+            "planet-2": -1050.15,
+            "planet-3": -1050.15,
+            "planet-4": -1050.15
+          },
+          {
+            "t": 2.5,
+            "input": 1419.23,
+            "output": 354.38,
+            "planet-1": -1064.35,
+            "planet-2": -1064.35,
+            "planet-3": -1064.35,
+            "planet-4": -1064.35
+          },
+          {
+            "t": 2.5333,
+            "input": 1438.16,
+            "output": 359.11,
+            "planet-1": -1078.55,
+            "planet-2": -1078.55,
+            "planet-3": -1078.55,
+            "planet-4": -1078.55
+          },
+          {
+            "t": 2.5667,
+            "input": 1457.1,
+            "output": 363.85,
+            "planet-1": -1092.75,
+            "planet-2": -1092.75,
+            "planet-3": -1092.75,
+            "planet-4": -1092.75
+          },
+          {
+            "t": 2.6,
+            "input": 1476.03,
+            "output": 368.58,
+            "planet-1": -1106.95,
+            "planet-2": -1106.95,
+            "planet-3": -1106.95,
+            "planet-4": -1106.95
+          },
+          {
+            "t": 2.6333,
+            "input": 1494.96,
+            "output": 373.31,
+            "planet-1": -1121.15,
+            "planet-2": -1121.15,
+            "planet-3": -1121.15,
+            "planet-4": -1121.15
+          },
+          {
+            "t": 2.6667,
+            "input": 1513.9,
+            "output": 378.05,
+            "planet-1": -1135.35,
+            "planet-2": -1135.35,
+            "planet-3": -1135.35,
+            "planet-4": -1135.35
+          },
+          {
+            "t": 2.7,
+            "input": 1532.83,
+            "output": 382.78,
+            "planet-1": -1149.55,
+            "planet-2": -1149.55,
+            "planet-3": -1149.55,
+            "planet-4": -1149.55
+          },
+          {
+            "t": 2.7333,
+            "input": 1551.76,
+            "output": 387.51,
+            "planet-1": -1163.75,
+            "planet-2": -1163.75,
+            "planet-3": -1163.75,
+            "planet-4": -1163.75
+          },
+          {
+            "t": 2.7667,
+            "input": 1570.7,
+            "output": 392.25,
+            "planet-1": -1177.95,
+            "planet-2": -1177.95,
+            "planet-3": -1177.95,
+            "planet-4": -1177.95
+          },
+          {
+            "t": 2.8,
+            "input": 1589.63,
+            "output": 396.98,
+            "planet-1": -1192.15,
+            "planet-2": -1192.15,
+            "planet-3": -1192.15,
+            "planet-4": -1192.15
+          },
+          {
+            "t": 2.8333,
+            "input": 1608.56,
+            "output": 401.71,
+            "planet-1": -1206.35,
+            "planet-2": -1206.35,
+            "planet-3": -1206.35,
+            "planet-4": -1206.35
+          },
+          {
+            "t": 2.8667,
+            "input": 1627.5,
+            "output": 406.45,
+            "planet-1": -1220.55,
+            "planet-2": -1220.55,
+            "planet-3": -1220.55,
+            "planet-4": -1220.55
+          },
+          {
+            "t": 2.9,
+            "input": 1646.43,
+            "output": 411.18,
+            "planet-1": -1234.75,
+            "planet-2": -1234.75,
+            "planet-3": -1234.75,
+            "planet-4": -1234.75
+          },
+          {
+            "t": 2.9333,
+            "input": 1665.36,
+            "output": 415.91,
+            "planet-1": -1248.95,
+            "planet-2": -1248.95,
+            "planet-3": -1248.95,
+            "planet-4": -1248.95
+          },
+          {
+            "t": 2.9667,
+            "input": 1684.3,
+            "output": 420.65,
+            "planet-1": -1263.15,
+            "planet-2": -1263.15,
+            "planet-3": -1263.15,
+            "planet-4": -1263.15
+          },
+          {
+            "t": 3,
+            "input": 1703.23,
+            "output": 425.38,
+            "planet-1": -1277.35,
+            "planet-2": -1277.35,
+            "planet-3": -1277.35,
+            "planet-4": -1277.35
+          },
+          {
+            "t": 3.0333,
+            "input": 1722.16,
+            "output": 430.11,
+            "planet-1": -1291.55,
+            "planet-2": -1291.55,
+            "planet-3": -1291.55,
+            "planet-4": -1291.55
+          },
+          {
+            "t": 3.0667,
+            "input": 1741.1,
+            "output": 434.85,
+            "planet-1": -1305.75,
+            "planet-2": -1305.75,
+            "planet-3": -1305.75,
+            "planet-4": -1305.75
+          },
+          {
+            "t": 3.1,
+            "input": 1760.03,
+            "output": 439.58,
+            "planet-1": -1319.95,
+            "planet-2": -1319.95,
+            "planet-3": -1319.95,
+            "planet-4": -1319.95
+          },
+          {
+            "t": 3.1333,
+            "input": 1778.96,
+            "output": 444.31,
+            "planet-1": -1334.15,
+            "planet-2": -1334.15,
+            "planet-3": -1334.15,
+            "planet-4": -1334.15
+          },
+          {
+            "t": 3.1667,
+            "input": 1797.9,
+            "output": 449.05,
+            "planet-1": -1348.35,
+            "planet-2": -1348.35,
+            "planet-3": -1348.35,
+            "planet-4": -1348.35
+          },
+          {
+            "t": 3.2,
+            "input": 1816.83,
+            "output": 453.78,
+            "planet-1": -1362.55,
+            "planet-2": -1362.55,
+            "planet-3": -1362.55,
+            "planet-4": -1362.55
+          },
+          {
+            "t": 3.2333,
+            "input": 1835.76,
+            "output": 458.51,
+            "planet-1": -1376.75,
+            "planet-2": -1376.75,
+            "planet-3": -1376.75,
+            "planet-4": -1376.75
+          },
+          {
+            "t": 3.2667,
+            "input": 1854.7,
+            "output": 463.25,
+            "planet-1": -1390.95,
+            "planet-2": -1390.95,
+            "planet-3": -1390.95,
+            "planet-4": -1390.95
+          },
+          {
+            "t": 3.3,
+            "input": 1873.63,
+            "output": 467.98,
+            "planet-1": -1405.15,
+            "planet-2": -1405.15,
+            "planet-3": -1405.15,
+            "planet-4": -1405.15
+          },
+          {
+            "t": 3.3333,
+            "input": 1892.56,
+            "output": 472.71,
+            "planet-1": -1419.35,
+            "planet-2": -1419.35,
+            "planet-3": -1419.35,
+            "planet-4": -1419.35
+          },
+          {
+            "t": 3.3667,
+            "input": 1911.5,
+            "output": 477.45,
+            "planet-1": -1433.55,
+            "planet-2": -1433.55,
+            "planet-3": -1433.55,
+            "planet-4": -1433.55
+          },
+          {
+            "t": 3.4,
+            "input": 1930.43,
+            "output": 482.18,
+            "planet-1": -1447.75,
+            "planet-2": -1447.75,
+            "planet-3": -1447.75,
+            "planet-4": -1447.75
+          },
+          {
+            "t": 3.4333,
+            "input": 1949.36,
+            "output": 486.91,
+            "planet-1": -1461.95,
+            "planet-2": -1461.95,
+            "planet-3": -1461.95,
+            "planet-4": -1461.95
+          },
+          {
+            "t": 3.4667,
+            "input": 1968.3,
+            "output": 491.65,
+            "planet-1": -1476.15,
+            "planet-2": -1476.15,
+            "planet-3": -1476.15,
+            "planet-4": -1476.15
+          },
+          {
+            "t": 3.5,
+            "input": 1987.23,
+            "output": 496.38,
+            "planet-1": -1490.35,
+            "planet-2": -1490.35,
+            "planet-3": -1490.35,
+            "planet-4": -1490.35
+          },
+          {
+            "t": 3.5333,
+            "input": 2006.16,
+            "output": 501.11,
+            "planet-1": -1504.55,
+            "planet-2": -1504.55,
+            "planet-3": -1504.55,
+            "planet-4": -1504.55
+          },
+          {
+            "t": 3.5667,
+            "input": 2025.1,
+            "output": 505.85,
+            "planet-1": -1518.75,
+            "planet-2": -1518.75,
+            "planet-3": -1518.75,
+            "planet-4": -1518.75
+          },
+          {
+            "t": 3.6,
+            "input": 2044.03,
+            "output": 510.58,
+            "planet-1": -1532.95,
+            "planet-2": -1532.95,
+            "planet-3": -1532.95,
+            "planet-4": -1532.95
+          },
+          {
+            "t": 3.6333,
+            "input": 2062.96,
+            "output": 515.31,
+            "planet-1": -1547.15,
+            "planet-2": -1547.15,
+            "planet-3": -1547.15,
+            "planet-4": -1547.15
+          },
+          {
+            "t": 3.6667,
+            "input": 2081.9,
+            "output": 520.05,
+            "planet-1": -1561.35,
+            "planet-2": -1561.35,
+            "planet-3": -1561.35,
+            "planet-4": -1561.35
+          },
+          {
+            "t": 3.7,
+            "input": 2100.83,
+            "output": 524.78,
+            "planet-1": -1575.55,
+            "planet-2": -1575.55,
+            "planet-3": -1575.55,
+            "planet-4": -1575.55
+          },
+          {
+            "t": 3.7333,
+            "input": 2119.76,
+            "output": 529.51,
+            "planet-1": -1589.75,
+            "planet-2": -1589.75,
+            "planet-3": -1589.75,
+            "planet-4": -1589.75
+          },
+          {
+            "t": 3.7667,
+            "input": 2138.7,
+            "output": 534.25,
+            "planet-1": -1603.95,
+            "planet-2": -1603.95,
+            "planet-3": -1603.95,
+            "planet-4": -1603.95
+          },
+          {
+            "t": 3.8,
+            "input": 2157.63,
+            "output": 538.98,
+            "planet-1": -1618.15,
+            "planet-2": -1618.15,
+            "planet-3": -1618.15,
+            "planet-4": -1618.15
+          },
+          {
+            "t": 3.8333,
+            "input": 2176.56,
+            "output": 543.71,
+            "planet-1": -1632.35,
+            "planet-2": -1632.35,
+            "planet-3": -1632.35,
+            "planet-4": -1632.35
+          },
+          {
+            "t": 3.8667,
+            "input": 2195.5,
+            "output": 548.45,
+            "planet-1": -1646.55,
+            "planet-2": -1646.55,
+            "planet-3": -1646.55,
+            "planet-4": -1646.55
+          },
+          {
+            "t": 3.9,
+            "input": 2214.43,
+            "output": 553.18,
+            "planet-1": -1660.75,
+            "planet-2": -1660.75,
+            "planet-3": -1660.75,
+            "planet-4": -1660.75
+          },
+          {
+            "t": 3.9333,
+            "input": 2233.36,
+            "output": 557.91,
+            "planet-1": -1674.95,
+            "planet-2": -1674.95,
+            "planet-3": -1674.95,
+            "planet-4": -1674.95
+          },
+          {
+            "t": 3.9667,
+            "input": 2252.3,
+            "output": 562.65,
+            "planet-1": -1689.15,
+            "planet-2": -1689.15,
+            "planet-3": -1689.15,
+            "planet-4": -1689.15
+          },
+          {
+            "t": 4,
+            "input": 2271.23,
+            "output": 567.38,
+            "planet-1": -1703.35,
+            "planet-2": -1703.35,
+            "planet-3": -1703.35,
+            "planet-4": -1703.35
+          },
+          {
+            "t": 4.0333,
+            "input": 2290.16,
+            "output": 572.11,
+            "planet-1": -1717.55,
+            "planet-2": -1717.55,
+            "planet-3": -1717.55,
+            "planet-4": -1717.55
+          },
+          {
+            "t": 4.0667,
+            "input": 2309.1,
+            "output": 576.85,
+            "planet-1": -1731.75,
+            "planet-2": -1731.75,
+            "planet-3": -1731.75,
+            "planet-4": -1731.75
+          },
+          {
+            "t": 4.1,
+            "input": 2328.03,
+            "output": 581.58,
+            "planet-1": -1745.95,
+            "planet-2": -1745.95,
+            "planet-3": -1745.95,
+            "planet-4": -1745.95
+          },
+          {
+            "t": 4.1333,
+            "input": 2346.96,
+            "output": 586.31,
+            "planet-1": -1760.15,
+            "planet-2": -1760.15,
+            "planet-3": -1760.15,
+            "planet-4": -1760.15
+          },
+          {
+            "t": 4.1667,
+            "input": 2365.9,
+            "output": 591.05,
+            "planet-1": -1774.35,
+            "planet-2": -1774.35,
+            "planet-3": -1774.35,
+            "planet-4": -1774.35
+          },
+          {
+            "t": 4.2,
+            "input": 2384.83,
+            "output": 595.78,
+            "planet-1": -1788.55,
+            "planet-2": -1788.55,
+            "planet-3": -1788.55,
+            "planet-4": -1788.55
+          },
+          {
+            "t": 4.2333,
+            "input": 2403.76,
+            "output": 600.51,
+            "planet-1": -1802.75,
+            "planet-2": -1802.75,
+            "planet-3": -1802.75,
+            "planet-4": -1802.75
+          },
+          {
+            "t": 4.2667,
+            "input": 2422.69,
+            "output": 605.25,
+            "planet-1": -1816.95,
+            "planet-2": -1816.95,
+            "planet-3": -1816.95,
+            "planet-4": -1816.95
+          },
+          {
+            "t": 4.3,
+            "input": 2441.63,
+            "output": 609.98,
+            "planet-1": -1831.15,
+            "planet-2": -1831.15,
+            "planet-3": -1831.15,
+            "planet-4": -1831.15
+          },
+          {
+            "t": 4.3333,
+            "input": 2460.56,
+            "output": 614.71,
+            "planet-1": -1845.35,
+            "planet-2": -1845.35,
+            "planet-3": -1845.35,
+            "planet-4": -1845.35
+          },
+          {
+            "t": 4.3667,
+            "input": 2479.5,
+            "output": 619.45,
+            "planet-1": -1859.55,
+            "planet-2": -1859.55,
+            "planet-3": -1859.55,
+            "planet-4": -1859.55
+          },
+          {
+            "t": 4.4,
+            "input": 2498.43,
+            "output": 624.18,
+            "planet-1": -1873.75,
+            "planet-2": -1873.75,
+            "planet-3": -1873.75,
+            "planet-4": -1873.75
+          },
+          {
+            "t": 4.4333,
+            "input": 2517.36,
+            "output": 628.91,
+            "planet-1": -1887.95,
+            "planet-2": -1887.95,
+            "planet-3": -1887.95,
+            "planet-4": -1887.95
+          },
+          {
+            "t": 4.4667,
+            "input": 2536.3,
+            "output": 633.65,
+            "planet-1": -1902.15,
+            "planet-2": -1902.15,
+            "planet-3": -1902.15,
+            "planet-4": -1902.15
+          },
+          {
+            "t": 4.5,
+            "input": 2555.23,
+            "output": 638.38,
+            "planet-1": -1916.35,
+            "planet-2": -1916.35,
+            "planet-3": -1916.35,
+            "planet-4": -1916.35
+          }
+        ]
+      }
+    ]
+  },
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "cover-lock",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "twist-cover",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "input",
+      "type": "revolute",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "sun-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output",
+      "type": "revolute",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-1-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-1",
+        "point": [
+          25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-2-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-2",
+        "point": [
+          0,
+          25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-3-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          -25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-3",
+        "point": [
+          -25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-4-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          -25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-4",
+        "point": [
+          0,
+          -25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "planet-1",
+      "type": "revolute",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-gear-1",
+        "point": [
+          25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "planet-2",
+      "type": "revolute",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-gear-2",
+        "point": [
+          0,
+          25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "planet-3",
+      "type": "revolute",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          -25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-gear-3",
+        "point": [
+          -25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "planet-4",
+      "type": "revolute",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          -25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-gear-4",
+        "point": [
+          0,
+          -25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "sun-to-carrier",
+      "a": "input",
+      "b": "output",
+      "ratio": 0.25
+    },
+    {
+      "name": "sun-to-planet-1",
+      "a": "input",
+      "b": "planet-1",
+      "ratio": -0.75
+    },
+    {
+      "name": "sun-to-planet-2",
+      "a": "input",
+      "b": "planet-2",
+      "ratio": -0.75
+    },
+    {
+      "name": "sun-to-planet-3",
+      "a": "input",
+      "b": "planet-3",
+      "ratio": -0.75
+    },
+    {
+      "name": "sun-to-planet-4",
+      "a": "input",
+      "b": "planet-4",
+      "ratio": -0.75
+    }
+  ],
+  "assembly": [
+    {
+      "part": "sun-shaft",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "sun-shaft drops in from the front, hex end first, out through the back-wall bore"
+    },
+    {
+      "part": "planet-gear-1",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "planet 1 slides down through the 77.6 bore into mesh with the sun and the ring"
+    },
+    {
+      "part": "planet-gear-2",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "planet 2 slides into mesh 90 degrees on: it fits because (20 + 60) / 4 = 20 is a whole number"
+    },
+    {
+      "part": "planet-gear-3",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "planet 3 slides into mesh 90 degrees on: it fits because (20 + 60) / 4 = 20 is a whole number"
+    },
+    {
+      "part": "planet-gear-4",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "planet 4 slides into mesh 90 degrees on: it fits because (20 + 60) / 4 = 20 is a whole number"
+    },
+    {
+      "part": "planet-carrier",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "carrier drops onto the planets, its four bores over the planet bores"
+    },
+    {
+      "part": "axle-1",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "axle 1 pushes in barb-first from the front through carrier and planet; the barb clicks behind the planet"
+    },
+    {
+      "part": "axle-2",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "axle 2 clicks in"
+    },
+    {
+      "part": "axle-3",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "axle 3 clicks in"
+    },
+    {
+      "part": "axle-4",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "axle 4 clicks in"
+    },
+    {
+      "part": "twist-cover",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "cover drops on; in the real assembly it goes in 30 degrees clockwise of this, lugs down the entry windows, then twists 30 degrees counter-clockwise until the ridges click. A straight move cannot show the twist"
+    }
+  ],
+  "drives": [
+    {
+      "name": "turn-1",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-2",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              24,
+              720
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-3",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              720
+            ],
+            [
+              24,
+              1080
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-4",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              1080
+            ],
+            [
+              24,
+              1440
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

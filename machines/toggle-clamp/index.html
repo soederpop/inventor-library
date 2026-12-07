@@ -31,7 +31,18 @@
   </div>
   <div class="stagebox">
     <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
-    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+    <div class="actions modes" style="margin-top:14px">
+      <button class="btn ghost" data-mode="sim" hidden>Simulate</button>
+      <button class="btn ghost" data-mode="assemble">Assemble</button>
+      <button class="btn ghost" data-mode="use" hidden>Use it</button>
+      <button class="btn ghost" id="xray" aria-pressed="false">X-ray</button>
+    </div>
+    <div class="usepanel" id="usepanel" hidden>
+      <div class="usetitle" id="usetitle"></div>
+      <div class="useacts" id="useacts"></div>
+      <form class="useadd" id="useadd" hidden><input id="usenum" inputmode="numeric" placeholder="a number" autocomplete="off" /><button class="btn">Add</button><button class="btn ghost" type="button" id="useclear">Clear</button></form>
+      <ol class="usehow" id="usehow"></ol>
+    </div>
   </div>
 </div></section>
 
@@ -199,28 +210,80 @@ Transmission angle (link to arm tail) stays between 49.9° and 97.5° from the d
 
 <dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
 <script type="module">
-import { viewer, playMachine, showPart } from '../../lib.js'
+import { viewer, loadMachine, showPart } from '../../lib.js'
 import { marked } from 'marked'
 for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
-const model = await fetch('model.json').then((r) => r.json())
+const d = await fetch('machine.json').then((r) => r.json())
 const v = viewer(document.getElementById('view'))
-const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
-let machine
-const play = async () => {
-  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
-    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
-  } })
-  whole.hidden = true
+const $ = (id) => document.getElementById(id)
+const hud = $('hud'), xray = $('xray'), panel = $('usepanel')
+const modes = [...document.querySelectorAll('[data-mode]')]
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+let machine, user = null, userKind = '', shown = ''
+
+// Use it: one button per thing a person does, as the inventions page draws them.
+function drawActions() {
+  if (userKind !== 'use') return
+  const acts = user.actions(), busy = user.busy()
+  const key = JSON.stringify([acts, busy])
+  if (key === shown) return
+  shown = key
+  $('useacts').innerHTML = acts.map((a) => '<button class="btn ghost" data-act="' + esc(a.id) + '"' + (a.enabled ? '' : ' disabled') + '>' + esc(a.label) + '</button>').join('')
+    + (user.spec.sequence ? '<button class="btn" data-act="@all"' + (busy ? ' disabled' : '') + '>' + esc(user.spec.sequenceLabel || 'Run it all, in order') + '</button>' : '')
+    + '<button class="btn ghost" data-act="@reset"' + (busy ? ' disabled' : '') + '>Reset</button>'
 }
-await play()
-document.getElementById('replay').onclick = () => machine?.replay()
+$('useacts').onclick = (e) => {
+  const b = e.target.closest('[data-act]')
+  if (!b || !user) return
+  const id = b.dataset.act
+  const err = id === '@all' ? user.runAll() : id === '@reset' ? (user.reset(), null) : user.do(id)
+  if (err) hud.textContent = err
+}
+$('useadd').onsubmit = (e) => {
+  e.preventDefault()
+  const n = Number($('usenum').value.trim())
+  if (!Number.isInteger(n) || n < 0) { hud.textContent = 'Type a whole number'; return }
+  const err = user.add(n)
+  if (err) hud.textContent = err
+  $('usenum').value = ''
+}
+$('useclear').onclick = () => user?.clear()
+
+async function start(mode) {
+  for (const b of modes) b.setAttribute('aria-pressed', String(b.dataset.mode === mode))
+  if (!machine) {
+    machine = await loadMachine(v, d, { up: 'z' })
+    machine.xray(xray.getAttribute('aria-pressed') === 'true')
+  }
+  user = null; shown = ''
+  panel.hidden = mode !== 'use'
+  machine.start(mode, {
+    onHud: (lines) => { hud.textContent = lines.join('\n'); drawActions() },
+    onUse: (u, kind) => {
+      user = u; userKind = kind
+      $('usetitle').textContent = u.spec.title || 'Use it'
+      $('usehow').innerHTML = (u.spec.howTo || []).map((s) => '<li>' + esc(s) + '</li>').join('')
+      $('useadd').hidden = kind !== 'operate'
+      $('useacts').hidden = kind !== 'use'
+      drawActions()
+    },
+  })
+}
+const first = (await loadMachine(v, d, { up: 'z' }))
+machine = first
+for (const b of modes) {
+  if (b.dataset.mode === 'sim') b.hidden = !first.hasSim
+  if (b.dataset.mode === 'use') b.hidden = !first.usable
+  b.onclick = () => start(b.dataset.mode)
+}
+await start(first.hasSim ? 'sim' : 'assemble')
 xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
-whole.onclick = play
 for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
-  machine = null; whole.hidden = false
-  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  machine = null; panel.hidden = true
+  for (const m of modes) m.setAttribute('aria-pressed', 'false')
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent + ' · pick a mode to go back to the machine'
   await showPart(v, b.dataset.glb)
-  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+  $('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
 }
 const box = document.querySelector('dialog.lightbox')
 for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }

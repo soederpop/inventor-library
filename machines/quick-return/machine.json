@@ -1,0 +1,929 @@
+{
+  "rung": 17,
+  "id": "17-quick-return",
+  "title": "Quick-return mechanism",
+  "slug": "quick-return",
+  "description": "A crank and slotted lever on a base that drives a slider back and forth: the slider moves out slowly and comes back quickly while the crank turns at a steady speed.",
+  "axis": "a slow stroke and a fast return",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "lever-channel-base-90x100",
+      "folder": "lever-channel-base-90x100",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/lever-channel-base-90x100/lever-channel-base-90x100.glb"
+    },
+    {
+      "name": "crank-wheel-r10-d34",
+      "folder": "crank-wheel-r10-d34",
+      "place": {
+        "translate": [
+          33,
+          0,
+          0.3
+        ]
+      },
+      "glb": "../../parts/crank-wheel-r10-d34/crank-wheel-r10-d34.glb"
+    },
+    {
+      "name": "slide-ram-14x80",
+      "folder": "slide-ram-14x80",
+      "place": {
+        "translate": [
+          63,
+          0,
+          0.3
+        ]
+      },
+      "glb": "../../parts/slide-ram-14x80/slide-ram-14x80.glb"
+    },
+    {
+      "name": "slotted-lever-l77",
+      "folder": "slotted-lever-l77",
+      "place": {
+        "translate": [
+          0,
+          0,
+          9.6
+        ]
+      },
+      "glb": "../../parts/slotted-lever-l77/slotted-lever-l77.glb"
+    },
+    {
+      "name": "crank-block",
+      "folder": "slide-block-12-d6",
+      "place": {
+        "translate": [
+          43,
+          0,
+          9.6
+        ]
+      },
+      "glb": "../../parts/slide-block-12-d6/slide-block-12-d6.glb"
+    },
+    {
+      "name": "ram-block",
+      "folder": "slide-block-12-d6",
+      "place": {
+        "translate": [
+          63,
+          0,
+          9.6
+        ]
+      },
+      "glb": "../../parts/slide-block-12-d6/slide-block-12-d6.glb"
+    },
+    {
+      "name": "axle-crank",
+      "folder": "snap-axle-d6",
+      "place": {
+        "translate": [
+          33,
+          0,
+          -6.7
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6/snap-axle-d6.glb"
+    },
+    {
+      "name": "axle-lever",
+      "folder": "snap-axle-d6-tip-down",
+      "place": {
+        "translate": [
+          0,
+          0,
+          16.3
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "axle-crank-pin",
+      "folder": "snap-axle-d6-tip-down",
+      "place": {
+        "translate": [
+          43,
+          0,
+          16.3
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "axle-ram-pin",
+      "folder": "snap-axle-d6-tip-down",
+      "place": {
+        "translate": [
+          63,
+          0,
+          16.3
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 19,
+    "total": 19,
+    "at": "2026-12-05T21:12:37.854Z",
+    "checks": [
+      {
+        "label": "ram follows its profile as crank moves (±0.05)",
+        "pass": true,
+        "measured": "0→0 (want 0) 45→11.117 (want 11.117) 90→19.091 (want 19.091) 107.64→20.033 (want 20.033) 135→17.181 (want 17.181) 180→0 (want 0) 225→-17.181 (want -17.181) 252.36→-20.033 (want -20.033) 270→-19.091 (want -19.091) 315→-11.117 (want -11.117) 360→0 (want 0)",
+        "expected": "every point within 0.05"
+      },
+      {
+        "label": "lever follows its profile as crank moves (±0.05)",
+        "pass": true,
+        "measured": "0→0 (want 0) 45→10.008 (want 10.008) 90→16.858 (want 16.858) 107.64→17.64 (want 17.64) 135→15.254 (want 15.254) 180→0 (want 0) 225→-15.254 (want -15.254) 252.36→-17.64 (want -17.64) 270→-16.858 (want -16.858) 315→-10.008 (want -10.008) 360→0 (want 0)",
+        "expected": "every point within 0.05"
+      },
+      {
+        "label": "crank-wheel-r10-d34 and slotted-lever-l77 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "crank-wheel-r10-d34 keeps a 0.3 mm gap to slotted-lever-l77 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 15:0.3 30:0.3 45:0.3 60:0.3 75:0.3 90:0.3 105:0.3 120:0.3 135:0.3 150:0.3 165:0.3 180:0.3 195:0.3 210:0.3 225:0.3 240:0.3 255:0.3 270:0.3 285:0.3 300:0.3 315:0.3 330:0.3 345:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "slotted-lever-l77 and crank-block never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slotted-lever-l77 keeps a 0.3 mm gap to crank-block where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 15:0.3 30:0.3 45:0.3 60:0.3 75:0.3 90:0.3 105:0.3 120:0.3 135:0.3 150:0.3 165:0.3 180:0.3 195:0.3 210:0.3 225:0.3 240:0.3 255:0.3 270:0.3 285:0.3 300:0.3 315:0.3 330:0.3 345:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "slotted-lever-l77 and ram-block never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slotted-lever-l77 keeps a 0.3 mm gap to ram-block where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 15:0.3 30:0.3 45:0.3 60:0.3 75:0.3 90:0.3 105:0.3 120:0.3 135:0.3 150:0.3 165:0.3 180:0.3 195:0.3 210:0.3 225:0.3 240:0.3 255:0.3 270:0.3 285:0.3 300:0.3 315:0.3 330:0.3 345:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "slide-ram-14x80 and slotted-lever-l77 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-ram-14x80 keeps a 0.3 mm gap to slotted-lever-l77 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 15:0.3 30:0.3 45:0.3 60:0.3 75:0.3 90:0.3 105:0.3 120:0.3 135:0.3 150:0.3 165:0.3 180:0.3 195:0.3 210:0.3 225:0.3 240:0.3 255:0.3 270:0.3 285:0.3 300:0.3 315:0.3 330:0.3 345:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "lever-channel-base-90x100 and slide-ram-14x80 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "lever-channel-base-90x100 keeps a 0.3 mm gap to slide-ram-14x80 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 45:0.3 90:0.3 135:0.3 180:0.3 225:0.3 270:0.3 315:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "lever-channel-base-90x100 and crank-wheel-r10-d34 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "lever-channel-base-90x100 keeps a 0.3 mm gap to crank-wheel-r10-d34 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 45:0.3 90:0.3 135:0.3 180:0.3 225:0.3 270:0.3 315:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "lever-channel-base-90x100 and slotted-lever-l77 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "lever-channel-base-90x100 keeps a 0.3 mm gap to slotted-lever-l77 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 45:0.3 90:0.3 135:0.3 180:0.3 225:0.3 270:0.3 315:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "motion study clear-turn checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 120"
+      },
+      {
+        "label": "no part passes into another along clear-turn",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "axle-crank-in-base",
+      "type": "rigid",
+      "a": {
+        "part": "lever-channel-base-90x100",
+        "point": [
+          33,
+          0,
+          -6.7
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-crank",
+        "point": [
+          33,
+          0,
+          -6.7
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-lever-in-lever",
+      "type": "rigid",
+      "a": {
+        "part": "slotted-lever-l77",
+        "point": [
+          0,
+          0,
+          16.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-lever",
+        "point": [
+          0,
+          0,
+          16.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-crank-pin-in-block",
+      "type": "rigid",
+      "a": {
+        "part": "crank-block",
+        "point": [
+          43,
+          0,
+          16.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-crank-pin",
+        "point": [
+          43,
+          0,
+          16.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-ram-pin-in-block",
+      "type": "rigid",
+      "a": {
+        "part": "ram-block",
+        "point": [
+          63,
+          0,
+          16.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-ram-pin",
+        "point": [
+          63,
+          0,
+          16.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "crank",
+      "type": "revolute",
+      "a": {
+        "part": "lever-channel-base-90x100",
+        "point": [
+          33,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "crank-wheel-r10-d34",
+        "point": [
+          33,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "crank-pin",
+      "type": "revolute",
+      "a": {
+        "part": "crank-wheel-r10-d34",
+        "point": [
+          43,
+          0,
+          9.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "crank-block",
+        "point": [
+          43,
+          0,
+          9.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "crank-slide",
+      "type": "slider",
+      "a": {
+        "part": "slotted-lever-l77",
+        "point": [
+          43,
+          0,
+          14.1
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "crank-block",
+        "point": [
+          43,
+          0,
+          14.1
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "lever",
+      "type": "revolute",
+      "a": {
+        "part": "lever-channel-base-90x100",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "slotted-lever-l77",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ram-slide",
+      "type": "slider",
+      "a": {
+        "part": "slotted-lever-l77",
+        "point": [
+          63,
+          0,
+          14.1
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "ram-block",
+        "point": [
+          63,
+          0,
+          14.1
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ram-pin",
+      "type": "revolute",
+      "a": {
+        "part": "ram-block",
+        "point": [
+          63,
+          0,
+          9.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "slide-ram-14x80",
+        "point": [
+          63,
+          0,
+          9.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ram",
+      "type": "slider",
+      "a": {
+        "part": "lever-channel-base-90x100",
+        "point": [
+          63,
+          0,
+          4.8
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "slide-ram-14x80",
+        "point": [
+          63,
+          0,
+          4.8
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "crank-wheel-r10-d34",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "crank wheel drops onto the base over the crank bore, pin bore towards the channel"
+    },
+    {
+      "part": "axle-crank",
+      "from": [
+        0,
+        0,
+        -60
+      ],
+      "note": "axle goes up through the base and clicks on the wheel hub"
+    },
+    {
+      "part": "slide-ram-14x80",
+      "from": [
+        0,
+        90,
+        0
+      ],
+      "note": "ram slides into the open end of the channel until its pin hole is level with the post"
+    },
+    {
+      "part": "slotted-lever-l77",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "lever drops onto the post, its slot over the crank pin hole and the ram pin hole"
+    },
+    {
+      "part": "axle-lever",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "axle goes down through the lever into the post and clicks under the post ceiling"
+    },
+    {
+      "part": "crank-block",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "block drops into the slot onto the wheel, over the crank pin hole"
+    },
+    {
+      "part": "axle-crank-pin",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "axle goes down through the block into the wheel and clicks"
+    },
+    {
+      "part": "ram-block",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "block drops into the slot onto the ram, over the ram pin hole"
+    },
+    {
+      "part": "axle-ram-pin",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "axle goes down through the block into the ram and clicks"
+    }
+  ],
+  "drives": [
+    {
+      "name": "full-turn",
+      "steps": 360,
+      "keys": [
+        {
+          "joint": "crank",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              360,
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-turn",
+      "steps": 120,
+      "keys": [
+        {
+          "joint": "crank",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              120,
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "drive": "crank",
+      "follow": "ram",
+      "tolerance": 0.05,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          45,
+          11.117
+        ],
+        [
+          90,
+          19.091
+        ],
+        [
+          107.64,
+          20.033
+        ],
+        [
+          135,
+          17.181
+        ],
+        [
+          180,
+          0
+        ],
+        [
+          225,
+          -17.181
+        ],
+        [
+          252.36,
+          -20.033
+        ],
+        [
+          270,
+          -19.091
+        ],
+        [
+          315,
+          -11.117
+        ],
+        [
+          360,
+          0
+        ]
+      ]
+    },
+    {
+      "drive": "crank",
+      "follow": "lever",
+      "tolerance": 0.05,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          45,
+          10.008
+        ],
+        [
+          90,
+          16.858
+        ],
+        [
+          107.64,
+          17.64
+        ],
+        [
+          135,
+          15.254
+        ],
+        [
+          180,
+          0
+        ],
+        [
+          225,
+          -15.254
+        ],
+        [
+          252.36,
+          -17.64
+        ],
+        [
+          270,
+          -16.858
+        ],
+        [
+          315,
+          -10.008
+        ],
+        [
+          360,
+          0
+        ]
+      ]
+    }
+  ],
+  "limits": []
+}

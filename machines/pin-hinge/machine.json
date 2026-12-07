@@ -1,0 +1,257 @@
+{
+  "rung": 2,
+  "id": "02-pin-hinge",
+  "title": "Printed pin hinge",
+  "slug": "pin-hinge",
+  "description": "Two leaves and a separate printed pin that holds them together.",
+  "axis": "one part shared by two mates",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "hinge-leaf-a",
+      "folder": "hinge-leaf-a",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/hinge-leaf-a/hinge-leaf-a.glb"
+    },
+    {
+      "name": "hinge-leaf-b",
+      "folder": "hinge-leaf-b",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/hinge-leaf-b/hinge-leaf-b.glb"
+    },
+    {
+      "name": "hinge-pin",
+      "folder": "hinge-pin",
+      "place": {
+        "translate": [
+          -25.3,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/hinge-pin/hinge-pin.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 11,
+    "total": 11,
+    "at": "2026-12-05T04:00:00.458Z",
+    "checks": [
+      {
+        "label": "fold: reaches its stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 0,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "fold: blocked 1° past the stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -1,
+          "overlap": 381.801,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "fold: reaches its stop at 180 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 180,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "fold: blocked 1° past the stop at 180 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 181,
+          "overlap": 22.98,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "fold: moves freely 2.5 to 177.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "fold: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "7:0.300 12:0.300 17:0.300 22:0.300 27:0.300 32:0.300 37:0.300 42:0.300 47:0.300 52:0.300 57:0.300 62:0.300 67:0.300 72:0.300 77:0.300 82:0.300 87:0.300 92:0.300 97:0.300 102:0.300 107:0.300 112:0.300 117:0.300 122:0.300 127:0.300 132:0.300 137:0.300 142:0.300 147:0.300 152:0.300 157:0.300 162:0.300 167:0.300 172:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "fold: motion study checked the whole range -3 to 183",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to 183"
+      },
+      {
+        "label": "fold: blocked at -3 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -3,
+            -1
+          ],
+          [
+            181,
+            183
+          ]
+        ],
+        "expected": "collision at -3"
+      },
+      {
+        "label": "fold: blocked at 183 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -3,
+            -1
+          ],
+          [
+            181,
+            183
+          ]
+        ],
+        "expected": "collision at 183"
+      },
+      {
+        "label": "fold: no collision inside 0 to 180 (motion study)",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "fold",
+      "type": "revolute",
+      "a": {
+        "part": "hinge-leaf-a",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "hinge-leaf-b",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pin-in-a",
+      "type": "rigid",
+      "a": {
+        "part": "hinge-leaf-a",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "hinge-pin",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [],
+  "drives": [],
+  "profiles": [],
+  "limits": [
+    {
+      "joint": "fold",
+      "min": 0,
+      "max": 180,
+      "tolerance": 0.5
+    }
+  ]
+}

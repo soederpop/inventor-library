@@ -1,0 +1,690 @@
+{
+  "rung": 7,
+  "id": "07-four-bar",
+  "title": "Crank-rocker linkage",
+  "slug": "four-bar",
+  "description": "A four-bar linkage on a base: a crank that turns all the way round drives a rocker that swings back and forth through about 60 degrees.",
+  "axis": "a closed loop of moving parts",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "pivot-base-60x120",
+      "folder": "pivot-base-60x120",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/pivot-base-60x120/pivot-base-60x120.glb"
+    },
+    {
+      "name": "crank-wheel-r15-d44",
+      "folder": "crank-wheel-r15-d44",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0.3
+        ]
+      },
+      "glb": "../../parts/crank-wheel-r15-d44/crank-wheel-r15-d44.glb"
+    },
+    {
+      "name": "rocker-link-c30",
+      "folder": "rocker-link-c30",
+      "place": {
+        "translate": [
+          -15,
+          60,
+          0.3
+        ]
+      },
+      "glb": "../../parts/rocker-link-c30/rocker-link-c30.glb"
+    },
+    {
+      "name": "coupler-link-c60",
+      "folder": "coupler-link-c60",
+      "place": {
+        "translate": [
+          15,
+          0,
+          9.6
+        ]
+      },
+      "glb": "../../parts/coupler-link-c60/coupler-link-c60.glb"
+    },
+    {
+      "name": "axle-crank",
+      "folder": "snap-axle-d6",
+      "place": {
+        "translate": [
+          0,
+          0,
+          -6.7
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6/snap-axle-d6.glb"
+    },
+    {
+      "name": "axle-rocker",
+      "folder": "snap-axle-d6",
+      "place": {
+        "translate": [
+          -15,
+          60,
+          -6.7
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6/snap-axle-d6.glb"
+    },
+    {
+      "name": "axle-crank-pin",
+      "folder": "snap-axle-d6",
+      "place": {
+        "translate": [
+          15,
+          0,
+          2.6
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6/snap-axle-d6.glb"
+    },
+    {
+      "name": "axle-rocker-pin",
+      "folder": "snap-axle-d6",
+      "place": {
+        "translate": [
+          15,
+          60,
+          2.6
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6/snap-axle-d6.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 12,
+    "total": 12,
+    "at": "2026-12-05T06:57:51.002Z",
+    "checks": [
+      {
+        "label": "rocker follows its profile as crank moves (±0.1)",
+        "pass": true,
+        "measured": "0→0 (want 0) 30→14.459 (want 14.459) 60→25.281 (want 25.281) 81.203→28.072 (want 28.072) 90→27.532 (want 27.532) 120→17.801 (want 17.801) 150→1.096 (want 1.096) 180→-14.478 (want -14.478) 210→-25.625 (want -25.625) 240→-31.695 (want -31.695) 256.821→-32.65 (want -32.65) 270→-32.036 (want -32.036) 300→-26.011 (want -26.011) 330→-14.496 (want -14.496) 360→0 (want 0)",
+        "expected": "every point within 0.1"
+      },
+      {
+        "label": "crank-wheel-r15-d44 and coupler-link-c60 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "crank-wheel-r15-d44 keeps a 0.3 mm gap to coupler-link-c60 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 15:0.3 30:0.3 45:0.3 60:0.3 75:0.3 90:0.3 105:0.3 120:0.3 135:0.3 150:0.3 165:0.3 180:0.3 195:0.3 210:0.3 225:0.3 240:0.3 255:0.3 270:0.3 285:0.3 300:0.3 315:0.3 330:0.3 345:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rocker-link-c30 and coupler-link-c60 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rocker-link-c30 keeps a 0.3 mm gap to coupler-link-c60 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 15:0.3 30:0.3 45:0.3 60:0.3 75:0.3 90:0.3 105:0.3 120:0.3 135:0.3 150:0.3 165:0.3 180:0.3 195:0.3 210:0.3 225:0.3 240:0.3 255:0.3 270:0.3 285:0.3 300:0.3 315:0.3 330:0.3 345:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "pivot-base-60x120 and crank-wheel-r15-d44 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "pivot-base-60x120 keeps a 0.3 mm gap to crank-wheel-r15-d44 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 45:0.3 90:0.3 135:0.3 180:0.3 225:0.3 270:0.3 315:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "pivot-base-60x120 and rocker-link-c30 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "pivot-base-60x120 keeps a 0.3 mm gap to rocker-link-c30 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 45:0.3 90:0.3 135:0.3 180:0.3 225:0.3 270:0.3 315:0.3 360:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "motion study clear-turn checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 180"
+      },
+      {
+        "label": "no part passes into another along clear-turn",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "axle-crank-in-base",
+      "type": "rigid",
+      "a": {
+        "part": "pivot-base-60x120",
+        "point": [
+          0,
+          0,
+          -6.7
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-crank",
+        "point": [
+          0,
+          0,
+          -6.7
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-rocker-in-base",
+      "type": "rigid",
+      "a": {
+        "part": "pivot-base-60x120",
+        "point": [
+          -15,
+          60,
+          -6.7
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-rocker",
+        "point": [
+          -15,
+          60,
+          -6.7
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-crank-pin-in-wheel",
+      "type": "rigid",
+      "a": {
+        "part": "crank-wheel-r15-d44",
+        "point": [
+          15,
+          0,
+          2.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-crank-pin",
+        "point": [
+          15,
+          0,
+          2.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-rocker-pin-in-rocker",
+      "type": "rigid",
+      "a": {
+        "part": "rocker-link-c30",
+        "point": [
+          15,
+          60,
+          2.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-rocker-pin",
+        "point": [
+          15,
+          60,
+          2.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "crank",
+      "type": "revolute",
+      "a": {
+        "part": "pivot-base-60x120",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "crank-wheel-r15-d44",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "crank-pin",
+      "type": "revolute",
+      "a": {
+        "part": "crank-wheel-r15-d44",
+        "point": [
+          15,
+          0,
+          9.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "coupler-link-c60",
+        "point": [
+          15,
+          0,
+          9.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "rocker-pin",
+      "type": "revolute",
+      "a": {
+        "part": "coupler-link-c60",
+        "point": [
+          15,
+          60,
+          9.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "rocker-link-c30",
+        "point": [
+          15,
+          60,
+          9.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "rocker",
+      "type": "revolute",
+      "a": {
+        "part": "pivot-base-60x120",
+        "point": [
+          -15,
+          60,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "rocker-link-c30",
+        "point": [
+          -15,
+          60,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "crank-wheel-r15-d44",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "crank wheel drops onto the base over the crank bore, pin bore over the front access hole"
+    },
+    {
+      "part": "axle-crank",
+      "from": [
+        0,
+        0,
+        -60
+      ],
+      "note": "axle goes up through the base and clicks on the wheel hub"
+    },
+    {
+      "part": "rocker-link-c30",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "rocker drops onto the base over the rocker bore, pointing right"
+    },
+    {
+      "part": "axle-rocker",
+      "from": [
+        0,
+        0,
+        -60
+      ],
+      "note": "axle goes up through the base and clicks on the rocker hub"
+    },
+    {
+      "part": "coupler-link-c60",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "coupler drops onto the wheel and the rocker tip, its bores over both pin bores"
+    },
+    {
+      "part": "axle-crank-pin",
+      "from": [
+        0,
+        0,
+        -60
+      ],
+      "note": "axle goes up through the front access hole, the wheel and the coupler, and clicks"
+    },
+    {
+      "part": "axle-rocker-pin",
+      "from": [
+        0,
+        0,
+        -60
+      ],
+      "note": "axle goes up through the rear access hole, the rocker tip and the coupler, and clicks"
+    }
+  ],
+  "drives": [
+    {
+      "name": "full-turn",
+      "steps": 360,
+      "keys": [
+        {
+          "joint": "crank",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              360,
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-turn",
+      "steps": 180,
+      "keys": [
+        {
+          "joint": "crank",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              180,
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "drive": "crank",
+      "follow": "rocker",
+      "tolerance": 0.1,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          30,
+          14.459
+        ],
+        [
+          60,
+          25.281
+        ],
+        [
+          81.203,
+          28.072
+        ],
+        [
+          90,
+          27.532
+        ],
+        [
+          120,
+          17.801
+        ],
+        [
+          150,
+          1.096
+        ],
+        [
+          180,
+          -14.478
+        ],
+        [
+          210,
+          -25.625
+        ],
+        [
+          240,
+          -31.695
+        ],
+        [
+          256.821,
+          -32.65
+        ],
+        [
+          270,
+          -32.036
+        ],
+        [
+          300,
+          -26.011
+        ],
+        [
+          330,
+          -14.496
+        ],
+        [
+          360,
+          0
+        ]
+      ]
+    }
+  ],
+  "limits": []
+}

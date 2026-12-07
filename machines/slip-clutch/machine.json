@@ -1,0 +1,708 @@
+{
+  "rung": 61,
+  "id": "61-slip-clutch",
+  "title": "Slip clutch",
+  "slug": "slip-clutch",
+  "description": "A printed torque-limiting clutch: two discs with a ring of shallow V-shaped teeth on their faces, pressed together by a bought spring whose force is set by a nut.",
+  "axis": "a torque limit, a drive that slips instead of breaking",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "shaft",
+      "folder": "clutch-shaft-z18-d48-m14",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/clutch-shaft-z18-d48-m14/clutch-shaft-z18-d48-m14.glb"
+    },
+    {
+      "name": "disc",
+      "folder": "clutch-disc-z18-d48",
+      "place": {
+        "translate": [
+          0,
+          0,
+          7.8
+        ]
+      },
+      "glb": "../../parts/clutch-disc-z18-d48/clutch-disc-z18-d48.glb"
+    },
+    {
+      "name": "washer",
+      "folder": "thrust-washer-dd14-d24",
+      "place": {
+        "translate": [
+          0,
+          0,
+          13
+        ]
+      },
+      "glb": "../../parts/thrust-washer-dd14-d24/thrust-washer-dd14-d24.glb"
+    },
+    {
+      "name": "nut",
+      "folder": "adjust-nut-m14p2-d30",
+      "place": {
+        "translate": [
+          0,
+          0,
+          44
+        ]
+      },
+      "glb": "../../parts/adjust-nut-m14p2-d30/adjust-nut-m14p2-d30.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 46,
+    "total": 46,
+    "at": "2026-12-07T17:00:41.963Z",
+    "checks": [
+      {
+        "label": "slip: motion study checked the whole range -10 to 10",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to 10"
+      },
+      {
+        "label": "slip: blocked at -10 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -10,
+            -1
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "expected": "collision at -10"
+      },
+      {
+        "label": "slip: blocked at -5 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -10,
+            -1
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "expected": "collision at -5"
+      },
+      {
+        "label": "slip: blocked at 5 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -10,
+            -1
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "expected": "collision at 5"
+      },
+      {
+        "label": "slip: blocked at 10 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -10,
+            -1
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "expected": "collision at 10"
+      },
+      {
+        "label": "disc and shaft never overlap along ride-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "disc keeps a 0.145 mm gap to shaft where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.145 1:0.145 2:0.145 3:0.145 4:0.145 5:0.145 6:0.145 14:0.145 15:0.145 16:0.145 17:0.145 18:0.145 19:0.145 20:0.145",
+        "expected": "0.145 ± 0.02"
+      },
+      {
+        "label": "disc and shaft never overlap along ride-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "disc keeps a 0.18 mm gap to shaft where they touch (±0.02)",
+        "pass": true,
+        "measured": "7:0.18 8:0.18 9:0.18 10:0.18 11:0.18 12:0.18 13:0.18",
+        "expected": "0.18 ± 0.02"
+      },
+      {
+        "label": "washer and nut never overlap along ride-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "washer keeps a 27.62 mm gap to nut where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:27.62 20:27.62",
+        "expected": "27.62 ± 0.05"
+      },
+      {
+        "label": "washer and nut never overlap along ride-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "washer keeps a 26.36 mm gap to nut where they touch (±0.05)",
+        "pass": true,
+        "measured": "7:26.36 8:26.36 9:26.36 10:26.36 11:26.36 12:26.36 13:26.36",
+        "expected": "26.36 ± 0.05"
+      },
+      {
+        "label": "nut and shaft never overlap along ride-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "nut keeps a 0.15 mm gap to shaft where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.15 10:0.15 20:0.15",
+        "expected": "0.15 ± 0.03"
+      },
+      {
+        "label": "disc and shaft never overlap along ride-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "disc keeps a 0.145 mm gap to shaft where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.145 1:0.145 2:0.145 3:0.145 4:0.145 5:0.145 6:0.145 14:0.145 15:0.145 16:0.145 17:0.145 18:0.145 19:0.145 20:0.145",
+        "expected": "0.145 ± 0.02"
+      },
+      {
+        "label": "disc and shaft never overlap along ride-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "disc keeps a 0.18 mm gap to shaft where they touch (±0.02)",
+        "pass": true,
+        "measured": "7:0.18 8:0.18 9:0.18 10:0.18 11:0.18 12:0.18 13:0.18",
+        "expected": "0.18 ± 0.02"
+      },
+      {
+        "label": "washer and nut never overlap along ride-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "washer keeps a 23.62 mm gap to nut where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:23.62 20:23.62",
+        "expected": "23.62 ± 0.05"
+      },
+      {
+        "label": "washer and nut never overlap along ride-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "washer keeps a 22.36 mm gap to nut where they touch (±0.05)",
+        "pass": true,
+        "measured": "7:22.36 8:22.36 9:22.36 10:22.36 11:22.36 12:22.36 13:22.36",
+        "expected": "22.36 ± 0.05"
+      },
+      {
+        "label": "nut and shaft never overlap along ride-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "nut keeps a 0.15 mm gap to shaft where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.15 10:0.15 20:0.15",
+        "expected": "0.15 ± 0.03"
+      },
+      {
+        "label": "disc and shaft never overlap along ride-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "disc keeps a 0.145 mm gap to shaft where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.145 1:0.145 2:0.145 3:0.145 4:0.145 5:0.145 6:0.145 14:0.145 15:0.145 16:0.145 17:0.145 18:0.145 19:0.145 20:0.145",
+        "expected": "0.145 ± 0.02"
+      },
+      {
+        "label": "disc and shaft never overlap along ride-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "disc keeps a 0.18 mm gap to shaft where they touch (±0.02)",
+        "pass": true,
+        "measured": "7:0.18 8:0.18 9:0.18 10:0.18 11:0.18 12:0.18 13:0.18",
+        "expected": "0.18 ± 0.02"
+      },
+      {
+        "label": "washer and nut never overlap along ride-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "washer keeps a 15.62 mm gap to nut where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:15.62 20:15.62",
+        "expected": "15.62 ± 0.05"
+      },
+      {
+        "label": "washer and nut never overlap along ride-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "washer keeps a 14.36 mm gap to nut where they touch (±0.05)",
+        "pass": true,
+        "measured": "7:14.36 8:14.36 9:14.36 10:14.36 11:14.36 12:14.36 13:14.36",
+        "expected": "14.36 ± 0.05"
+      },
+      {
+        "label": "nut and shaft never overlap along ride-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "nut keeps a 0.15 mm gap to shaft where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.15 10:0.15 20:0.15",
+        "expected": "0.15 ± 0.03"
+      },
+      {
+        "label": "disc and washer never overlap along ride-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "disc keeps a 0.2 mm gap to washer where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.2 5:0.2 10:0.2 15:0.2 20:0.2",
+        "expected": "0.2 ± 0.02"
+      },
+      {
+        "label": "washer and shaft never overlap along ride-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "washer keeps a 0.3 mm gap to shaft where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.3 5:0.3 10:0.3 15:0.3 20:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "motion study ride-1 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 20"
+      },
+      {
+        "label": "no part passes into another along ride-1",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study ride-2 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 20"
+      },
+      {
+        "label": "no part passes into another along ride-2",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study ride-3 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 20"
+      },
+      {
+        "label": "no part passes into another along ride-3",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "lift",
+      "type": "slider",
+      "a": {
+        "part": "shaft",
+        "point": [
+          0,
+          0,
+          13
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "washer",
+        "point": [
+          0,
+          0,
+          13
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "slip",
+      "type": "revolute",
+      "a": {
+        "part": "washer",
+        "point": [
+          0,
+          0,
+          13
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "disc",
+        "point": [
+          0,
+          0,
+          13
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "nut",
+      "type": "slider",
+      "a": {
+        "part": "shaft",
+        "point": [
+          0,
+          0,
+          44
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "nut",
+        "point": [
+          0,
+          0,
+          44
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "disc",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "output disc drops over the shaft, teeth down, marker groove over the flange marker"
+    },
+    {
+      "part": "washer",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "thrust washer slides down the flats, thrust ring down; then the spring goes on"
+    },
+    {
+      "part": "nut",
+      "from": [
+        0,
+        0,
+        30
+      ],
+      "note": "nut screws down to mark 1, pointer on the flat"
+    }
+  ],
+  "drives": [
+    {
+      "name": "ride-1",
+      "steps": 20,
+      "keys": [
+        {
+          "joint": "slip",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "joint": "lift",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              1.26
+            ],
+            [
+              13,
+              1.26
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "nut",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ride-2",
+      "steps": 20,
+      "keys": [
+        {
+          "joint": "slip",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "joint": "lift",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              1.26
+            ],
+            [
+              13,
+              1.26
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "nut",
+          "points": [
+            [
+              0,
+              -4
+            ],
+            [
+              20,
+              -4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ride-3",
+      "steps": 20,
+      "keys": [
+        {
+          "joint": "slip",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "joint": "lift",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              1.26
+            ],
+            [
+              13,
+              1.26
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "nut",
+          "points": [
+            [
+              0,
+              -12
+            ],
+            [
+              20,
+              -12
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

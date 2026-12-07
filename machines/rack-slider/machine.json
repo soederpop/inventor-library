@@ -1,0 +1,311 @@
+{
+  "rung": 5,
+  "id": "05-rack-slider",
+  "title": "Rack and pinion slider",
+  "slug": "rack-slider",
+  "description": "A knob turns a pinion that drives a rack along a guide.",
+  "axis": "rotation turned into straight travel",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "rack-guide",
+      "folder": "rack-guide",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/rack-guide/rack-guide.glb"
+    },
+    {
+      "name": "snap-axle-d6",
+      "folder": "snap-axle-d6",
+      "place": {
+        "translate": [
+          0,
+          0,
+          -3.7
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6/snap-axle-d6.glb"
+    },
+    {
+      "name": "knob-pinion-p4-z10",
+      "folder": "knob-pinion-p4-z10",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0.3
+        ]
+      },
+      "glb": "../../parts/knob-pinion-p4-z10/knob-pinion-p4-z10.glb"
+    },
+    {
+      "name": "rack-p4-l104",
+      "folder": "rack-p4-l104",
+      "place": {
+        "translate": [
+          0,
+          -7,
+          0.3
+        ]
+      },
+      "glb": "../../parts/rack-p4-l104/rack-p4-l104.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 9,
+    "total": 9,
+    "at": "2026-12-05T04:08:08.735Z",
+    "checks": [
+      {
+        "label": "knob: reaches its stop at -360 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -360,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "knob: blocked 1° past the stop at -360 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -361,
+          "overlap": 0.705,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "knob: reaches its stop at 360 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 360,
+          "overlap": 0,
+          "nearest": 0
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "knob: blocked 1° past the stop at 360 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 361,
+          "overlap": 0.705,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "knob: moves freely -354.5 to 354.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "knob: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "-350:0.300 -345:0.300 -340:0.300 -335:0.300 -330:0.300 -325:0.300 -320:0.300 -315:0.300 -310:0.300 -305:0.300 -300:0.300 -295:0.300 -290:0.300 -285:0.300 -280:0.300 -275:0.300 -270:0.300 -265:0.300 -260:0.300 -255:0.300 -250:0.300 -245:0.300 -240:0.300 -235:0.300 -230:0.300 -225:0.300 -220:0.300 -215:0.300 -210:0.300 -205:0.300 -200:0.300 -195:0.300 -190:0.300 -185:0.300 -180:0.300 -175:0.300 -170:0.300 -165:0.300 -160:0.300 -155:0.300 -150:0.300 -145:0.300 -140:0.300 -135:0.300 -130:0.300 -125:0.300 -120:0.300 -115:0.300 -110:0.300 -105:0.300 -100:0.300 -95:0.300 -90:0.300 -85:0.300 -80:0.300 -75:0.300 -70:0.300 -65:0.300 -60:0.300 -55:0.300 -50:0.300 -45:0.300 -40:0.300 -35:0.300 -30:0.300 -25:0.300 -20:0.300 -15:0.300 -10:0.300 -5:0.300 0:0.300 5:0.300 10:0.300 15:0.300 20:0.300 25:0.300 30:0.300 35:0.300 40:0.300 45:0.300 50:0.300 55:0.300 60:0.300 65:0.300 70:0.300 75:0.300 80:0.300 85:0.300 90:0.300 95:0.300 100:0.300 105:0.300 110:0.300 115:0.300 120:0.300 125:0.300 130:0.300 135:0.300 140:0.300 145:0.300 150:0.300 155:0.300 160:0.300 165:0.300 170:0.300 175:0.300 180:0.300 185:0.300 190:0.300 195:0.300 200:0.300 205:0.300 210:0.300 215:0.300 220:0.300 225:0.300 230:0.300 235:0.300 240:0.300 245:0.300 250:0.300 255:0.300 260:0.300 265:0.300 270:0.300 275:0.300 280:0.300 285:0.300 290:0.300 295:0.300 300:0.300 305:0.300 310:0.300 315:0.300 320:0.300 325:0.300 330:0.300 335:0.300 340:0.300 345:0.300 350:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "travel follows knob at ratio 0.1111111111",
+        "pass": true,
+        "measured": "-180→-20 -90→-10 0→0 90→10 180→20",
+        "expected": 0.1111111111
+      },
+      {
+        "label": "travel follows knob at ratio 0.1111111111",
+        "pass": true,
+        "measured": "-355→-39.444 0→0 355→39.444",
+        "expected": 0.1111111111
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "axle-in-guide",
+      "type": "rigid",
+      "a": {
+        "part": "rack-guide",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "knob",
+      "type": "revolute",
+      "a": {
+        "part": "rack-guide",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "knob-pinion-p4-z10",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "travel",
+      "type": "slider",
+      "a": {
+        "part": "rack-guide",
+        "point": [
+          0,
+          -7,
+          4.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "rack-p4-l104",
+        "point": [
+          0,
+          -7,
+          4.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "mesh",
+      "a": "knob",
+      "b": "travel",
+      "ratio": 0.1111111111
+    }
+  ],
+  "assembly": [
+    {
+      "part": "rack-p4-l104",
+      "from": [
+        0,
+        60,
+        0
+      ],
+      "note": "rack hooks onto the rail from the front"
+    },
+    {
+      "part": "knob-pinion-p4-z10",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "knob-pinion drops onto the plate, in mesh"
+    },
+    {
+      "part": "snap-axle-d6",
+      "from": [
+        0,
+        0,
+        -70
+      ],
+      "note": "axle comes up from below and clicks"
+    }
+  ],
+  "drives": [],
+  "profiles": [],
+  "limits": [
+    {
+      "joint": "knob",
+      "min": -360,
+      "max": 360,
+      "tolerance": 1
+    }
+  ]
+}

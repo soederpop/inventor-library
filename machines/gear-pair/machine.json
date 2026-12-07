@@ -1,0 +1,238 @@
+{
+  "rung": 4,
+  "id": "04-gear-pair",
+  "title": "Spur gear pair, 2:1",
+  "slug": "gear-pair",
+  "description": "Two spur gears on a base plate: turn the small one and the big one turns exactly half as fast, the other way.",
+  "axis": "meshing gears and a ratio",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "twin-pin-plate",
+      "folder": "twin-pin-plate",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/twin-pin-plate/twin-pin-plate.glb"
+    },
+    {
+      "name": "spur-gear-m2-z18",
+      "folder": "spur-gear-m2-z18",
+      "place": {
+        "translate": [
+          0,
+          0,
+          1.3
+        ]
+      },
+      "glb": "../../parts/spur-gear-m2-z18/spur-gear-m2-z18.glb"
+    },
+    {
+      "name": "spur-gear-m2-z36",
+      "folder": "spur-gear-m2-z36",
+      "place": {
+        "translate": [
+          54,
+          0,
+          1.3
+        ]
+      },
+      "glb": "../../parts/spur-gear-m2-z36/spur-gear-m2-z36.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 12,
+    "total": 12,
+    "at": "2026-12-05T04:05:42.356Z",
+    "checks": [
+      {
+        "label": "drive: moves freely 0.5 to 359.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "drive: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "5:0.300 10:0.300 15:0.300 20:0.300 25:0.300 30:0.300 35:0.300 40:0.300 45:0.300 50:0.300 55:0.300 60:0.300 65:0.300 70:0.300 75:0.300 80:0.300 85:0.300 90:0.300 95:0.300 100:0.300 105:0.300 110:0.300 115:0.300 120:0.300 125:0.300 130:0.300 135:0.300 140:0.300 145:0.300 150:0.300 155:0.300 160:0.300 165:0.300 170:0.300 175:0.300 180:0.300 185:0.300 190:0.300 195:0.300 200:0.300 205:0.300 210:0.300 215:0.300 220:0.300 225:0.300 230:0.300 235:0.300 240:0.300 245:0.300 250:0.300 255:0.300 260:0.300 265:0.300 270:0.300 275:0.300 280:0.300 285:0.300 290:0.300 295:0.300 300:0.300 305:0.300 310:0.300 315:0.300 320:0.300 325:0.300 330:0.300 335:0.300 340:0.300 345:0.300 350:0.300 355:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "drive: moves freely -3.5 to 20.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "drive: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "1:0.300 6:0.300 11:0.300 16:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "drive: moves freely -2.5 to 21.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "drive: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "2:0.300 7:0.300 12:0.300 17:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "drive: moves freely -1.5 to 22.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "drive: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "3:0.300 8:0.300 13:0.300 18:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "drive: moves freely -0.5 to 23.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "drive: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "4:0.300 9:0.300 14:0.300 19:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "follow follows drive at ratio -0.5",
+        "pass": true,
+        "measured": "0→0 30→-15 75→-37.5 120→-60 165→-82.5 210→-105 255→-127.5 300→-150 345→-172.5 360→-180",
+        "expected": -0.5
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "drive",
+      "type": "revolute",
+      "a": {
+        "part": "twin-pin-plate",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "spur-gear-m2-z18",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "follow",
+      "type": "revolute",
+      "a": {
+        "part": "twin-pin-plate",
+        "point": [
+          54,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "spur-gear-m2-z36",
+        "point": [
+          54,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "mesh",
+      "a": "drive",
+      "b": "follow",
+      "ratio": -0.5
+    }
+  ],
+  "assembly": [],
+  "drives": [],
+  "profiles": [],
+  "limits": []
+}

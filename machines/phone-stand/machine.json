@@ -1,0 +1,205 @@
+{
+  "rung": 1,
+  "id": "01-phone-stand",
+  "title": "Tilting phone stand",
+  "slug": "phone-stand",
+  "description": "A stand that holds a phone and tilts it back from upright to 60 degrees.",
+  "axis": "two parts, one pivot, stops",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "stand-base",
+      "folder": "stand-base",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/stand-base/stand-base.glb"
+    },
+    {
+      "name": "stand-tray",
+      "folder": "stand-tray",
+      "place": {
+        "translate": [
+          0,
+          0,
+          40
+        ]
+      },
+      "glb": "../../parts/stand-tray/stand-tray.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 11,
+    "total": 11,
+    "at": "2026-12-05T03:59:20.331Z",
+    "checks": [
+      {
+        "label": "tilt: reaches its stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 0,
+          "overlap": 0,
+          "nearest": 0.001
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "tilt: blocked 1° past the stop at 0 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": -1,
+          "overlap": 1.303,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "tilt: reaches its stop at 60 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 60,
+          "overlap": 0,
+          "nearest": 0.004
+        },
+        "expected": "no overlap, gap ≤ 0.1 mm"
+      },
+      {
+        "label": "tilt: blocked 1° past the stop at 60 (exact)",
+        "pass": true,
+        "measured": {
+          "deg": 61,
+          "overlap": 3.553,
+          "nearest": 0
+        },
+        "expected": "overlap > 0"
+      },
+      {
+        "label": "tilt: moves freely 0.5 to 59.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "tilt: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "5:0.300 10:0.300 15:0.300 20:0.300 25:0.300 30:0.300 35:0.300 40:0.300 45:0.300 50:0.300 55:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "tilt: motion study checked the whole range -3 to 63",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to 63"
+      },
+      {
+        "label": "tilt: blocked at -3 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -3,
+            -1
+          ],
+          [
+            61,
+            63
+          ]
+        ],
+        "expected": "collision at -3"
+      },
+      {
+        "label": "tilt: blocked at 63 (motion study)",
+        "pass": true,
+        "measured": [
+          [
+            -3,
+            -1
+          ],
+          [
+            61,
+            63
+          ]
+        ],
+        "expected": "collision at 63"
+      },
+      {
+        "label": "tilt: no collision inside 0 to 60 (motion study)",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "tilt",
+      "type": "revolute",
+      "a": {
+        "part": "stand-base",
+        "point": [
+          0,
+          0,
+          40
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "stand-tray",
+        "point": [
+          0,
+          0,
+          40
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [],
+  "drives": [],
+  "profiles": [],
+  "limits": [
+    {
+      "joint": "tilt",
+      "min": 0,
+      "max": 60,
+      "tolerance": 0.5
+    }
+  ]
+}

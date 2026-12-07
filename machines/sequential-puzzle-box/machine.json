@@ -1,0 +1,2246 @@
+{
+  "rung": 36,
+  "id": "36-sequential-puzzle-box",
+  "title": "Sequential puzzle box",
+  "slug": "sequential-puzzle-box",
+  "description": "A closed printed box with a lid that opens only after three hidden steps done in order: slide a side panel, then turn a knob that the panel's slide has freed, then press a button that the knob's turn has freed; the…",
+  "axis": "interlocks in a chain, each step frees only the next",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "puzzle-box-body-110x90",
+      "folder": "puzzle-box-body-110x90",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/puzzle-box-body-110x90/puzzle-box-body-110x90.glb"
+    },
+    {
+      "name": "slide-panel-90x66-pin",
+      "folder": "slide-panel-90x66-pin",
+      "place": {
+        "translate": [
+          -55,
+          0,
+          4.3
+        ]
+      },
+      "glb": "../../parts/slide-panel-90x66-pin/slide-panel-90x66-pin.glb"
+    },
+    {
+      "name": "sequence-disc-r18",
+      "folder": "sequence-disc-r18",
+      "place": {
+        "translate": [
+          -25,
+          -38.7,
+          30
+        ]
+      },
+      "glb": "../../parts/sequence-disc-r18/sequence-disc-r18.glb"
+    },
+    {
+      "name": "knob-hex-snap-d28",
+      "folder": "knob-hex-snap-d28",
+      "place": {
+        "translate": [
+          -25,
+          -45.3,
+          30
+        ],
+        "rotate": [
+          0,
+          0,
+          -90
+        ]
+      },
+      "glb": "../../parts/knob-hex-snap-d28/knob-hex-snap-d28.glb"
+    },
+    {
+      "name": "push-bolt-d8-l39",
+      "folder": "push-bolt-d8-l39",
+      "place": {
+        "translate": [
+          -25,
+          -51,
+          52.3
+        ]
+      },
+      "glb": "../../parts/push-bolt-d8-l39/push-bolt-d8-l39.glb"
+    },
+    {
+      "name": "slide-lid-104x77-tab",
+      "folder": "slide-lid-104x77-tab",
+      "place": {
+        "translate": [
+          -48.7,
+          0,
+          70
+        ]
+      },
+      "glb": "../../parts/slide-lid-104x77-tab/slide-lid-104x77-tab.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 83,
+    "total": 83,
+    "at": "2026-12-07T07:31:12.127Z",
+    "checks": [
+      {
+        "label": "contact solver placed every follower of relatch-ramp",
+        "pass": true,
+        "measured": "1 follower(s), 49 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "plunger goes where its designed table says along relatch-ramp (±0.05)",
+        "pass": true,
+        "measured": "all 49 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of knob-blocked",
+        "pass": true,
+        "measured": "1 follower(s), 10 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "knob goes where its designed table says along knob-blocked (±0.02)",
+        "pass": true,
+        "measured": "all 10 steps",
+        "expected": "within 0.02"
+      },
+      {
+        "label": "contact solver placed every follower of button-blocked-home",
+        "pass": true,
+        "measured": "1 follower(s), 2 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "plunger goes where its designed table says along button-blocked-home (±0.02)",
+        "pass": true,
+        "measured": "all 2 steps",
+        "expected": "within 0.02"
+      },
+      {
+        "label": "contact solver placed every follower of button-blocked-panel",
+        "pass": true,
+        "measured": "1 follower(s), 13 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "plunger goes where its designed table says along button-blocked-panel (±0.02)",
+        "pass": true,
+        "measured": "all 13 steps",
+        "expected": "within 0.02"
+      },
+      {
+        "label": "contact solver placed every follower of lid-locked-home",
+        "pass": true,
+        "measured": "1 follower(s), 2 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "lid goes where its designed table says along lid-locked-home (±0.02)",
+        "pass": true,
+        "measured": "all 2 steps",
+        "expected": "within 0.02"
+      },
+      {
+        "label": "contact solver placed every follower of lid-locked-panel",
+        "pass": true,
+        "measured": "1 follower(s), 2 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "lid goes where its designed table says along lid-locked-panel (±0.02)",
+        "pass": true,
+        "measured": "all 2 steps",
+        "expected": "within 0.02"
+      },
+      {
+        "label": "contact solver placed every follower of lid-locked-knob",
+        "pass": true,
+        "measured": "1 follower(s), 8 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "lid goes where its designed table says along lid-locked-knob (±0.02)",
+        "pass": true,
+        "measured": "all 8 steps",
+        "expected": "within 0.02"
+      },
+      {
+        "label": "contact solver placed every follower of knob-held-by-button",
+        "pass": true,
+        "measured": "1 follower(s), 2 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "knob goes where its designed table says along knob-held-by-button (±0.05)",
+        "pass": true,
+        "measured": "all 2 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of panel-held-by-knob",
+        "pass": true,
+        "measured": "1 follower(s), 2 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "panel goes where its designed table says along panel-held-by-knob (±0.02)",
+        "pass": true,
+        "measured": "all 2 steps",
+        "expected": "within 0.02"
+      },
+      {
+        "label": "slide-panel-90x66-pin and puzzle-box-body-110x90 never overlap along open-1-panel",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-panel-90x66-pin keeps a 0.3 mm gap to puzzle-box-body-110x90 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "push-bolt-d8-l39 and sequence-disc-r18 never overlap along open-2-knob",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "push-bolt-d8-l39 keeps a 0.3 mm gap to sequence-disc-r18 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "push-bolt-d8-l39 and sequence-disc-r18 never overlap along open-3-button",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "push-bolt-d8-l39 keeps a 0.3 mm gap to sequence-disc-r18 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "slide-lid-104x77-tab and puzzle-box-body-110x90 never overlap along open-4-lid",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-lid-104x77-tab keeps a 0.3 mm gap to puzzle-box-body-110x90 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3 26:0.3 28:0.3 30:0.3 32:0.3 34:0.3 36:0.3 38:0.3 40:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "slide-lid-104x77-tab and puzzle-box-body-110x90 never overlap along close-1-lid",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-lid-104x77-tab keeps a 0.3 mm gap to puzzle-box-body-110x90 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3 26:0.3 28:0.3 30:0.3 32:0.3 34:0.3 36:0.3 38:0.3 40:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "slide-panel-90x66-pin and puzzle-box-body-110x90 never overlap along close-4-panel",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-panel-90x66-pin keeps a 0.3 mm gap to puzzle-box-body-110x90 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "push-bolt-d8-l39 and slide-lid-104x77-tab never overlap along relatch-ramp",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "push-bolt-d8-l39 keeps a 0.2 mm gap to slide-lid-104x77-tab where they touch (±0.05)",
+        "pass": true,
+        "measured": "21:0.2 22:0.2 23:0.2 24:0.2 25:0.2 26:0.2 27:0.2 28:0.2 29:0.2 30:0.201 31:0.201 32:0.201 33:0.201 34:0.201 35:0.201 36:0.201 37:0.201 38:0.201 39:0.201 40:0.201 41:0.201 42:0.201 43:0.201 44:0.201 45:0.201 46:0.201 47:0.201",
+        "expected": "0.2 ± 0.05"
+      },
+      {
+        "label": "slide-panel-90x66-pin and sequence-disc-r18 never overlap along knob-blocked",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-panel-90x66-pin keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.1 1:0.1 2:0.1 3:0.1 4:0.1 5:0.1 6:0.1 7:0.1 8:0.1 9:0.1",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "push-bolt-d8-l39 and sequence-disc-r18 never overlap along button-blocked-home",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "push-bolt-d8-l39 keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.101 1:0.101",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "push-bolt-d8-l39 and sequence-disc-r18 never overlap along button-blocked-panel",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "push-bolt-d8-l39 keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.101 1:0.101 2:0.101 3:0.101 4:0.101 5:0.101 6:0.101 7:0.101 8:0.101 9:0.101 10:0.101 11:0.101 12:0.101",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "slide-lid-104x77-tab and push-bolt-d8-l39 never overlap along lid-locked-home",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-lid-104x77-tab keeps a 0.1 mm gap to push-bolt-d8-l39 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.101 1:0.101",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "slide-lid-104x77-tab and push-bolt-d8-l39 never overlap along lid-locked-panel",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-lid-104x77-tab keeps a 0.1 mm gap to push-bolt-d8-l39 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.101 1:0.101",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "slide-lid-104x77-tab and push-bolt-d8-l39 never overlap along lid-locked-knob",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-lid-104x77-tab keeps a 0.1 mm gap to push-bolt-d8-l39 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.101 1:0.101 2:0.101 3:0.101 4:0.101 5:0.101 6:0.101 7:0.101",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "push-bolt-d8-l39 and sequence-disc-r18 never overlap along knob-held-by-button",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "push-bolt-d8-l39 keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.1 1:0.1",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "slide-panel-90x66-pin and sequence-disc-r18 never overlap along panel-held-by-knob",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "slide-panel-90x66-pin keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.101 1:0.101",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "motion study open-1-panel checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 24"
+      },
+      {
+        "label": "no part passes into another along open-1-panel",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study open-2-knob checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 30"
+      },
+      {
+        "label": "no part passes into another along open-2-knob",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study open-3-button checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 22"
+      },
+      {
+        "label": "no part passes into another along open-3-button",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study open-4-lid checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 40"
+      },
+      {
+        "label": "no part passes into another along open-4-lid",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study close-1-lid checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 40"
+      },
+      {
+        "label": "no part passes into another along close-1-lid",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study close-2-release checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 22"
+      },
+      {
+        "label": "no part passes into another along close-2-release",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study close-3-knob checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 30"
+      },
+      {
+        "label": "no part passes into another along close-3-knob",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study close-4-panel checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 24"
+      },
+      {
+        "label": "no part passes into another along close-4-panel",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study relatch-ramp checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 48"
+      },
+      {
+        "label": "no part passes into another along relatch-ramp",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study knob-blocked checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 9"
+      },
+      {
+        "label": "no part passes into another along knob-blocked",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study button-blocked-home checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 1"
+      },
+      {
+        "label": "no part passes into another along button-blocked-home",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study button-blocked-panel checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 12"
+      },
+      {
+        "label": "no part passes into another along button-blocked-panel",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study lid-locked-home checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 1"
+      },
+      {
+        "label": "no part passes into another along lid-locked-home",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study lid-locked-panel checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 1"
+      },
+      {
+        "label": "no part passes into another along lid-locked-panel",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study lid-locked-knob checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 7"
+      },
+      {
+        "label": "no part passes into another along lid-locked-knob",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study knob-held-by-button checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 1"
+      },
+      {
+        "label": "no part passes into another along knob-held-by-button",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study panel-held-by-knob checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 1"
+      },
+      {
+        "label": "no part passes into another along panel-held-by-knob",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": {
+    "pass": true,
+    "passed": 9,
+    "total": 9,
+    "at": "2026-12-07T07:31:14.115Z",
+    "checks": [
+      {
+        "label": "Godot ran every scenario",
+        "pass": true,
+        "measured": {
+          "scenarios": 1,
+          "errors": [],
+          "exitCode": 0,
+          "ticks": 15360
+        },
+        "expected": 1
+      },
+      {
+        "label": "button let go halfway returns to its start: contact tooth-on-front-wall sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.018 mm at 15360 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "button let go halfway returns to its start: joint knob held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "button let go halfway returns to its start: joint knob-on-disc held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "button let go halfway returns to its start: joint lid held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "button let go halfway returns to its start: joint panel held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "button let go halfway returns to its start: joint plunger held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "button let go halfway returns to its start: plunger settles at -0.3 ±0.15 within 0.3 s",
+        "pass": true,
+        "measured": {
+          "end": -0.3,
+          "worstAfter": -0.3,
+          "firstOffAt": null
+        },
+        "expected": -0.3
+      },
+      {
+        "label": "button let go halfway returns to its start: knob stays between 89 and 91",
+        "pass": true,
+        "measured": {
+          "min": 90,
+          "max": 90
+        },
+        "expected": [
+          89,
+          91
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "button let go halfway returns to its start",
+        "seconds": 0.6,
+        "trace": [
+          {
+            "t": 0,
+            "panel": 12,
+            "knob": 90,
+            "plunger": 2.75,
+            "lid": 0
+          },
+          {
+            "t": 0.0333,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.0667,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.1,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.1333,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.1667,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.2,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.2333,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.2667,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.3,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.3333,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.3667,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.4,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.4333,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.4667,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.5,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.5333,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.5667,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          },
+          {
+            "t": 0.6,
+            "panel": 12,
+            "knob": 90,
+            "plunger": -0.3,
+            "lid": 0
+          }
+        ]
+      }
+    ]
+  },
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "panel",
+      "type": "slider",
+      "a": {
+        "part": "puzzle-box-body-110x90",
+        "point": [
+          -40,
+          -10,
+          30
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "slide-panel-90x66-pin",
+        "point": [
+          -40,
+          -10,
+          30
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "knob",
+      "type": "revolute",
+      "a": {
+        "part": "puzzle-box-body-110x90",
+        "point": [
+          -25,
+          -38.7,
+          30
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "sequence-disc-r18",
+        "point": [
+          -25,
+          -38.7,
+          30
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "knob-on-disc",
+      "type": "rigid",
+      "a": {
+        "part": "sequence-disc-r18",
+        "point": [
+          -25,
+          -45.3,
+          30
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "knob-hex-snap-d28",
+        "point": [
+          -25,
+          -45.3,
+          30
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "plunger",
+      "type": "slider",
+      "a": {
+        "part": "puzzle-box-body-110x90",
+        "point": [
+          -25,
+          -30,
+          52.3
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "push-bolt-d8-l39",
+        "point": [
+          -25,
+          -30,
+          52.3
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "lid",
+      "type": "slider",
+      "a": {
+        "part": "puzzle-box-body-110x90",
+        "point": [
+          0,
+          0,
+          67
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "slide-lid-104x77-tab",
+        "point": [
+          0,
+          0,
+          67
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "push-bolt-d8-l39",
+      "from": [
+        0,
+        12.3,
+        30
+      ],
+      "to": [
+        0,
+        12.3,
+        0
+      ],
+      "note": "push bolt, spring in its back end, drops into the cradle behind the front wall"
+    },
+    {
+      "part": "push-bolt-d8-l39",
+      "to": [
+        0,
+        5.5,
+        0
+      ],
+      "note": "the spring pushes it through the button bore; the button is held pressed"
+    },
+    {
+      "part": "slide-lid-104x77-tab",
+      "from": [
+        130,
+        0,
+        0
+      ],
+      "note": "lid slides on from the right; its tab passes over the low right wall and beside the pressed bolt"
+    },
+    {
+      "part": "push-bolt-d8-l39",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "button let go: the bolt springs out and holds the lid's tab"
+    },
+    {
+      "part": "sequence-disc-r18",
+      "from": [
+        -45,
+        3,
+        0
+      ],
+      "to": [
+        0,
+        3,
+        0
+      ],
+      "note": "disc goes in through the open left side, hub under the tooth"
+    },
+    {
+      "part": "sequence-disc-r18",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "disc moves forward; its stop pin enters the arc groove"
+    },
+    {
+      "part": "knob-hex-snap-d28",
+      "from": [
+        0,
+        -40,
+        0
+      ],
+      "note": "knob pushes through the front bore and clicks into the disc"
+    },
+    {
+      "part": "slide-panel-90x66-pin",
+      "from": [
+        -40,
+        0,
+        0
+      ],
+      "note": "panel slides on from the left: foot into the floor slot, top under the lid, pin into the notch. Locked."
+    }
+  ],
+  "drives": [
+    {
+      "name": "open-1-panel",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open-2-knob",
+      "steps": 30,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              30,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              90
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open-3-button",
+      "steps": 22,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              22,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              22,
+              90
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              22,
+              5.5
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open-4-lid",
+      "steps": 40,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              40,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              40,
+              90
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              5.5
+            ],
+            [
+              40,
+              5.5
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              80
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "close-1-lid",
+      "steps": 40,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              40,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              40,
+              90
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              5.5
+            ],
+            [
+              40,
+              5.5
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              80
+            ],
+            [
+              40,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "close-2-release",
+      "steps": 22,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              22,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              22,
+              90
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              5.5
+            ],
+            [
+              22,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "close-3-knob",
+      "steps": 30,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              30,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              30,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "close-4-panel",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "relatch-ramp",
+      "steps": 48,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              48,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              48,
+              90
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              80
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              48,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "follow": {
+            "against": [
+              "slide-lid-104x77-tab"
+            ],
+            "gap": 0.2,
+            "from": 5.5,
+            "to": 0,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              21,
+              0.0828
+            ],
+            [
+              29,
+              4.0828
+            ],
+            [
+              30,
+              4.2
+            ],
+            [
+              47,
+              4.2
+            ],
+            [
+              48,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "knob-blocked",
+      "steps": 9,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              4.5
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "follow": {
+            "against": [
+              "slide-panel-90x66-pin"
+            ],
+            "gap": 0.1,
+            "from": 0,
+            "to": 90,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              0.764
+            ],
+            [
+              9,
+              0.764
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "button-blocked-home",
+      "steps": 1,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "follow": {
+            "against": [
+              "sequence-disc-r18"
+            ],
+            "gap": 0.1,
+            "from": 0,
+            "to": 5.5,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              0.2
+            ],
+            [
+              1,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "button-blocked-panel",
+      "steps": 12,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              12,
+              60
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "follow": {
+            "against": [
+              "sequence-disc-r18"
+            ],
+            "gap": 0.1,
+            "from": 0,
+            "to": 5.5,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              0.2
+            ],
+            [
+              12,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lid-locked-home",
+      "steps": 1,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "follow": {
+            "against": [
+              "push-bolt-d8-l39"
+            ],
+            "gap": 0.1,
+            "from": 0,
+            "to": 80,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              0.2
+            ],
+            [
+              1,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lid-locked-panel",
+      "steps": 1,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              1,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "follow": {
+            "against": [
+              "push-bolt-d8-l39"
+            ],
+            "gap": 0.1,
+            "from": 0,
+            "to": 80,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              0.2
+            ],
+            [
+              1,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lid-locked-knob",
+      "steps": 7,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              7,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              7,
+              90
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              3.5
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "follow": {
+            "against": [
+              "push-bolt-d8-l39"
+            ],
+            "gap": 0.1,
+            "from": 0,
+            "to": 80,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              0.2
+            ],
+            [
+              7,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "knob-held-by-button",
+      "steps": 1,
+      "keys": [
+        {
+          "joint": "panel",
+          "points": [
+            [
+              0,
+              12
+            ],
+            [
+              1,
+              12
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              5.5
+            ],
+            [
+              1,
+              5.5
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "knob",
+          "follow": {
+            "against": [
+              "push-bolt-d8-l39"
+            ],
+            "gap": 0.1,
+            "from": 90,
+            "to": 0,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              88.392
+            ],
+            [
+              1,
+              88.392
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "panel-held-by-knob",
+      "steps": 1,
+      "keys": [
+        {
+          "joint": "knob",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              1,
+              90
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "lid",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "panel",
+          "follow": {
+            "against": [
+              "sequence-disc-r18"
+            ],
+            "gap": 0.1,
+            "from": 12,
+            "to": 0,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              5.1
+            ],
+            [
+              1,
+              5.1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

@@ -1,0 +1,6201 @@
+{
+  "rung": 59,
+  "id": "59-cycloidal-drive",
+  "title": "Cycloidal drive",
+  "slug": "cycloidal-drive",
+  "description": "A printed cycloidal reducer with a ratio of 11:1: an eccentric on the input shaft, a disc with 11 lobes that rolls round a ring of 12 fixed pins, and an output plate whose pins pass through holes in the disc and turn…",
+  "axis": "a high ratio in one stage, a lobed disc rolling on pins",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "housing",
+      "folder": "cycloid-housing-12p-r33-d88",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/cycloid-housing-12p-r33-d88/cycloid-housing-12p-r33-d88.glb"
+    },
+    {
+      "name": "cover",
+      "folder": "cycloid-cover-12p-r33-d88",
+      "place": {
+        "translate": [
+          0,
+          0,
+          23.5
+        ]
+      },
+      "glb": "../../parts/cycloid-cover-12p-r33-d88/cycloid-cover-12p-r33-d88.glb"
+    },
+    {
+      "name": "ring-pin-1",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          33,
+          0,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-2",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          28.5788,
+          16.5,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-3",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          16.5,
+          28.5788,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-4",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          0,
+          33,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-5",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          -16.5,
+          28.5788,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-6",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          -28.5788,
+          16.5,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-7",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          -33,
+          0,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-8",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          -28.5788,
+          -16.5,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-9",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          -16.5,
+          -28.5788,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-10",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          0,
+          -33,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-11",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          16.5,
+          -28.5788,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-12",
+      "folder": "dowel-pin-d5-l24",
+      "place": {
+        "translate": [
+          28.5788,
+          -16.5,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "eccentric-shaft",
+      "folder": "eccentric-shaft-e1p5-d8",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/eccentric-shaft-e1p5-d8/eccentric-shaft-e1p5-d8.glb"
+    },
+    {
+      "name": "cycloid-disc",
+      "folder": "cycloid-disc-z11-r33-e1p5",
+      "place": {
+        "translate": [
+          1.5,
+          0,
+          8.5
+        ]
+      },
+      "glb": "../../parts/cycloid-disc-z11-r33-e1p5/cycloid-disc-z11-r33-e1p5.glb"
+    },
+    {
+      "name": "output-plate",
+      "folder": "output-plate-6p-r20-hub25",
+      "place": {
+        "translate": [
+          0,
+          0,
+          17
+        ]
+      },
+      "glb": "../../parts/output-plate-6p-r20-hub25/output-plate-6p-r20-hub25.glb"
+    },
+    {
+      "name": "output-pin-1",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          20,
+          0,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-2",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          10,
+          17.3205,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-3",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          -10,
+          17.3205,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-4",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          -20,
+          0,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-5",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          -10,
+          -17.3205,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-6",
+      "folder": "dowel-pin-d5-l12",
+      "place": {
+        "translate": [
+          10,
+          -17.3205,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 529,
+    "total": 529,
+    "at": "2026-12-07T14:23:32.898Z",
+    "checks": [
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-1",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-2",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-3",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-4",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-5",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-6",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-7",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-8",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-9",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-10",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-1 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-1 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-2 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-2 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-3 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-3 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-4 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-4 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-5 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-5 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-6 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-6 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-7 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-7 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-8 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-8 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-9 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-9 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-10 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-10 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-11 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-11 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and ring-pin-12 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.25 mm gap to ring-pin-12 where they touch (±0.15)",
+        "pass": true,
+        "measured": "0:0.25 2:0.25 4:0.25 6:0.25 8:0.25 10:0.25 12:0.25 14:0.25 16:0.25 18:0.25 20:0.25 22:0.25 24:0.25",
+        "expected": "0.25 ± 0.15"
+      },
+      {
+        "label": "cycloid-disc and output-pin-1 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-1 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-2 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-2 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-3 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-3 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-4 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-4 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-5 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-5 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-pin-6 never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.3 mm gap to output-pin-6 where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 2:0.3 4:0.3 6:0.3 8:0.3 10:0.3 12:0.3 14:0.3 16:0.3 18:0.3 20:0.3 22:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and housing never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and output-plate never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 0.5 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "cycloid-disc and eccentric-shaft never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "cycloid-disc keeps a 1.5 mm gap to eccentric-shaft where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.5 6:1.5 12:1.5 18:1.5 24:1.5",
+        "expected": "1.5 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and housing never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 0.3 mm gap to housing where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 6:0.3 12:0.3 18:0.3 24:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "eccentric-shaft and output-plate never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "eccentric-shaft keeps a 1.118 mm gap to output-plate where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:1.118 6:1.118 12:1.118 18:1.118 24:1.118",
+        "expected": "1.118 ± 0.05"
+      },
+      {
+        "label": "output-plate and cover never overlap along turn-11",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "output-plate keeps a 0.5 mm gap to cover where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.5 6:0.5 12:0.5 18:0.5 24:0.5",
+        "expected": "0.5 ± 0.05"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": {
+    "pass": true,
+    "passed": 81,
+    "total": 81,
+    "at": "2026-12-07T15:07:11.327Z",
+    "checks": [
+      {
+        "label": "Godot ran every scenario",
+        "pass": true,
+        "measured": {
+          "scenarios": 3,
+          "errors": [],
+          "exitCode": 0,
+          "ticks": 15360
+        },
+        "expected": 3
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: contact lobes-on-ring-pins sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.023 mm at 30720 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: contact output-pins-in-holes sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.025 mm at 30720 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint cover-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint disc held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint output-pin-1-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint output-pin-2-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint output-pin-3-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint output-pin-4-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint output-pin-5-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint output-pin-6-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-1-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-10-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-11-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-12-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-2-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-3-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-4-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-5-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-6-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-7-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-8-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: joint ring-pin-9-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: input stays between -10 and 10",
+        "pass": true,
+        "measured": {
+          "min": 0,
+          "max": 2.09
+        },
+        "expected": [
+          -10,
+          10
+        ]
+      },
+      {
+        "label": "holds at 45 N·mm against 500 N·mm: output stays between -3 and 3",
+        "pass": true,
+        "measured": {
+          "min": 0,
+          "max": 1.7
+        },
+        "expected": [
+          -3,
+          3
+        ]
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: contact lobes-on-ring-pins sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.024 mm at 30720 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: contact output-pins-in-holes sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.026 mm at 30720 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint cover-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint disc held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint output-pin-1-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint output-pin-2-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint output-pin-3-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint output-pin-4-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint output-pin-5-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint output-pin-6-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-1-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-10-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-11-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-12-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-2-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-3-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-4-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-5-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-6-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-7-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-8-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: joint ring-pin-9-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: input reaches 60 by 1 s",
+        "pass": true,
+        "measured": {
+          "at": 0.2333,
+          "value": 60.54
+        },
+        "expected": 60
+      },
+      {
+        "label": "starts at 60 N·mm against 500 N·mm: output reaches -2.73 by 1 s",
+        "pass": true,
+        "measured": {
+          "at": 0.1833,
+          "value": -2.36
+        },
+        "expected": -2.73
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: contact lobes-on-ring-pins sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.026 mm at 30720 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: contact output-pins-in-holes sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.028 mm at 30720 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint cover-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint disc held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint output-pin-1-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint output-pin-2-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint output-pin-3-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint output-pin-4-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint output-pin-5-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint output-pin-6-fix held together",
+        "pass": true,
+        "measured": "0.02 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-1-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-10-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-11-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-12-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-2-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-3-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-4-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-5-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-6-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-7-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-8-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: joint ring-pin-9-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: input reaches 360 by 1.2 s",
+        "pass": true,
+        "measured": {
+          "at": 0.65,
+          "value": 362
+        },
+        "expected": 360
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: output reaches -32.73 by 1.2 s",
+        "pass": true,
+        "measured": {
+          "at": 0.6667,
+          "value": -31.97
+        },
+        "expected": -32.73
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: input stays between -30 and 1600",
+        "pass": true,
+        "measured": {
+          "min": 0,
+          "max": 668.67
+        },
+        "expected": [
+          -30,
+          1600
+        ]
+      },
+      {
+        "label": "runs at an eleventh of the input at 150 N·mm against 500 N·mm: output stays between -147 and 3",
+        "pass": true,
+        "measured": {
+          "min": -58.95,
+          "max": 0.93
+        },
+        "expected": [
+          -147,
+          3
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "holds at 45 N·mm against 500 N·mm",
+        "seconds": 1,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "disc": 0,
+            "output": 0
+          },
+          {
+            "t": 0.0333,
+            "input": 2.01,
+            "disc": -1.28,
+            "output": 1.69
+          },
+          {
+            "t": 0.0667,
+            "input": 2.06,
+            "disc": -1.33,
+            "output": 1.69
+          },
+          {
+            "t": 0.1,
+            "input": 2.08,
+            "disc": -1.35,
+            "output": 1.69
+          },
+          {
+            "t": 0.1333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.1667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.2,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.2333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.2667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.3,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.3333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.3667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.4,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.4333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.4667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.5,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.5333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.5667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.6,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.6333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.6667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.7,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.7333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.7667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.8,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.8333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.8667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.9,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.9333,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 0.9667,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          },
+          {
+            "t": 1,
+            "input": 2.09,
+            "disc": -1.36,
+            "output": 1.69
+          }
+        ]
+      },
+      {
+        "name": "starts at 60 N·mm against 500 N·mm",
+        "seconds": 1,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "disc": 0,
+            "output": 0
+          },
+          {
+            "t": 0.0333,
+            "input": 8.11,
+            "disc": -7.93,
+            "output": 1.1
+          },
+          {
+            "t": 0.0667,
+            "input": 15.39,
+            "disc": -15.86,
+            "output": 0.42
+          },
+          {
+            "t": 0.1,
+            "input": 23.87,
+            "disc": -25.11,
+            "output": -0.37
+          },
+          {
+            "t": 0.1333,
+            "input": 31.48,
+            "disc": -33.42,
+            "output": -1.07
+          },
+          {
+            "t": 0.1667,
+            "input": 40.41,
+            "disc": -43.17,
+            "output": -1.88
+          },
+          {
+            "t": 0.2,
+            "input": 52.48,
+            "disc": -56.31,
+            "output": -2.89
+          },
+          {
+            "t": 0.2333,
+            "input": 60.54,
+            "disc": -65.12,
+            "output": -3.64
+          },
+          {
+            "t": 0.2667,
+            "input": 66.15,
+            "disc": -71.25,
+            "output": -4.19
+          },
+          {
+            "t": 0.3,
+            "input": 73.64,
+            "disc": -79.42,
+            "output": -4.9
+          },
+          {
+            "t": 0.3333,
+            "input": 83.12,
+            "disc": -89.75,
+            "output": -5.76
+          },
+          {
+            "t": 0.3667,
+            "input": 91.22,
+            "disc": -98.59,
+            "output": -6.5
+          },
+          {
+            "t": 0.4,
+            "input": 100.35,
+            "disc": -108.56,
+            "output": -7.31
+          },
+          {
+            "t": 0.4333,
+            "input": 112.15,
+            "disc": -121.42,
+            "output": -8.31
+          },
+          {
+            "t": 0.4667,
+            "input": 118.7,
+            "disc": -128.56,
+            "output": -8.94
+          },
+          {
+            "t": 0.5,
+            "input": 124.99,
+            "disc": -135.42,
+            "output": -9.55
+          },
+          {
+            "t": 0.5333,
+            "input": 131.91,
+            "disc": -142.99,
+            "output": -10.21
+          },
+          {
+            "t": 0.5667,
+            "input": 141.88,
+            "disc": -153.85,
+            "output": -11.1
+          },
+          {
+            "t": 0.6,
+            "input": 150.58,
+            "disc": -163.35,
+            "output": -11.88
+          },
+          {
+            "t": 0.6333,
+            "input": 160.52,
+            "disc": -174.2,
+            "output": -12.75
+          },
+          {
+            "t": 0.6667,
+            "input": 171.03,
+            "disc": -185.65,
+            "output": -13.68
+          },
+          {
+            "t": 0.7,
+            "input": 176.94,
+            "disc": -192.1,
+            "output": -14.25
+          },
+          {
+            "t": 0.7333,
+            "input": 184.04,
+            "disc": -199.84,
+            "output": -14.92
+          },
+          {
+            "t": 0.7667,
+            "input": 190.93,
+            "disc": -207.37,
+            "output": -15.58
+          },
+          {
+            "t": 0.8,
+            "input": 201.22,
+            "disc": -218.58,
+            "output": -16.49
+          },
+          {
+            "t": 0.8333,
+            "input": 210.57,
+            "disc": -228.79,
+            "output": -17.32
+          },
+          {
+            "t": 0.8667,
+            "input": 220.74,
+            "disc": -239.89,
+            "output": -18.2
+          },
+          {
+            "t": 0.9,
+            "input": 229.21,
+            "disc": -249.11,
+            "output": -18.98
+          },
+          {
+            "t": 0.9333,
+            "input": 236.13,
+            "disc": -256.66,
+            "output": -19.65
+          },
+          {
+            "t": 0.9667,
+            "input": 242.9,
+            "disc": -264.05,
+            "output": -20.28
+          },
+          {
+            "t": 1,
+            "input": 250.87,
+            "disc": -272.77,
+            "output": -21.03
+          }
+        ]
+      },
+      {
+        "name": "runs at an eleventh of the input at 150 N·mm against 500 N·mm",
+        "seconds": 1.2,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "disc": 0,
+            "output": 0
+          },
+          {
+            "t": 0.0333,
+            "input": 19.41,
+            "disc": -20.24,
+            "output": 0.05
+          },
+          {
+            "t": 0.0667,
+            "input": 37.27,
+            "disc": -39.74,
+            "output": -1.59
+          },
+          {
+            "t": 0.1,
+            "input": 57.78,
+            "disc": -62.1,
+            "output": -3.37
+          },
+          {
+            "t": 0.1333,
+            "input": 74.51,
+            "disc": -80.36,
+            "output": -4.97
+          },
+          {
+            "t": 0.1667,
+            "input": 93.25,
+            "disc": -100.8,
+            "output": -6.67
+          },
+          {
+            "t": 0.2,
+            "input": 113.71,
+            "disc": -123.11,
+            "output": -8.45
+          },
+          {
+            "t": 0.2333,
+            "input": 129.73,
+            "disc": -140.6,
+            "output": -10
+          },
+          {
+            "t": 0.2667,
+            "input": 149,
+            "disc": -161.62,
+            "output": -11.74
+          },
+          {
+            "t": 0.3,
+            "input": 169.13,
+            "disc": -183.56,
+            "output": -13.49
+          },
+          {
+            "t": 0.3333,
+            "input": 185.51,
+            "disc": -201.44,
+            "output": -15.06
+          },
+          {
+            "t": 0.3667,
+            "input": 205.06,
+            "disc": -222.76,
+            "output": -16.82
+          },
+          {
+            "t": 0.4,
+            "input": 224.22,
+            "disc": -243.68,
+            "output": -18.51
+          },
+          {
+            "t": 0.4333,
+            "input": 241.32,
+            "disc": -262.33,
+            "output": -20.14
+          },
+          {
+            "t": 0.4667,
+            "input": 260.83,
+            "disc": -283.6,
+            "output": -21.89
+          },
+          {
+            "t": 0.5,
+            "input": 279.62,
+            "disc": -304.12,
+            "output": -23.55
+          },
+          {
+            "t": 0.5333,
+            "input": 297.35,
+            "disc": -323.45,
+            "output": -25.23
+          },
+          {
+            "t": 0.5667,
+            "input": 316.28,
+            "disc": -344.1,
+            "output": -26.93
+          },
+          {
+            "t": 0.6,
+            "input": 335.44,
+            "disc": -365,
+            "output": -28.62
+          },
+          {
+            "t": 0.6333,
+            "input": 353.34,
+            "disc": -384.53,
+            "output": -30.32
+          },
+          {
+            "t": 0.6667,
+            "input": 371.5,
+            "disc": -404.35,
+            "output": -31.97
+          },
+          {
+            "t": 0.7,
+            "input": 391.12,
+            "disc": -425.75,
+            "output": -33.69
+          },
+          {
+            "t": 0.7333,
+            "input": 408.71,
+            "disc": -444.93,
+            "output": -35.35
+          },
+          {
+            "t": 0.7667,
+            "input": 427.06,
+            "disc": -464.97,
+            "output": -37.01
+          },
+          {
+            "t": 0.8,
+            "input": 446.91,
+            "disc": -486.61,
+            "output": -38.76
+          },
+          {
+            "t": 0.8333,
+            "input": 463.65,
+            "disc": -504.88,
+            "output": -40.36
+          },
+          {
+            "t": 0.8667,
+            "input": 483,
+            "disc": -525.98,
+            "output": -42.08
+          },
+          {
+            "t": 0.9,
+            "input": 502.82,
+            "disc": -547.6,
+            "output": -43.85
+          },
+          {
+            "t": 0.9333,
+            "input": 519.07,
+            "disc": -565.34,
+            "output": -45.4
+          },
+          {
+            "t": 0.9667,
+            "input": 538.76,
+            "disc": -586.81,
+            "output": -47.15
+          },
+          {
+            "t": 1,
+            "input": 558.13,
+            "disc": -607.93,
+            "output": -48.87
+          },
+          {
+            "t": 1.0333,
+            "input": 575.07,
+            "disc": -626.42,
+            "output": -50.48
+          },
+          {
+            "t": 1.0667,
+            "input": 594.98,
+            "disc": -648.13,
+            "output": -52.25
+          },
+          {
+            "t": 1.1,
+            "input": 613.21,
+            "disc": -668.04,
+            "output": -53.9
+          },
+          {
+            "t": 1.1333,
+            "input": 630.92,
+            "disc": -687.34,
+            "output": -55.56
+          },
+          {
+            "t": 1.1667,
+            "input": 650.75,
+            "disc": -708.97,
+            "output": -57.32
+          },
+          {
+            "t": 1.2,
+            "input": 668.67,
+            "disc": -728.54,
+            "output": -58.95
+          }
+        ]
+      }
+    ]
+  },
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "cover-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          23.5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cover",
+        "point": [
+          0,
+          0,
+          23.5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-1-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          33,
+          0,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-1",
+        "point": [
+          33,
+          0,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-2-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          28.5788,
+          16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-2",
+        "point": [
+          28.5788,
+          16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-3-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          16.5,
+          28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-3",
+        "point": [
+          16.5,
+          28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-4-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          33,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-4",
+        "point": [
+          0,
+          33,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-5-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -16.5,
+          28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-5",
+        "point": [
+          -16.5,
+          28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-6-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -28.5788,
+          16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-6",
+        "point": [
+          -28.5788,
+          16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-7-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -33,
+          0,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-7",
+        "point": [
+          -33,
+          0,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-8-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -28.5788,
+          -16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-8",
+        "point": [
+          -28.5788,
+          -16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-9-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -16.5,
+          -28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-9",
+        "point": [
+          -16.5,
+          -28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-10-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          -33,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-10",
+        "point": [
+          0,
+          -33,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-11-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          16.5,
+          -28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-11",
+        "point": [
+          16.5,
+          -28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-12-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          28.5788,
+          -16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-12",
+        "point": [
+          28.5788,
+          -16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "input",
+      "type": "revolute",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "eccentric-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "disc",
+      "type": "revolute",
+      "a": {
+        "part": "eccentric-shaft",
+        "point": [
+          1.5,
+          0,
+          8.5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cycloid-disc",
+        "point": [
+          1.5,
+          0,
+          8.5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output",
+      "type": "revolute",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          17
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-plate",
+        "point": [
+          0,
+          0,
+          17
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-1-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          20,
+          0,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-1",
+        "point": [
+          20,
+          0,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-2-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          10,
+          17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-2",
+        "point": [
+          10,
+          17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-3-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          -10,
+          17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-3",
+        "point": [
+          -10,
+          17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-4-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          -20,
+          0,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-4",
+        "point": [
+          -20,
+          0,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-5-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          -10,
+          -17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-5",
+        "point": [
+          -10,
+          -17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-6-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          10,
+          -17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-6",
+        "point": [
+          10,
+          -17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [],
+  "assembly": [
+    {
+      "part": "ring-pin-1",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "the 688 bearing is pressed into the floor seat first; then each Ø5 × 24 ring pin is pressed into its blind bore from the front"
+    },
+    {
+      "part": "ring-pin-2",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 2 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-3",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 3 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-4",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 4 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-5",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 5 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-6",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 6 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-7",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 7 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-8",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 8 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-9",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 9 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-10",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 10 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-11",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 11 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-12",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 12 pressed into its bore"
+    },
+    {
+      "part": "eccentric-shaft",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "shaft drops in from the front, D stub first, through the 688 bearing; the collar comes to rest on the bearing"
+    },
+    {
+      "part": "cycloid-disc",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "disc, with its 6802 bearing pressed in, slides straight down over the eccentric and between the ring pins: every pin has 0.25 all round, so a straight move fits"
+    },
+    {
+      "part": "output-pin-1",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "the six Ø5 × 12 output pins are pressed into the output plate before it goes in; shown here dropping into the disc holes"
+    },
+    {
+      "part": "output-pin-2",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 2"
+    },
+    {
+      "part": "output-pin-3",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 3"
+    },
+    {
+      "part": "output-pin-4",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 4"
+    },
+    {
+      "part": "output-pin-5",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 5"
+    },
+    {
+      "part": "output-pin-6",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 6"
+    },
+    {
+      "part": "output-plate",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output plate, its 688 bearing pressed in, drops onto the shaft front journal with its pins in the disc holes"
+    },
+    {
+      "part": "cover",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "cover, its 6805 bearing pressed in from the front, drops over the hub and onto the ring pin ends; four M3 × 25 screws hold it"
+    }
+  ],
+  "drives": [
+    {
+      "name": "turn-1",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              360
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -392.7273
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -32.7273
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-2",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              24,
+              720
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -392.7273
+            ],
+            [
+              24,
+              -785.4545
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -32.7273
+            ],
+            [
+              24,
+              -65.4545
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-3",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              720
+            ],
+            [
+              24,
+              1080
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -785.4545
+            ],
+            [
+              24,
+              -1178.1818
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -65.4545
+            ],
+            [
+              24,
+              -98.1818
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-4",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              1080
+            ],
+            [
+              24,
+              1440
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -1178.1818
+            ],
+            [
+              24,
+              -1570.9091
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -98.1818
+            ],
+            [
+              24,
+              -130.9091
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-5",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              1440
+            ],
+            [
+              24,
+              1800
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -1570.9091
+            ],
+            [
+              24,
+              -1963.6364
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -130.9091
+            ],
+            [
+              24,
+              -163.6364
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-6",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              1800
+            ],
+            [
+              24,
+              2160
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -1963.6364
+            ],
+            [
+              24,
+              -2356.3636
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -163.6364
+            ],
+            [
+              24,
+              -196.3636
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-7",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              2160
+            ],
+            [
+              24,
+              2520
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -2356.3636
+            ],
+            [
+              24,
+              -2749.0909
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -196.3636
+            ],
+            [
+              24,
+              -229.0909
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-8",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              2520
+            ],
+            [
+              24,
+              2880
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -2749.0909
+            ],
+            [
+              24,
+              -3141.8182
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -229.0909
+            ],
+            [
+              24,
+              -261.8182
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-9",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              2880
+            ],
+            [
+              24,
+              3240
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -3141.8182
+            ],
+            [
+              24,
+              -3534.5455
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -261.8182
+            ],
+            [
+              24,
+              -294.5455
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-10",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              3240
+            ],
+            [
+              24,
+              3600
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -3534.5455
+            ],
+            [
+              24,
+              -3927.2727
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -294.5455
+            ],
+            [
+              24,
+              -327.2727
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-11",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              3600
+            ],
+            [
+              24,
+              3960
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -3927.2727
+            ],
+            [
+              24,
+              -4320
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -327.2727
+            ],
+            [
+              24,
+              -360
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

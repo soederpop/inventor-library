@@ -1,0 +1,5201 @@
+{
+  "rung": 62,
+  "id": "62-two-speed-gearbox",
+  "title": "Two-speed gearbox",
+  "slug": "two-speed-gearbox",
+  "description": "A hand-shifted two-speed gearbox: an input shaft with two fixed gears, an output shaft with two gears that turn free on it, and a dog clutch between them that slides on a key to lock one or the other to the output.",
+  "axis": "a choice of ratio, a dog clutch and an interlock",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "case",
+      "folder": "gearbox-case-75x135",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/gearbox-case-75x135/gearbox-case-75x135.glb"
+    },
+    {
+      "name": "lid",
+      "folder": "gearbox-lid-75x135",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/gearbox-lid-75x135/gearbox-lid-75x135.glb"
+    },
+    {
+      "name": "input-shaft",
+      "folder": "key-shaft-d12-hex8-l80",
+      "place": {
+        "translate": [
+          0,
+          54,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/key-shaft-d12-hex8-l80/key-shaft-d12-hex8-l80.glb"
+    },
+    {
+      "name": "gear-18",
+      "folder": "spur-gear-m1p5-z18-keyed",
+      "place": {
+        "translate": [
+          -26,
+          54,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/spur-gear-m1p5-z18-keyed/spur-gear-m1p5-z18-keyed.glb"
+    },
+    {
+      "name": "gear-36-drum",
+      "folder": "spur-gear-m1p5-z36-gate-drum",
+      "place": {
+        "translate": [
+          -15.7,
+          54,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/spur-gear-m1p5-z36-gate-drum/spur-gear-m1p5-z36-gate-drum.glb"
+    },
+    {
+      "name": "output-shaft",
+      "folder": "twin-key-shaft-d16-hex8-l80",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/twin-key-shaft-d16-hex8-l80/twin-key-shaft-d16-hex8-l80.glb"
+    },
+    {
+      "name": "low-gear",
+      "folder": "dog-gear-m1p5-z54",
+      "place": {
+        "translate": [
+          -26,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/dog-gear-m1p5-z54/dog-gear-m1p5-z54.glb"
+    },
+    {
+      "name": "high-gear",
+      "folder": "dog-gear-m1p5-z36",
+      "place": {
+        "translate": [
+          12,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/dog-gear-m1p5-z36/dog-gear-m1p5-z36.glb"
+    },
+    {
+      "name": "dog-ring",
+      "folder": "dog-ring-3d-r20",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/dog-ring-3d-r20/dog-ring-3d-r20.glb"
+    },
+    {
+      "name": "rail",
+      "folder": "shift-rail-fork-gate",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/shift-rail-fork-gate/shift-rail-fork-gate.glb"
+    },
+    {
+      "name": "sector",
+      "folder": "lever-pinion-m1-z30-hex8",
+      "place": {
+        "translate": [
+          0,
+          46,
+          0
+        ]
+      },
+      "glb": "../../parts/lever-pinion-m1-z30-hex8/lever-pinion-m1-z30-hex8.glb"
+    },
+    {
+      "name": "handle",
+      "folder": "detent-lever-3pos-r16",
+      "place": {
+        "translate": [
+          0,
+          46,
+          0
+        ]
+      },
+      "glb": "../../parts/detent-lever-3pos-r16/detent-lever-3pos-r16.glb"
+    },
+    {
+      "name": "plunger",
+      "folder": "detent-plunger-10x9",
+      "place": {
+        "translate": [
+          0,
+          46,
+          0
+        ]
+      },
+      "glb": "../../parts/detent-plunger-10x9/detent-plunger-10x9.glb"
+    },
+    {
+      "name": "crank",
+      "folder": "crank-arm-r35",
+      "place": {
+        "translate": [
+          -38.9,
+          54,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/crank-arm-r35/crank-arm-r35.glb"
+    },
+    {
+      "name": "pointer",
+      "folder": "pointer-r40",
+      "place": {
+        "translate": [
+          38.9,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          90,
+          0
+        ]
+      },
+      "glb": "../../parts/pointer-r40/pointer-r40.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 119,
+    "total": 119,
+    "at": "2026-12-07T19:21:14.339Z",
+    "checks": [
+      {
+        "label": "contact solver placed every follower of shift-low",
+        "pass": true,
+        "measured": "1 follower(s), 20 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "plunger goes where its designed table says along shift-low (±0.05)",
+        "pass": true,
+        "measured": "all 20 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of shift-high",
+        "pass": true,
+        "measured": "1 follower(s), 20 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "plunger goes where its designed table says along shift-high (±0.05)",
+        "pass": true,
+        "measured": "all 20 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of try-low",
+        "pass": true,
+        "measured": "1 follower(s), 36 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "rail goes where its designed table says along try-low (±0.05)",
+        "pass": true,
+        "measured": "all 36 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of try-high",
+        "pass": true,
+        "measured": "1 follower(s), 36 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "rail goes where its designed table says along try-high (±0.05)",
+        "pass": true,
+        "measured": "all 36 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of try-out-of-low",
+        "pass": true,
+        "measured": "1 follower(s), 36 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "rail goes where its designed table says along try-out-of-low (±0.05)",
+        "pass": true,
+        "measured": "all 36 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "contact solver placed every follower of try-out-of-high",
+        "pass": true,
+        "measured": "1 follower(s), 36 steps",
+        "expected": "clear at from, clear by to"
+      },
+      {
+        "label": "rail goes where its designed table says along try-out-of-high (±0.05)",
+        "pass": true,
+        "measured": "all 36 steps",
+        "expected": "within 0.05"
+      },
+      {
+        "label": "rail and dog-ring never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to dog-ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 1 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:1 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 9:1 10:1 11:1 12:1 13:1 14:1 15:1",
+        "expected": "1 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "18:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.1 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "19:0.1",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "dog-ring and low-gear never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 0.5 mm gap to low-gear where they touch (±0.02)",
+        "pass": true,
+        "measured": "18:0.5",
+        "expected": "0.5 ± 0.02"
+      },
+      {
+        "label": "dog-ring and low-gear never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 0.3 mm gap to low-gear where they touch (±0.02)",
+        "pass": true,
+        "measured": "19:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "plunger and handle never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "plunger keeps a 0.3 mm gap to handle where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.301 5:0.301 6:0.301 7:0.301 8:0.301 9:0.301 10:0.301 11:0.301 12:0.301 13:0.301 14:0.301 15:0.301 16:0.3 17:0.3 18:0.301 19:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and sector never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to sector where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "handle and lid never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "handle keeps a 0.3 mm gap to lid where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "handle and lid never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "handle keeps a 0.1 mm gap to lid where they touch (±0.02)",
+        "pass": true,
+        "measured": "19:0.1",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "rail and low-gear never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to low-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:2.694 1:2.694 2:2.694 3:2.694 4:2.694 5:2.694 6:2.694 7:2.694 8:2.694 9:2.694 10:2.694 11:2.694 12:2.694 13:2.694 14:2.694 15:2.694 16:2.694 17:2.694 18:2.694 19:2.694",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "rail and high-gear never overlap along shift-low",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to high-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:9.22 1:9.464 2:9.708 3:9.953 4:10.198 5:10.443 6:10.689 7:10.934 8:11.18 9:11.426 10:11.673 11:11.919 12:12.166 13:12.412 14:12.659 15:12.906 16:13.153 17:13.4 18:13.647 19:13.845",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "rail and dog-ring never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to dog-ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 1 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:1 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 9:1 10:1 11:1 12:1 13:1 14:1 15:1",
+        "expected": "1 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "18:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.1 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "19:0.1",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "dog-ring and high-gear never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 0.5 mm gap to high-gear where they touch (±0.02)",
+        "pass": true,
+        "measured": "18:0.5",
+        "expected": "0.5 ± 0.02"
+      },
+      {
+        "label": "dog-ring and high-gear never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 0.3 mm gap to high-gear where they touch (±0.02)",
+        "pass": true,
+        "measured": "19:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "plunger and handle never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "plunger keeps a 0.3 mm gap to handle where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.301 5:0.301 6:0.301 7:0.301 8:0.301 9:0.301 10:0.301 11:0.301 12:0.301 13:0.301 14:0.301 15:0.301 16:0.3 17:0.3 18:0.301 19:0.301",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and sector never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to sector where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "handle and lid never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "handle keeps a 0.3 mm gap to lid where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "handle and lid never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "handle keeps a 0.1 mm gap to lid where they touch (±0.02)",
+        "pass": true,
+        "measured": "19:0.1",
+        "expected": "0.1 ± 0.02"
+      },
+      {
+        "label": "rail and low-gear never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to low-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:2.694 1:2.694 2:2.694 3:2.694 4:2.694 5:2.694 6:2.694 7:2.694 8:2.694 9:2.694 10:2.694 11:2.694 12:2.694 13:2.694 14:2.694 15:2.694 16:2.694 17:2.694 18:2.694 19:2.694",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "rail and high-gear never overlap along shift-high",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to high-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:9.22 1:8.976 2:8.732 3:8.489 4:8.246 5:8.004 6:7.762 7:7.521 8:7.28 9:7.04 10:6.801 11:6.562 12:6.325 13:6.088 14:5.852 15:5.618 16:5.385 17:5.154 18:4.924 19:4.742",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "gear-18 and low-gear never overlap along low-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "gear-18 keeps a 0.3 mm gap to low-gear where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3 90:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "gear-36-drum and high-gear never overlap along low-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "gear-36-drum keeps a 0.3 mm gap to high-gear where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3 90:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "rail and dog-ring never overlap along low-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to dog-ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3 90:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along low-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and low-gear never overlap along low-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to low-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:2.694 1:2.418 2:3.119 3:2.425 4:2.603 5:2.694 6:2.418 7:3.119 8:2.425 9:2.603 10:2.694 11:2.418 12:3.119 13:2.425 14:2.603 15:2.694 16:2.418 17:3.119 18:2.425 19:2.603 20:2.694 21:2.418 22:3.119 23:2.425 24:2.603 25:2.694 26:2.418 27:3.119 28:2.425 29:2.603 30:2.694 31:2.418 32:3.119 33:2.425 34:2.603 35:2.694 36:2.418 37:3.119 38:2.425 39:2.603 40:2.694 41:2.418 42:3.119 43:2.425 44:2.603 45:2.694 46:2.418 47:3.119 48:2.425 49:2.603 50:2.694 51:2.418 52:3.119 53:2.425 54:2.603 55:2.694 56:2.418 57:3.119 58:2.425 59:2.603 60:2.694 61:2.418 62:3.119 63:2.425 64:2.603 65:2.694 66:2.418 67:3.119 68:2.425 69:2.603 70:2.694 71:2.418 72:3.119 73:2.425 74:2.603 75:2.694 76:2.418 77:3.119 78:2.425 79:2.603 80:2.694 81:2.418 82:3.119 83:2.425 84:2.603 85:2.694 86:2.418 87:3.119 88:2.425 89:2.603 90:2.694",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "rail and high-gear never overlap along low-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to high-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:13.647 1:13.647 2:13.647 3:13.647 4:13.647 5:13.647 6:13.647 7:13.647 8:13.647 9:13.647 10:13.647 11:13.647 12:13.647 13:13.647 14:13.647 15:13.647 16:13.647 17:13.647 18:13.647 19:13.647 20:13.647 21:13.647 22:13.647 23:13.647 24:13.647 25:13.647 26:13.647 27:13.647 28:13.647 29:13.647 30:13.647 31:13.647 32:13.647 33:13.647 34:13.647 35:13.647 36:13.647 37:13.647 38:13.647 39:13.647 40:13.647 41:13.647 42:13.647 43:13.647 44:13.647 45:13.647 46:13.647 47:13.647 48:13.647 49:13.647 50:13.647 51:13.647 52:13.647 53:13.647 54:13.647 55:13.647 56:13.647 57:13.647 58:13.647 59:13.647 60:13.647 61:13.647 62:13.647 63:13.647 64:13.647 65:13.647 66:13.647 67:13.647 68:13.647 69:13.647 70:13.647 71:13.647 72:13.647 73:13.647 74:13.647 75:13.647 76:13.647 77:13.647 78:13.647 79:13.647 80:13.647 81:13.647 82:13.647 83:13.647 84:13.647 85:13.647 86:13.647 87:13.647 88:13.647 89:13.647 90:13.647",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "gear-18 and low-gear never overlap along high-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "gear-18 keeps a 0.3 mm gap to low-gear where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "gear-36-drum and high-gear never overlap along high-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "gear-36-drum keeps a 0.3 mm gap to high-gear where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "rail and dog-ring never overlap along high-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to dog-ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along high-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and low-gear never overlap along high-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to low-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:2.694 1:2.418 2:3.119 3:2.425 4:2.603 5:2.694 6:2.418 7:3.119 8:2.425 9:2.603 10:2.694 11:2.418 12:3.119 13:2.425 14:2.603 15:2.694 16:2.418 17:3.119 18:2.425 19:2.603 20:2.694 21:2.418 22:3.119 23:2.425 24:2.603 25:2.694 26:2.418 27:3.119 28:2.425 29:2.603 30:2.694 31:2.418 32:3.119 33:2.425 34:2.603 35:2.694 36:2.418 37:3.119 38:2.425 39:2.603 40:2.694 41:2.418 42:3.119 43:2.425 44:2.603 45:2.694 46:2.418 47:3.119 48:2.425 49:2.603 50:2.694 51:2.418 52:3.119 53:2.425 54:2.603 55:2.694 56:2.418 57:3.119 58:2.425 59:2.603 60:2.694",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "rail and high-gear never overlap along high-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to high-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:4.924 1:4.924 2:4.924 3:4.924 4:4.924 5:4.924 6:4.924 7:4.924 8:4.924 9:4.924 10:4.924 11:4.924 12:4.924 13:4.924 14:4.924 15:4.924 16:4.924 17:4.924 18:4.924 19:4.924 20:4.924 21:4.924 22:4.924 23:4.924 24:4.924 25:4.924 26:4.924 27:4.924 28:4.924 29:4.924 30:4.924 31:4.924 32:4.924 33:4.924 34:4.924 35:4.924 36:4.924 37:4.924 38:4.924 39:4.924 40:4.924 41:4.924 42:4.924 43:4.924 44:4.924 45:4.924 46:4.924 47:4.924 48:4.924 49:4.924 50:4.924 51:4.924 52:4.924 53:4.924 54:4.924 55:4.924 56:4.924 57:4.924 58:4.924 59:4.924 60:4.924",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "gear-18 and low-gear never overlap along neutral-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "gear-18 keeps a 0.3 mm gap to low-gear where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3 90:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "gear-36-drum and high-gear never overlap along neutral-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "gear-36-drum keeps a 0.3 mm gap to high-gear where they touch (±0.05)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3 90:0.3",
+        "expected": "0.3 ± 0.05"
+      },
+      {
+        "label": "rail and dog-ring never overlap along neutral-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to dog-ring where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3 90:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and gear-36-drum never overlap along neutral-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 0.3 mm gap to gear-36-drum where they touch (±0.02)",
+        "pass": true,
+        "measured": "1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "rail and low-gear never overlap along neutral-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to low-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:2.694 1:2.418 2:3.119 3:2.425 4:2.603 5:2.694 6:2.418 7:3.119 8:2.425 9:2.603 10:2.694 11:2.418 12:3.119 13:2.425 14:2.603 15:2.694 16:2.418 17:3.119 18:2.425 19:2.603 20:2.694 21:2.418 22:3.119 23:2.425 24:2.603 25:2.694 26:2.418 27:3.119 28:2.425 29:2.603 30:2.694 31:2.418 32:3.119 33:2.425 34:2.603 35:2.694 36:2.418 37:3.119 38:2.425 39:2.603 40:2.694 41:2.418 42:3.119 43:2.425 44:2.603 45:2.694 46:2.418 47:3.119 48:2.425 49:2.603 50:2.694 51:2.418 52:3.119 53:2.425 54:2.603 55:2.694 56:2.418 57:3.119 58:2.425 59:2.603 60:2.694 61:2.418 62:3.119 63:2.425 64:2.603 65:2.694 66:2.418 67:3.119 68:2.425 69:2.603 70:2.694 71:2.418 72:3.119 73:2.425 74:2.603 75:2.694 76:2.418 77:3.119 78:2.425 79:2.603 80:2.694 81:2.418 82:3.119 83:2.425 84:2.603 85:2.694 86:2.418 87:3.119 88:2.425 89:2.603 90:2.694",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "rail and high-gear never overlap along neutral-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "rail keeps a 10 mm gap to high-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:9.22 1:9.22 2:9.22 3:9.22 4:9.22 5:9.22 6:9.22 7:9.22 8:9.22 9:9.22 10:9.22 11:9.22 12:9.22 13:9.22 14:9.22 15:9.22 16:9.22 17:9.22 18:9.22 19:9.22 20:9.22 21:9.22 22:9.22 23:9.22 24:9.22 25:9.22 26:9.22 27:9.22 28:9.22 29:9.22 30:9.22 31:9.22 32:9.22 33:9.22 34:9.22 35:9.22 36:9.22 37:9.22 38:9.22 39:9.22 40:9.22 41:9.22 42:9.22 43:9.22 44:9.22 45:9.22 46:9.22 47:9.22 48:9.22 49:9.22 50:9.22 51:9.22 52:9.22 53:9.22 54:9.22 55:9.22 56:9.22 57:9.22 58:9.22 59:9.22 60:9.22 61:9.22 62:9.22 63:9.22 64:9.22 65:9.22 66:9.22 67:9.22 68:9.22 69:9.22 70:9.22 71:9.22 72:9.22 73:9.22 74:9.22 75:9.22 76:9.22 77:9.22 78:9.22 79:9.22 80:9.22 81:9.22 82:9.22 83:9.22 84:9.22 85:9.22 86:9.22 87:9.22 88:9.22 89:9.22 90:9.22",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "dog-ring and low-gear never overlap along low-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 0.3 mm gap to low-gear where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3 61:0.3 62:0.3 63:0.3 64:0.3 65:0.3 66:0.3 67:0.3 68:0.3 69:0.3 70:0.3 71:0.3 72:0.3 73:0.3 74:0.3 75:0.3 76:0.3 77:0.3 78:0.3 79:0.3 80:0.3 81:0.3 82:0.3 83:0.3 84:0.3 85:0.3 86:0.3 87:0.3 88:0.3 89:0.3 90:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "dog-ring and high-gear never overlap along low-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 10 mm gap to high-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:5.508 1:5.5 2:5.5 3:5.5 4:5.5 5:5.5 6:5.5 7:5.5 8:5.5 9:5.5 10:5.5 11:5.637 12:6.156 13:6.444 14:5.798 15:5.508 16:5.5 17:5.5 18:5.5 19:5.5 20:5.5 21:5.5 22:5.5 23:5.5 24:5.5 25:5.5 26:5.637 27:6.156 28:6.444 29:5.798 30:5.508 31:5.5 32:5.5 33:5.5 34:5.5 35:5.5 36:5.5 37:5.5 38:5.5 39:5.5 40:5.5 41:5.637 42:6.156 43:6.444 44:5.798 45:5.508 46:5.5 47:5.5 48:5.5 49:5.5 50:5.5 51:5.5 52:5.5 53:5.5 54:5.5 55:5.5 56:5.637 57:6.156 58:6.444 59:5.798 60:5.508 61:5.5 62:5.5 63:5.5 64:5.5 65:5.5 66:5.5 67:5.5 68:5.5 69:5.5 70:5.5 71:5.637 72:6.156 73:6.444 74:5.798 75:5.508 76:5.5 77:5.5 78:5.5 79:5.5 80:5.5 81:5.5 82:5.5 83:5.5 84:5.5 85:5.5 86:5.637 87:6.156 88:6.444 89:5.798 90:5.508",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "dog-ring and high-gear never overlap along high-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 0.3 mm gap to high-gear where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3 41:0.3 42:0.3 43:0.3 44:0.3 45:0.3 46:0.3 47:0.3 48:0.3 49:0.3 50:0.3 51:0.3 52:0.3 53:0.3 54:0.3 55:0.3 56:0.3 57:0.3 58:0.3 59:0.3 60:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "dog-ring and low-gear never overlap along high-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 10 mm gap to low-gear where they touch (±9)",
+        "pass": true,
+        "measured": "0:5.508 1:5.798 2:6.444 3:6.156 4:5.637 5:5.5 6:5.5 7:5.5 8:5.5 9:5.5 10:5.5 11:5.5 12:5.5 13:5.5 14:5.5 15:5.508 16:5.798 17:6.444 18:6.156 19:5.637 20:5.5 21:5.5 22:5.5 23:5.5 24:5.5 25:5.5 26:5.5 27:5.5 28:5.5 29:5.5 30:5.508 31:5.798 32:6.444 33:6.156 34:5.637 35:5.5 36:5.5 37:5.5 38:5.5 39:5.5 40:5.5 41:5.5 42:5.5 43:5.5 44:5.5 45:5.508 46:5.798 47:6.444 48:6.156 49:5.637 50:5.5 51:5.5 52:5.5 53:5.5 54:5.5 55:5.5 56:5.5 57:5.5 58:5.5 59:5.5 60:5.508",
+        "expected": "10 ± 9"
+      },
+      {
+        "label": "dog-ring and low-gear never overlap along neutral-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 1 mm gap to low-gear where they touch (±0.02)",
+        "pass": true,
+        "measured": "6:1 7:1 8:1 9:1 10:1 11:1 12:1 13:1 14:1 15:1 16:1 17:1 18:1 19:1 20:1 21:1 22:1 23:1 24:1 36:1 37:1 38:1 39:1 40:1 41:1 42:1 43:1 44:1 45:1 46:1 47:1 48:1 49:1 50:1 51:1 52:1 53:1 54:1 66:1 67:1 68:1 69:1 70:1 71:1 72:1 73:1 74:1 75:1 76:1 77:1 78:1 79:1 80:1 81:1 82:1 83:1 84:1",
+        "expected": "1 ± 0.02"
+      },
+      {
+        "label": "dog-ring and high-gear never overlap along neutral-run",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "dog-ring keeps a 1 mm gap to high-gear where they touch (±0.02)",
+        "pass": true,
+        "measured": "2:1 3:1 4:1 5:1 6:1 7:1 8:1 12:1 13:1 14:1 15:1 16:1 17:1 18:1 22:1 23:1 24:1 25:1 26:1 27:1 28:1 32:1 33:1 34:1 35:1 36:1 37:1 38:1 42:1 43:1 44:1 45:1 46:1 47:1 48:1 52:1 53:1 54:1 55:1 56:1 57:1 58:1 62:1 63:1 64:1 65:1 66:1 67:1 68:1 72:1 73:1 74:1 75:1 76:1 77:1 78:1 82:1 83:1 84:1 85:1 86:1 87:1 88:1",
+        "expected": "1 ± 0.02"
+      },
+      {
+        "label": "motion study shift-low checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 19"
+      },
+      {
+        "label": "no part passes into another along shift-low",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study shift-high checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 19"
+      },
+      {
+        "label": "no part passes into another along shift-high",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study low-clear checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 24"
+      },
+      {
+        "label": "no part passes into another along low-clear",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study high-clear checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 24"
+      },
+      {
+        "label": "no part passes into another along high-clear",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study neutral-clear checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 24"
+      },
+      {
+        "label": "no part passes into another along neutral-clear",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": {
+    "pass": true,
+    "passed": 81,
+    "total": 81,
+    "at": "2026-12-07T19:21:33.533Z",
+    "checks": [
+      {
+        "label": "Godot ran every scenario",
+        "pass": true,
+        "measured": {
+          "scenarios": 4,
+          "errors": [],
+          "exitCode": 0,
+          "ticks": 20400
+        },
+        "expected": 4
+      },
+      {
+        "label": "neutral-low halfway, low side: coupling input>high held within 1",
+        "pass": true,
+        "measured": 0,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-low halfway, low side: coupling input>low held within 1",
+        "pass": true,
+        "measured": 0,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-low halfway, low side: coupling rail>lever held within 1",
+        "pass": true,
+        "measured": 0.068,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-low halfway, low side: coupling rail>ring held within 0.2",
+        "pass": true,
+        "measured": 0.006,
+        "expected": "≤ 0.2"
+      },
+      {
+        "label": "neutral-low halfway, low side: contact plunger-in-notches sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.087 mm at 20400 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint crank-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint gear-18-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint gear-36-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint handle-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint high held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint lever held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint lid-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint low held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint plunger held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint pointer-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint rail held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: joint ring held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, low side: lever settles at -17.1887 ±0.5 within 1 s",
+        "pass": true,
+        "measured": {
+          "end": -17.2,
+          "worstAfter": -17.2,
+          "firstOffAt": null
+        },
+        "expected": -17.1887
+      },
+      {
+        "label": "neutral-low halfway, neutral side: coupling input>high held within 1",
+        "pass": true,
+        "measured": 0,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: coupling input>low held within 1",
+        "pass": true,
+        "measured": 0,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: coupling rail>lever held within 1",
+        "pass": true,
+        "measured": 0.068,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: coupling rail>ring held within 0.2",
+        "pass": true,
+        "measured": 0.006,
+        "expected": "≤ 0.2"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: contact plunger-in-notches sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.087 mm at 20400 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint crank-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint gear-18-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint gear-36-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint handle-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint high held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint lever held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint lid-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint low held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint plunger held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint pointer-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint rail held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: joint ring held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-low halfway, neutral side: lever settles at 0 ±0.5 within 1 s",
+        "pass": true,
+        "measured": {
+          "end": 0.01,
+          "worstAfter": 0.01,
+          "firstOffAt": null
+        },
+        "expected": 0
+      },
+      {
+        "label": "neutral-high halfway, neutral side: coupling input>high held within 1",
+        "pass": true,
+        "measured": 0,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: coupling input>low held within 1",
+        "pass": true,
+        "measured": 0,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: coupling rail>lever held within 1",
+        "pass": true,
+        "measured": 0.068,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: coupling rail>ring held within 0.2",
+        "pass": true,
+        "measured": 0.006,
+        "expected": "≤ 0.2"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: contact plunger-in-notches sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.087 mm at 20400 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint crank-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint gear-18-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint gear-36-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint handle-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint high held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint lever held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint lid-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint low held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint plunger held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint pointer-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint rail held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: joint ring held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, neutral side: lever settles at 0 ±0.5 within 1 s",
+        "pass": true,
+        "measured": {
+          "end": -0.01,
+          "worstAfter": -0.01,
+          "firstOffAt": null
+        },
+        "expected": 0
+      },
+      {
+        "label": "neutral-high halfway, high side: coupling input>high held within 1",
+        "pass": true,
+        "measured": 0,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-high halfway, high side: coupling input>low held within 1",
+        "pass": true,
+        "measured": 0,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-high halfway, high side: coupling rail>lever held within 1",
+        "pass": true,
+        "measured": 0.068,
+        "expected": "≤ 1"
+      },
+      {
+        "label": "neutral-high halfway, high side: coupling rail>ring held within 0.2",
+        "pass": true,
+        "measured": 0.006,
+        "expected": "≤ 0.2"
+      },
+      {
+        "label": "neutral-high halfway, high side: contact plunger-in-notches sank no deeper than 0.1 mm",
+        "pass": true,
+        "measured": "0.087 mm at 20400 ticks/s",
+        "expected": "≤ 0.1 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint crank-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint gear-18-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint gear-36-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint handle-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint high held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint input held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint lever held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint lid-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint low held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint output held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint plunger held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint pointer-fix held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint rail held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: joint ring held together",
+        "pass": true,
+        "measured": "0 mm",
+        "expected": "≤ 2 mm"
+      },
+      {
+        "label": "neutral-high halfway, high side: lever settles at 17.1887 ±0.5 within 1 s",
+        "pass": true,
+        "measured": {
+          "end": 17.2,
+          "worstAfter": 17.2,
+          "firstOffAt": null
+        },
+        "expected": 17.1887
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "neutral-low halfway, low side",
+        "seconds": 1.5,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -2.64,
+            "rail": -2.64,
+            "lever": -10.09,
+            "plunger": 1.75
+          },
+          {
+            "t": 0.0333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.0667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.0333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.0667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.5,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -4.5,
+            "rail": -4.5,
+            "lever": -17.2,
+            "plunger": -0.45
+          }
+        ]
+      },
+      {
+        "name": "neutral-low halfway, neutral side",
+        "seconds": 1.5,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": -1.86,
+            "rail": -1.86,
+            "lever": -7.09,
+            "plunger": 1.75
+          },
+          {
+            "t": 0.0333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.0667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.0333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.0667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.5,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": 0.01,
+            "plunger": -0.45
+          }
+        ]
+      },
+      {
+        "name": "neutral-high halfway, neutral side",
+        "seconds": 1.5,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 1.86,
+            "rail": 1.86,
+            "lever": 7.09,
+            "plunger": 1.75
+          },
+          {
+            "t": 0.0333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.0667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.0333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.0667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.5,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 0,
+            "rail": 0,
+            "lever": -0.01,
+            "plunger": -0.45
+          }
+        ]
+      },
+      {
+        "name": "neutral-high halfway, high side",
+        "seconds": 1.5,
+        "trace": [
+          {
+            "t": 0,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 2.64,
+            "rail": 2.64,
+            "lever": 10.09,
+            "plunger": 1.75
+          },
+          {
+            "t": 0.0333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.0667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.1667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.2667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.3667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.4667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.5667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.6667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.7667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.8667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 0.9667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.0333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.0667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.1667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.2667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.3667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4333,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.4667,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          },
+          {
+            "t": 1.5,
+            "input": 0,
+            "output": 0,
+            "low": 0,
+            "high": 0,
+            "ring": 4.5,
+            "rail": 4.5,
+            "lever": 17.2,
+            "plunger": -0.45
+          }
+        ]
+      }
+    ]
+  },
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "lid-fix",
+      "type": "rigid",
+      "a": {
+        "part": "case",
+        "point": [
+          0,
+          0,
+          46.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "lid",
+        "point": [
+          0,
+          0,
+          46.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "input",
+      "type": "revolute",
+      "a": {
+        "part": "case",
+        "point": [
+          0,
+          54,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "input-shaft",
+        "point": [
+          0,
+          54,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gear-18-fix",
+      "type": "rigid",
+      "a": {
+        "part": "input-shaft",
+        "point": [
+          -26,
+          54,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "gear-18",
+        "point": [
+          -26,
+          54,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gear-36-fix",
+      "type": "rigid",
+      "a": {
+        "part": "input-shaft",
+        "point": [
+          -15.7,
+          54,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "gear-36-drum",
+        "point": [
+          -15.7,
+          54,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "crank-fix",
+      "type": "rigid",
+      "a": {
+        "part": "input-shaft",
+        "point": [
+          -38.9,
+          54,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "crank",
+        "point": [
+          -38.9,
+          54,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output",
+      "type": "revolute",
+      "a": {
+        "part": "case",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pointer-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-shaft",
+        "point": [
+          38.9,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "pointer",
+        "point": [
+          38.9,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "low",
+      "type": "revolute",
+      "a": {
+        "part": "case",
+        "point": [
+          -26,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "low-gear",
+        "point": [
+          -26,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "high",
+      "type": "revolute",
+      "a": {
+        "part": "case",
+        "point": [
+          12,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "high-gear",
+        "point": [
+          12,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring",
+      "type": "slider",
+      "a": {
+        "part": "output-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "dog-ring",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "rail",
+      "type": "slider",
+      "a": {
+        "part": "case",
+        "point": [
+          0,
+          27,
+          42
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "rail",
+        "point": [
+          0,
+          27,
+          42
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "lever",
+      "type": "revolute",
+      "a": {
+        "part": "case",
+        "point": [
+          0,
+          46,
+          42
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "sector",
+        "point": [
+          0,
+          46,
+          42
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "handle-fix",
+      "type": "rigid",
+      "a": {
+        "part": "sector",
+        "point": [
+          0,
+          46,
+          55.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "handle",
+        "point": [
+          0,
+          46,
+          55.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "plunger",
+      "type": "slider",
+      "a": {
+        "part": "case",
+        "point": [
+          0,
+          70,
+          56.1
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "plunger",
+        "point": [
+          0,
+          70,
+          56.1
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "low-mesh",
+      "a": "input",
+      "b": "low",
+      "ratio": -0.3333333333333333
+    },
+    {
+      "name": "high-mesh",
+      "a": "input",
+      "b": "high",
+      "ratio": -1
+    },
+    {
+      "name": "rack",
+      "a": "rail",
+      "b": "lever",
+      "ratio": 3.8197186342
+    },
+    {
+      "name": "fork",
+      "a": "rail",
+      "b": "ring",
+      "ratio": 1
+    }
+  ],
+  "assembly": [
+    {
+      "part": "output-shaft",
+      "from": [
+        0,
+        0,
+        90
+      ],
+      "to": [
+        0,
+        0,
+        60
+      ],
+      "note": "output shaft held above the case"
+    },
+    {
+      "part": "low-gear",
+      "from": [
+        -70,
+        0,
+        60
+      ],
+      "to": [
+        0,
+        0,
+        60
+      ],
+      "note": "54-tooth gear slides on from the left end, dogs inward"
+    },
+    {
+      "part": "dog-ring",
+      "from": [
+        70,
+        0,
+        60
+      ],
+      "to": [
+        0,
+        0,
+        60
+      ],
+      "note": "dog ring slides on from the right end onto the two keys"
+    },
+    {
+      "part": "high-gear",
+      "from": [
+        70,
+        0,
+        60
+      ],
+      "to": [
+        0,
+        0,
+        60
+      ],
+      "note": "36-tooth dog gear slides on from the right end, dogs inward; bearings go on both journals"
+    },
+    {
+      "part": "output-shaft",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "output shaft drops into its bearing slots"
+    },
+    {
+      "part": "low-gear",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "with the shaft"
+    },
+    {
+      "part": "dog-ring",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "with the shaft, in neutral"
+    },
+    {
+      "part": "high-gear",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "with the shaft"
+    },
+    {
+      "part": "input-shaft",
+      "from": [
+        0,
+        0,
+        90
+      ],
+      "to": [
+        0,
+        0,
+        60
+      ],
+      "note": "input shaft held above the case"
+    },
+    {
+      "part": "gear-18",
+      "from": [
+        80,
+        0,
+        60
+      ],
+      "to": [
+        0,
+        0,
+        60
+      ],
+      "note": "18-tooth gear slides on from the right end, over the key, to the left end"
+    },
+    {
+      "part": "gear-36-drum",
+      "from": [
+        80,
+        0,
+        60
+      ],
+      "to": [
+        0,
+        0,
+        60
+      ],
+      "note": "36-tooth gear and gate drum slide on over the key; bearings go on both journals"
+    },
+    {
+      "part": "input-shaft",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "input shaft drops in, in mesh, slot of the drum at the top (home)"
+    },
+    {
+      "part": "gear-18",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "with the shaft"
+    },
+    {
+      "part": "gear-36-drum",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "with the shaft"
+    },
+    {
+      "part": "rail",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "rail drops into the end-wall notches; fork pads into the ring groove, gate finger into the drum groove"
+    },
+    {
+      "part": "lid",
+      "from": [
+        0,
+        0,
+        120
+      ],
+      "to": [
+        0,
+        0,
+        70
+      ],
+      "note": "lid held above the case"
+    },
+    {
+      "part": "sector",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "to": [
+        0,
+        0,
+        70
+      ],
+      "note": "lever pinion pushes up through the lid from below"
+    },
+    {
+      "part": "plunger",
+      "from": [
+        0,
+        -25,
+        70
+      ],
+      "to": [
+        0,
+        0,
+        70
+      ],
+      "note": "spring, then plunger, slide into the detent boss"
+    },
+    {
+      "part": "handle",
+      "from": [
+        0,
+        0,
+        100
+      ],
+      "to": [
+        0,
+        0,
+        70
+      ],
+      "note": "handle presses down onto the hex and clicks, plunger in the middle notch"
+    },
+    {
+      "part": "lid",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "lid closes; its tongues hold the bearings; four M3 screws"
+    },
+    {
+      "part": "sector",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "with the lid, pinion into the rack"
+    },
+    {
+      "part": "plunger",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "with the lid"
+    },
+    {
+      "part": "handle",
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "note": "with the lid"
+    },
+    {
+      "part": "crank",
+      "from": [
+        -30,
+        0,
+        0
+      ],
+      "note": "crank pushes onto the input hex and clicks, handle down"
+    },
+    {
+      "part": "pointer",
+      "from": [
+        30,
+        0,
+        0
+      ],
+      "note": "pointer pushes onto the output hex and clicks, needle up"
+    }
+  ],
+  "drives": [
+    {
+      "name": "shift-low",
+      "steps": 19,
+      "keys": [
+        {
+          "joint": "rail",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              -4.5
+            ],
+            [
+              19,
+              -4.7
+            ]
+          ]
+        },
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "follow": {
+            "against": [
+              "handle"
+            ],
+            "gap": 0.3,
+            "from": 4,
+            "to": -1,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.3016
+            ],
+            [
+              2,
+              0.5994
+            ],
+            [
+              3,
+              0.8934
+            ],
+            [
+              4,
+              1.1833
+            ],
+            [
+              5,
+              1.4692
+            ],
+            [
+              6,
+              1.751
+            ],
+            [
+              7,
+              2.0285
+            ],
+            [
+              8,
+              2.2936
+            ],
+            [
+              9,
+              2.3464
+            ],
+            [
+              10,
+              2.2936
+            ],
+            [
+              11,
+              2.0285
+            ],
+            [
+              12,
+              1.751
+            ],
+            [
+              13,
+              1.4692
+            ],
+            [
+              14,
+              1.1833
+            ],
+            [
+              15,
+              0.8934
+            ],
+            [
+              16,
+              0.5994
+            ],
+            [
+              17,
+              0.3016
+            ],
+            [
+              18,
+              0.0001
+            ],
+            [
+              19,
+              0.2417
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "shift-high",
+      "steps": 19,
+      "keys": [
+        {
+          "joint": "rail",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              4.5
+            ],
+            [
+              19,
+              4.7
+            ]
+          ]
+        },
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "plunger",
+          "follow": {
+            "against": [
+              "handle"
+            ],
+            "gap": 0.3,
+            "from": 4,
+            "to": -1,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.3016
+            ],
+            [
+              2,
+              0.5994
+            ],
+            [
+              3,
+              0.8934
+            ],
+            [
+              4,
+              1.1833
+            ],
+            [
+              5,
+              1.4692
+            ],
+            [
+              6,
+              1.751
+            ],
+            [
+              7,
+              2.0285
+            ],
+            [
+              8,
+              2.2936
+            ],
+            [
+              9,
+              2.3464
+            ],
+            [
+              10,
+              2.2936
+            ],
+            [
+              11,
+              2.0285
+            ],
+            [
+              12,
+              1.751
+            ],
+            [
+              13,
+              1.4692
+            ],
+            [
+              14,
+              1.1833
+            ],
+            [
+              15,
+              0.8934
+            ],
+            [
+              16,
+              0.5994
+            ],
+            [
+              17,
+              0.3016
+            ],
+            [
+              18,
+              0.0001
+            ],
+            [
+              19,
+              0.2417
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "low-run",
+      "steps": 90,
+      "keys": [
+        {
+          "joint": "rail",
+          "points": [
+            [
+              0,
+              -4.5
+            ],
+            [
+              90,
+              -4.5
+            ]
+          ]
+        },
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              90,
+              1080
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              18.4372
+            ],
+            [
+              90,
+              -341.5628
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "high-run",
+      "steps": 60,
+      "keys": [
+        {
+          "joint": "rail",
+          "points": [
+            [
+              0,
+              4.5
+            ],
+            [
+              60,
+              4.5
+            ]
+          ]
+        },
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              60,
+              720
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              18.4372
+            ],
+            [
+              60,
+              -701.5628
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "neutral-run",
+      "steps": 90,
+      "keys": [
+        {
+          "joint": "rail",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              90,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              90,
+              1080
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              90,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "low-clear",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "rail",
+          "points": [
+            [
+              0,
+              -4.5
+            ],
+            [
+              24,
+              -4.5
+            ]
+          ]
+        },
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              48
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              18.4372
+            ],
+            [
+              24,
+              2.4372
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "high-clear",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "rail",
+          "points": [
+            [
+              0,
+              4.5
+            ],
+            [
+              24,
+              4.5
+            ]
+          ]
+        },
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              48
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              18.4372
+            ],
+            [
+              24,
+              -29.5628
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "neutral-clear",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "rail",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              48
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "try-low",
+      "steps": 35,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              350
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "rail",
+          "follow": {
+            "against": [
+              "gear-36-drum"
+            ],
+            "gap": 0.2,
+            "from": 0,
+            "to": -4.5,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              -4.5
+            ],
+            [
+              1,
+              -0.1
+            ],
+            [
+              35,
+              -0.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "try-high",
+      "steps": 35,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              350
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "rail",
+          "follow": {
+            "against": [
+              "gear-36-drum"
+            ],
+            "gap": 0.2,
+            "from": 0,
+            "to": 4.5,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              4.5
+            ],
+            [
+              1,
+              0.1
+            ],
+            [
+              35,
+              0.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "try-out-of-low",
+      "steps": 35,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              350
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              -116.6667
+            ]
+          ]
+        },
+        {
+          "joint": "rail",
+          "follow": {
+            "against": [
+              "gear-36-drum"
+            ],
+            "gap": 0.2,
+            "from": -4.5,
+            "to": 0,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -4.4
+            ],
+            [
+              35,
+              -4.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "try-out-of-high",
+      "steps": 35,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              350
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              -350
+            ]
+          ]
+        },
+        {
+          "joint": "rail",
+          "follow": {
+            "against": [
+              "gear-36-drum"
+            ],
+            "gap": 0.2,
+            "from": 4.5,
+            "to": 0,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              4.4
+            ],
+            [
+              35,
+              4.4
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

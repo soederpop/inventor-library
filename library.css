@@ -56,3 +56,17 @@ dialog.lightbox form { text-align: right; padding: 8px; background: var(--card);
 dialog.lightbox button { font: 600 13px var(--sans); padding: 6px 12px; border: 2px solid var(--rule); background: var(--ink); color: var(--paper); cursor: pointer; }
 dialog::backdrop { background: #1a1815cc; }
 .btn[hidden] { display: none; }
+
+/* heads-up lines from the players, and the Use it panel */
+.hud { white-space: pre-line; }
+.modes .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.usepanel { margin-top: 16px; border: 2px solid var(--rule); background: var(--card); padding: 14px 16px; }
+.usetitle { font: 400 22px var(--display); letter-spacing: -.015em; margin-bottom: 10px; }
+.useacts { display: flex; flex-wrap: wrap; gap: 8px; }
+.useacts .btn { padding: 8px 12px; font-size: 13px; }
+.useacts .btn:disabled { opacity: .4; cursor: not-allowed; }
+.useadd { display: flex; gap: 8px; }
+.useadd input { font: 16px var(--mono); padding: 8px 10px; border: 2px solid var(--rule); background: var(--paper); color: var(--ink); width: 140px; }
+.usehow { margin: 14px 0 0; padding-left: 20px; font-size: 14px; color: var(--muted); }
+.usehow li { margin-bottom: 4px; }
+.useadd[hidden], .useacts[hidden] { display: none; }

@@ -1,14 +1,21 @@
-// The library's 3D viewer. A machine plays its recorded assembly (each part's
-// approach offset, in the inventor's order) and then its recorded drive, with
-// createMotion from kinematics.mjs: the same player as the inventions page.
-// A single part opens in the same viewer on its own.
+// The library's 3D viewer, with the inventions page's own players:
+//   Simulate  createSimMotion: the recorded assembly, then every physics-sim scenario
+//             played from the trace Godot recorded (gravity, springs, friction, pushes).
+//   Assemble  createMotion: the recorded assembly, then the motion proof's drive.
+//   Use it    use.mjs (locks, chests, gearboxes) or operate.mjs (the stylus adders):
+//             one button per thing a person does, each playing the proof's own drives.
+// Nothing here makes up motion; see each module's header for the blends it adds.
 import * as THREE from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
-import { createMotion } from './kinematics.mjs'
+import { createMotion, createSimMotion } from './kinematics.mjs'
+import { createUser, USES } from './use.mjs'
+import { createOperator, ADDERS } from './operate.mjs'
 
+export { USES, ADDERS }
 const ORANGE = 0xee7a1a, BLUE = 0x1d5fc4, GREY = 0xdcd8cc, GREEN = 0x1f8a52
+const GLOW = new THREE.Color(0xd23c3c), DARK = new THREE.Color(0)
 const loader = new GLTFLoader()
 
 // Part GLBs hold millimetre, Z-up meshes under a root node that turns them to
@@ -49,7 +56,7 @@ export function viewer(el) {
   const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 10000)
   const controls = new OrbitControls(camera, renderer.domElement)
   controls.enableDamping = true
-  const ticks = new Set()
+  let tick = null
   const size = () => {
     const w = el.clientWidth, h = el.clientHeight
     if (!w || !h) return
@@ -62,12 +69,13 @@ export function viewer(el) {
   let last = performance.now()
   renderer.setAnimationLoop((t) => {
     const dt = Math.min(0.05, (t - last) / 1000); last = t
-    for (const f of ticks) f(dt)
+    tick?.(dt)
     controls.update()
     renderer.render(scene, camera)
   })
   return {
-    scene, camera, controls, ticks,
+    scene, camera, controls,
+    set tick(f) { tick = f },
     frame(box, dir, pad = 1.2) {
       const c = box.getCenter(new THREE.Vector3())
       const r = box.getSize(new THREE.Vector3()).length() / 2 || 1
@@ -82,25 +90,24 @@ export function viewer(el) {
       s.left = s.bottom = -r * 2; s.right = s.top = r * 2; s.far = r * 12
       s.updateProjectionMatrix()
     },
-    clear() { for (const o of [...scene.children]) if (o.userData.owned) scene.remove(o); ticks.clear() },
+    clear() { tick = null; for (const o of [...scene.children]) if (o.userData.owned) scene.remove(o) },
   }
 }
 
 /**
- * Play a machine: recorded assembly, then its recorded drive, looping.
- * @param v - a viewer
- * @param model - the motion test with each part's `glb` path
- * @param opts.up - 'z' for plate machines, 'y' for upright ones (from the mechanism's machine frame)
- * @param onFrame - called with createMotion's frame (step note, phase) as it changes
+ * Load a machine into a viewer, posed assembled at rest.
+ * @param d - the invention detail (parts with `glb`, joints, drives, assembly, sim)
+ * @param up - 'z' for plate machines, 'y' for upright ones (from the mechanism's machine frame)
+ * @returns a machine you can start in a mode: machine.start('sim' | 'assemble' | 'use', hooks)
  */
-export async function playMachine(v, model, { up = 'z', onFrame } = {}) {
+export async function loadMachine(v, d, { up = 'z' } = {}) {
   v.clear()
   const root = new THREE.Group()
   root.userData.owned = true
   root.rotation.x = up === 'z' ? -Math.PI / 2 : 0
-  const movers = model.joints.filter((j) => j.type !== 'rigid').map((j) => j.b.part)
+  const movers = d.joints.filter((j) => j.type !== 'rigid').map((j) => j.b.part)
   const groups = []
-  await Promise.all(model.parts.map(async (p) => {
+  await Promise.all(d.parts.map(async (p) => {
     if (!p.glb) return
     const mesh = await partMm(p.glb)
     const mi = movers.indexOf(p.name)
@@ -113,41 +120,94 @@ export async function playMachine(v, model, { up = 'z', onFrame } = {}) {
     groups.push(g)
   }))
   v.scene.add(root)
-  const recorded = (model.assembly || []).length > 0
-  const steps = model.assembly?.length || 1
-  const motion = createMotion(model, { step: Math.max(0.9, Math.min(1.8, 16 / steps)), hold: 1.0, pass: 4, passes: 2 })
+
   const move = new THREE.Matrix4()
-  const pose = (t) => {
-    const f = motion.frame(t)
+  // As inventions.html: approach offset, then joint motion, then the part's home place.
+  const apply = (f) => {
+    const glow = new Set(f.glow || [])
     for (const g of groups) {
       const p = f.parts[g.userData.part]
       if (!p) continue
-      g.visible = p.visible
-      g.matrix.makeTranslation(...p.offset).multiply(move.fromArray(p.matrix)).multiply(g.userData.home)
+      g.visible = p.visible ?? true
+      g.matrix.makeTranslation(...(p.offset || [0, 0, 0])).multiply(move.fromArray(p.matrix)).multiply(g.userData.home)
       g.matrixWorldNeedsUpdate = true
+      const on = glow.has(g.userData.part)
+      if (g.userData.glowing !== on) {
+        g.userData.glowing = on
+        g.traverse((m) => { if (m.isMesh) m.material.emissive.copy(on ? GLOW : DARK) })
+      }
     }
-    return f
   }
-  pose(motion.asmEnd + 0.01)
+
+  const assembled = createMotion(d)
+  apply(assembled.frame(assembled.asmEnd + 0.01))
   root.updateMatrixWorld(true)
-  v.frame(new THREE.Box3().setFromObject(root), up === 'z' ? [0.8, 1.1, 1.2] : [0.35, 0.4, 1.4])
-  // Without a recorded order there is no assembly to show: the machine runs from assembled.
-  let t = recorded ? 0 : motion.asmEnd
-  let last = ''
-  v.ticks.add((dt) => {
-    t += dt
-    if (t >= motion.total) t = recorded ? 0 : motion.asmEnd
-    const f = pose(t)
-    const key = f.step ? `${f.step.index}` : f.phase
-    if (key !== last) { last = key; onFrame?.(f, { recorded, steps: motion.steps.length }) }
-  })
+  // Frame the machine, not a part waiting off to the side (the lock's wrong key sits 100 mm
+  // behind the right one): leave out parts far further from the middle than the rest.
+  const centres = groups.map((g) => new THREE.Box3().setFromObject(g).getCenter(new THREE.Vector3()))
+  const median = (xs) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)] ?? 0
+  const mid = new THREE.Vector3(median(centres.map((c) => c.x)), median(centres.map((c) => c.y)), median(centres.map((c) => c.z)))
+  const dist = centres.map((c) => c.distanceTo(mid))
+  const limit = Math.max(3 * median(dist), 1e-6)
+  const box = new THREE.Box3()
+  groups.forEach((g, i) => { if (dist[i] <= limit || groups.length < 4) box.expandByObject(g) })
+  v.frame(box, up === 'z' ? [0.8, 1.1, 1.2] : [0.35, 0.4, 1.4])
+
+  const recorded = (d.assembly || []).length > 0
+  const hasSim = (d.sim?.scenarios || []).some((s) => s.trace?.length)
+  const usable = !!(USES[d.slug] || ADDERS[d.slug])
+  let xrayOn = false
+
   return {
-    replay() { t = recorded ? 0 : motion.asmEnd },
+    recorded, hasSim, usable,
     xray(on) {
+      xrayOn = on
       for (const g of groups) if (g.userData.still) g.traverse((m) => {
         if (!m.isMesh) return
         m.material.transparent = on; m.material.opacity = on ? 0.2 : 1; m.material.depthWrite = !on; m.material.needsUpdate = true
       })
+    },
+    /**
+     * @param mode - 'sim' | 'assemble' | 'use'
+     * @param hooks.onHud(lines) - text for the viewer's heads-up display
+     * @param hooks.onUse(u) - for 'use': the user or operator, to draw its buttons
+     */
+    start(mode, { onHud, onUse } = {}) {
+      let shown = ''
+      const hud = (lines) => { const s = lines.join('\n'); if (s !== shown) { shown = s; onHud?.(lines) } }
+      if (mode === 'use') {
+        const user = USES[d.slug] ? createUser(d, d.slug) : createOperator(d, d.slug)
+        const kind = USES[d.slug] ? 'use' : 'operate'
+        onUse?.(user, kind)
+        v.tick = (dt) => {
+          user.advance(dt)
+          const f = user.frame()
+          apply(f)
+          hud(kind === 'use' ? [...f.status, f.doing || 'Ready'] : [`Reads ${f.reading}`, f.doing ? `Now: ${f.doing}${f.queued ? ` · ${f.queued} more` : ''}` : 'Ready'])
+        }
+        return user
+      }
+      const motion = mode === 'sim' ? createSimMotion(d) : createMotion(d, { step: Math.max(0.9, Math.min(1.8, 16 / ((d.assembly || []).length || 1))) })
+      // Without a recorded order there is no assembly to show: start assembled.
+      let t = recorded ? 0 : motion.asmEnd
+      v.tick = (dt) => {
+        t += dt
+        if (t >= motion.total) t = recorded ? 0 : motion.asmEnd
+        const f = motion.frame(t)
+        apply(f)
+        if (f.step && recorded) return hud([`Assembly ${f.step.index} of ${f.step.count}`, f.step.note])
+        const sc = f.scenario
+        if (sc) {
+          const checks = (d.sim.checks || []).filter((c) => c.label.startsWith(`${sc.name}: `))
+          const ok = checks.every((c) => c.pass)
+          return hud([`Physics sim ${sc.index} of ${sc.count} · ${sc.name} · ${ok ? 'PASS' : 'FAIL'}`,
+            `t ${sc.time.toFixed(2)} of ${sc.seconds} s${sc.slow > 1.05 ? `, played ${sc.slow.toFixed(1)}x slower` : ''}`,
+            ...checks.filter((c) => !/held together$/.test(c.label)).slice(0, 3).map((c) => `${c.pass ? '✓' : '✗'} ${c.label.slice(sc.name.length + 2)}`)])
+        }
+        return hud([mode === 'sim' ? 'Physics sim' : f.phase === 'run' ? "Running the motion proof's drive" : 'Assembled'])
+      }
+      // total and asmEnd let a page (the story) know how long one pass plays.
+      return { replay() { t = recorded ? 0 : motion.asmEnd }, total: motion.total, asmEnd: motion.asmEnd, recorded }
     },
   }
 }

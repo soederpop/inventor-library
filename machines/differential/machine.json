@@ -1,0 +1,1842 @@
+{
+  "rung": 18,
+  "id": "18-differential",
+  "title": "Bevel gear differential",
+  "slug": "differential",
+  "description": "An open differential like the one in a car axle, in a printed frame: an input gear turns a carrier that holds two small bevel gears, which drive two output shafts on the same axis.",
+  "axis": "one input, two outputs that share it",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "diff-frame-h60",
+      "folder": "diff-frame-h60",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/diff-frame-h60/diff-frame-h60.glb"
+    },
+    {
+      "name": "diff-carrier-z54",
+      "folder": "diff-carrier-z54",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/diff-carrier-z54/diff-carrier-z54.glb"
+    },
+    {
+      "name": "diff-carrier-cap-r50",
+      "folder": "diff-carrier-cap-r50",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/diff-carrier-cap-r50/diff-carrier-cap-r50.glb"
+    },
+    {
+      "name": "bevel-side-gear-m2-z36-ny",
+      "folder": "bevel-side-gear-m2-z36-ny",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/bevel-side-gear-m2-z36-ny/bevel-side-gear-m2-z36-ny.glb"
+    },
+    {
+      "name": "bevel-side-gear-m2-z36-py",
+      "folder": "bevel-side-gear-m2-z36-py",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/bevel-side-gear-m2-z36-py/bevel-side-gear-m2-z36-py.glb"
+    },
+    {
+      "name": "output-shaft-d10-j11-tip-py",
+      "folder": "output-shaft-d10-j11-tip-py",
+      "place": {
+        "translate": [
+          0,
+          -35.3,
+          0
+        ]
+      },
+      "glb": "../../parts/output-shaft-d10-j11-tip-py/output-shaft-d10-j11-tip-py.glb"
+    },
+    {
+      "name": "output-shaft-d10-j23-tip-ny",
+      "folder": "output-shaft-d10-j23-tip-ny",
+      "place": {
+        "translate": [
+          0,
+          47.3,
+          0
+        ]
+      },
+      "glb": "../../parts/output-shaft-d10-j23-tip-ny/output-shaft-d10-j23-tip-ny.glb"
+    },
+    {
+      "name": "bevel-gear-m2-z18x36",
+      "folder": "bevel-gear-m2-z18x36",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/bevel-gear-m2-z18x36/bevel-gear-m2-z18x36.glb"
+    },
+    {
+      "name": "bevel-gear-m2-z18x36-nx",
+      "folder": "bevel-gear-m2-z18x36-nx",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/bevel-gear-m2-z18x36-nx/bevel-gear-m2-z18x36-nx.glb"
+    },
+    {
+      "name": "snap-axle-d6-l22-x",
+      "folder": "snap-axle-d6-l22-x",
+      "place": {
+        "translate": [
+          47.6,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-l22-x/snap-axle-d6-l22-x.glb"
+    },
+    {
+      "name": "snap-axle-d6-l22-tip-px",
+      "folder": "snap-axle-d6-l22-tip-px",
+      "place": {
+        "translate": [
+          -47.6,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-l22-tip-px/snap-axle-d6-l22-tip-px.glb"
+    },
+    {
+      "name": "spur-gear-m2-z18-y",
+      "folder": "spur-gear-m2-z18-y",
+      "place": {
+        "translate": [
+          72,
+          -30.3,
+          0
+        ]
+      },
+      "glb": "../../parts/spur-gear-m2-z18-y/spur-gear-m2-z18-y.glb"
+    },
+    {
+      "name": "snap-axle-d6-tip-py",
+      "folder": "snap-axle-d6-tip-py",
+      "place": {
+        "translate": [
+          72,
+          -35.3,
+          0
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 56,
+    "total": 56,
+    "at": "2026-12-06T02:09:14.748Z",
+    "checks": [
+      {
+        "label": "carrier follows input at ratio -0.3333333333",
+        "pass": true,
+        "measured": "-525→175 -360→120 -90→30 -30→10 0→0 45→-15 270→-90 525→-175",
+        "expected": -0.3333333333
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-py never overlap along together",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 3:0.299 6:0.299 9:0.299 12:0.299 15:0.299 18:0.299 21:0.299 24:0.299 27:0.299 30:0.299 33:0.299 36:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-ny never overlap along together",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 3:0.299 6:0.299 9:0.299 12:0.299 15:0.299 18:0.299 21:0.299 24:0.299 27:0.299 30:0.299 33:0.299 36:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-py never overlap along together",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 3:0.299 6:0.299 9:0.299 12:0.299 15:0.299 18:0.299 21:0.299 24:0.299 27:0.299 30:0.299 33:0.299 36:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-ny never overlap along together",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 3:0.299 6:0.299 9:0.299 12:0.299 15:0.299 18:0.299 21:0.299 24:0.299 27:0.299 30:0.299 33:0.299 36:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "spur-gear-m2-z18-y and diff-carrier-z54 never overlap along together",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "spur-gear-m2-z18-y keeps a 0.3 mm gap to diff-carrier-z54 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.3 18:0.3 19:0.3 20:0.3 21:0.3 22:0.3 23:0.3 24:0.3 25:0.3 26:0.3 27:0.3 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-py never overlap along left-held-cycle",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.299 2:0.299 3:0.299 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.299 18:0.299 19:0.299 20:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-ny never overlap along left-held-cycle",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.299 2:0.299 3:0.299 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.299 18:0.299 19:0.299 20:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-py never overlap along left-held-cycle",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.299 2:0.299 3:0.299 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.299 18:0.299 19:0.299 20:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-ny never overlap along left-held-cycle",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.299 2:0.299 3:0.299 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.3 14:0.3 15:0.3 16:0.3 17:0.299 18:0.299 19:0.299 20:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-py never overlap along left-held-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.3 3:0.3 4:0.3 5:0.299 6:0.3 7:0.3 8:0.3 9:0.3 10:0.299 11:0.3 12:0.3 13:0.3 14:0.3 15:0.299 16:0.3 17:0.3 18:0.3 19:0.3 20:0.299 21:0.3 22:0.3 23:0.3 24:0.3 25:0.299 26:0.3 27:0.3 28:0.3 29:0.3 30:0.299 31:0.3 32:0.3 33:0.3 34:0.3 35:0.299 36:0.3 37:0.3 38:0.3 39:0.3 40:0.299 41:0.3 42:0.3 43:0.3 44:0.3 45:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-ny never overlap along left-held-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.3 3:0.3 4:0.3 5:0.299 6:0.3 7:0.3 8:0.3 9:0.3 10:0.299 11:0.3 12:0.3 13:0.3 14:0.3 15:0.299 16:0.3 17:0.3 18:0.3 19:0.3 20:0.299 21:0.3 22:0.3 23:0.3 24:0.3 25:0.299 26:0.3 27:0.3 28:0.3 29:0.3 30:0.299 31:0.3 32:0.3 33:0.3 34:0.3 35:0.299 36:0.3 37:0.3 38:0.3 39:0.3 40:0.299 41:0.3 42:0.3 43:0.3 44:0.3 45:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-py never overlap along left-held-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.3 3:0.3 4:0.3 5:0.299 6:0.3 7:0.3 8:0.3 9:0.3 10:0.299 11:0.3 12:0.3 13:0.3 14:0.3 15:0.299 16:0.3 17:0.3 18:0.3 19:0.3 20:0.299 21:0.3 22:0.3 23:0.3 24:0.3 25:0.299 26:0.3 27:0.3 28:0.3 29:0.3 30:0.299 31:0.3 32:0.3 33:0.3 34:0.3 35:0.299 36:0.3 37:0.3 38:0.3 39:0.3 40:0.299 41:0.3 42:0.3 43:0.3 44:0.3 45:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-ny never overlap along left-held-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.3 3:0.3 4:0.3 5:0.299 6:0.3 7:0.3 8:0.3 9:0.3 10:0.299 11:0.3 12:0.3 13:0.3 14:0.3 15:0.299 16:0.3 17:0.3 18:0.3 19:0.3 20:0.299 21:0.3 22:0.3 23:0.3 24:0.3 25:0.299 26:0.3 27:0.3 28:0.3 29:0.3 30:0.299 31:0.3 32:0.3 33:0.3 34:0.3 35:0.299 36:0.3 37:0.3 38:0.3 39:0.3 40:0.299 41:0.3 42:0.3 43:0.3 44:0.3 45:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "spur-gear-m2-z18-y and diff-carrier-z54 never overlap along left-held-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "spur-gear-m2-z18-y keeps a 0.3 mm gap to diff-carrier-z54 where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 3:0.3 6:0.3 9:0.3 12:0.3 15:0.3 18:0.3 21:0.3 24:0.3 27:0.3 30:0.3 33:0.3 36:0.3 39:0.3 42:0.3 45:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-py never overlap along right-held",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.299 3:0.3 4:0.3 5:0.3 6:0.3 7:0.299 8:0.3 9:0.299 10:0.3 11:0.299 12:0.3 13:0.299 14:0.3 15:0.3 16:0.3 17:0.3 18:0.299 19:0.3 20:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-ny never overlap along right-held",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.299 3:0.3 4:0.3 5:0.3 6:0.3 7:0.299 8:0.3 9:0.299 10:0.3 11:0.299 12:0.3 13:0.299 14:0.3 15:0.3 16:0.3 17:0.3 18:0.299 19:0.3 20:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-py never overlap along right-held",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.299 3:0.3 4:0.3 5:0.3 6:0.3 7:0.299 8:0.3 9:0.299 10:0.3 11:0.299 12:0.3 13:0.299 14:0.3 15:0.3 16:0.3 17:0.3 18:0.299 19:0.3 20:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-ny never overlap along right-held",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.299 3:0.3 4:0.3 5:0.3 6:0.3 7:0.299 8:0.3 9:0.299 10:0.3 11:0.299 12:0.3 13:0.299 14:0.3 15:0.3 16:0.3 17:0.3 18:0.299 19:0.3 20:0.299",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-py never overlap along turning",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.3 3:0.3 4:0.299 5:0.3 6:0.3 7:0.3 8:0.299 9:0.3 10:0.3 11:0.3 12:0.299 13:0.3 14:0.3 15:0.3 16:0.299 17:0.3 18:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-side-gear-m2-z36-ny never overlap along turning",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.3 3:0.3 4:0.299 5:0.3 6:0.3 7:0.3 8:0.299 9:0.3 10:0.3 11:0.3 12:0.299 13:0.3 14:0.3 15:0.3 16:0.299 17:0.3 18:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-py never overlap along turning",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-py where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.3 3:0.3 4:0.299 5:0.3 6:0.3 7:0.3 8:0.299 9:0.3 10:0.3 11:0.3 12:0.299 13:0.3 14:0.3 15:0.3 16:0.299 17:0.3 18:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx and bevel-side-gear-m2-z36-ny never overlap along turning",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36-nx keeps a 0.3 mm gap to bevel-side-gear-m2-z36-ny where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.299 1:0.3 2:0.3 3:0.3 4:0.299 5:0.3 6:0.3 7:0.3 8:0.299 9:0.3 10:0.3 11:0.3 12:0.299 13:0.3 14:0.3 15:0.3 16:0.299 17:0.3 18:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "motion study clear-together checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 6"
+      },
+      {
+        "label": "no part passes into another along clear-together",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study clear-left-000 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 6"
+      },
+      {
+        "label": "no part passes into another along clear-left-000",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study clear-left-180 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 6"
+      },
+      {
+        "label": "no part passes into another along clear-left-180",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study clear-right-090 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 6"
+      },
+      {
+        "label": "no part passes into another along clear-right-090",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study clear-turning checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 6"
+      },
+      {
+        "label": "no part passes into another along clear-turning",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "carrier",
+      "type": "revolute",
+      "a": {
+        "part": "diff-frame-h60",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "diff-carrier-z54",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cap-on-carrier",
+      "type": "rigid",
+      "a": {
+        "part": "diff-carrier-z54",
+        "point": [
+          0,
+          24.3,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "diff-carrier-cap-r50",
+        "point": [
+          0,
+          24.3,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-px-in-carrier",
+      "type": "rigid",
+      "a": {
+        "part": "diff-carrier-z54",
+        "point": [
+          47.6,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6-l22-x",
+        "point": [
+          47.6,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-nx-in-carrier",
+      "type": "rigid",
+      "a": {
+        "part": "diff-carrier-z54",
+        "point": [
+          -47.6,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6-l22-tip-px",
+        "point": [
+          -47.6,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pinion-px",
+      "type": "revolute",
+      "a": {
+        "part": "diff-carrier-z54",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "bevel-gear-m2-z18x36",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pinion-nx",
+      "type": "revolute",
+      "a": {
+        "part": "diff-carrier-z54",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "bevel-gear-m2-z18x36-nx",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "side-l",
+      "type": "revolute",
+      "a": {
+        "part": "diff-frame-h60",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "bevel-side-gear-m2-z36-ny",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "shaft-l-in-gear",
+      "type": "rigid",
+      "a": {
+        "part": "bevel-side-gear-m2-z36-ny",
+        "point": [
+          0,
+          -24,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-shaft-d10-j11-tip-py",
+        "point": [
+          0,
+          -24,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "side-r",
+      "type": "revolute",
+      "a": {
+        "part": "diff-frame-h60",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "bevel-side-gear-m2-z36-py",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "shaft-r-in-gear",
+      "type": "rigid",
+      "a": {
+        "part": "bevel-side-gear-m2-z36-py",
+        "point": [
+          0,
+          24,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-shaft-d10-j23-tip-ny",
+        "point": [
+          0,
+          24,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "input",
+      "type": "revolute",
+      "a": {
+        "part": "diff-frame-h60",
+        "point": [
+          72,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "spur-gear-m2-z18-y",
+        "point": [
+          72,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "input-axle-in-wall",
+      "type": "rigid",
+      "a": {
+        "part": "diff-frame-h60",
+        "point": [
+          72,
+          -35.3,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6-tip-py",
+        "point": [
+          72,
+          -35.3,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "spur-mesh",
+      "a": "input",
+      "b": "carrier",
+      "ratio": -0.3333333333
+    }
+  ],
+  "assembly": [
+    {
+      "part": "diff-carrier-z54",
+      "from": [
+        0,
+        0,
+        90
+      ],
+      "note": "carrier is lowered between the walls, its disc 0.3 from the left wall"
+    },
+    {
+      "part": "bevel-side-gear-m2-z36-ny",
+      "from": [
+        0,
+        40,
+        0
+      ],
+      "note": "left side gear slides into the carrier from its open end, back face to the carrier disc"
+    },
+    {
+      "part": "output-shaft-d10-j11-tip-py",
+      "from": [
+        0,
+        -30,
+        0
+      ],
+      "note": "left output shaft pushes in through the left wall and the carrier hub, hex into the left side gear, barb clicks past its front face"
+    },
+    {
+      "part": "bevel-gear-m2-z18x36",
+      "from": [
+        0,
+        15,
+        0
+      ],
+      "note": "+X pinion moves down the output axis into mesh with the left side gear, back face to the post's boss"
+    },
+    {
+      "part": "bevel-gear-m2-z18x36-nx",
+      "from": [
+        0,
+        15,
+        0
+      ],
+      "note": "-X pinion moves down the output axis into mesh with the left side gear"
+    },
+    {
+      "part": "snap-axle-d6-l22-x",
+      "from": [
+        30,
+        0,
+        0
+      ],
+      "note": "axle pushes in through the +X post and the pinion and clicks past the pinion's front face"
+    },
+    {
+      "part": "snap-axle-d6-l22-tip-px",
+      "from": [
+        -30,
+        0,
+        0
+      ],
+      "note": "axle pushes in through the -X post and the pinion and clicks"
+    },
+    {
+      "part": "bevel-side-gear-m2-z36-py",
+      "from": [
+        0,
+        15,
+        0
+      ],
+      "note": "right side gear slides in along the output axis into mesh with both pinions"
+    },
+    {
+      "part": "diff-carrier-cap-r50",
+      "from": [
+        0,
+        10,
+        0
+      ],
+      "note": "cap pushes onto the posts, pegs into their holes"
+    },
+    {
+      "part": "output-shaft-d10-j23-tip-ny",
+      "from": [
+        0,
+        40,
+        0
+      ],
+      "note": "right output shaft pushes in through the right wall and the cap, hex into the right side gear, barb clicks"
+    },
+    {
+      "part": "spur-gear-m2-z18-y",
+      "from": [
+        0,
+        30,
+        0
+      ],
+      "note": "input gear slides along its axis into mesh with the carrier rim, against the left wall"
+    },
+    {
+      "part": "snap-axle-d6-tip-py",
+      "from": [
+        0,
+        -20,
+        0
+      ],
+      "note": "input axle pushes in from outside the left wall through the input gear and clicks"
+    }
+  ],
+  "drives": [
+    {
+      "name": "together",
+      "steps": 36,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              36,
+              -1080
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              36,
+              360
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              36,
+              360
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              36,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              36,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "left-held-cycle",
+      "steps": 20,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              -30
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              -20
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "left-held-turn",
+      "steps": 45,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              -1080
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              720
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              -720
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              720
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "right-held",
+      "steps": 20,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              -270
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              180
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              180
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              -180
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turning",
+      "steps": 18,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              -270
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              45
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              135
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              -90
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              90
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-together",
+      "steps": 6,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              -90
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              30
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              30
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-left-000",
+      "steps": 6,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              -45
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              30
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              -30
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-left-180",
+      "steps": 6,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              -540
+            ],
+            [
+              6,
+              -585
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              6,
+              390
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              -360
+            ],
+            [
+              6,
+              -390
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              6,
+              390
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-right-090",
+      "steps": 6,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              -270
+            ],
+            [
+              6,
+              -315
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              180
+            ],
+            [
+              6,
+              210
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              180
+            ],
+            [
+              6,
+              210
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              -180
+            ],
+            [
+              6,
+              -210
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-turning",
+      "steps": 6,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              -90
+            ]
+          ]
+        },
+        {
+          "joint": "side-l",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              15
+            ]
+          ]
+        },
+        {
+          "joint": "side-r",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              45
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-px",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              -30
+            ]
+          ]
+        },
+        {
+          "joint": "pinion-nx",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              30
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

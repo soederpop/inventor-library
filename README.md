@@ -4,7 +4,7 @@ Every machine from [Luca, the Inventor](https://luca-js.soederpop.com/stories/in
 
 Browse it at **https://soederpop.github.io/inventor-library/**.
 
-Each machine page plays its recorded assembly order in 3D, lists the motion-proof checks it passed, and links every part as:
+Each machine page has the 3D player from the inventions page: Simulate plays the recorded assembly and every physics-sim scenario Godot recorded, Assemble plays the motion proof, and Use it lets you work the machine by hand (locks, chests, gearboxes, adders). It lists the checks the machine passed and links every part as:
 
 - a shop drawing (JPG preview and PDF)
 - a 3D model (GLB)

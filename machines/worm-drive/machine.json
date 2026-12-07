@@ -1,0 +1,396 @@
+{
+  "rung": 13,
+  "id": "13-worm-drive",
+  "title": "Worm drive, 20:1",
+  "slug": "worm-drive",
+  "description": "A single-start worm turned by a knob drives a 20-tooth worm wheel on a shaft at right angles to it, in a printed frame, so the wheel turns once for every 20 turns of the worm.",
+  "axis": "crossed axes and a high ratio",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "worm-frame",
+      "folder": "worm-frame-a30",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/worm-frame-a30/worm-frame-a30.glb"
+    },
+    {
+      "name": "worm-wheel",
+      "folder": "worm-wheel-m2-z20",
+      "place": {
+        "translate": [
+          0,
+          30,
+          0
+        ]
+      },
+      "glb": "../../parts/worm-wheel-m2-z20/worm-wheel-m2-z20.glb"
+    },
+    {
+      "name": "worm",
+      "folder": "worm-m2-z1-d20",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/worm-m2-z1-d20/worm-m2-z1-d20.glb"
+    },
+    {
+      "name": "knob-axle",
+      "folder": "knob-axle-d28",
+      "place": {
+        "translate": [
+          26.6,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/knob-axle-d28/knob-axle-d28.glb"
+    },
+    {
+      "name": "pointer",
+      "folder": "pointer-r40",
+      "place": {
+        "translate": [
+          0,
+          30,
+          14.3
+        ]
+      },
+      "glb": "../../parts/pointer-r40/pointer-r40.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 14,
+    "total": 14,
+    "at": "2026-12-05T20:11:20.181Z",
+    "checks": [
+      {
+        "label": "wheel follows worm at ratio -0.05",
+        "pass": true,
+        "measured": "0→0 90→-4.5 180→-9 270→-13.5 360→-18 450→-22.5 540→-27 630→-31.5 720→-36",
+        "expected": -0.05
+      },
+      {
+        "label": "worm and worm-wheel never overlap along two-turns",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "worm keeps a 0.3 mm gap to worm-wheel where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.296 1:0.296 2:0.296 3:0.295 4:0.298 5:0.297 6:0.297 7:0.297 8:0.296 9:0.297 10:0.296 11:0.297 12:0.298 13:0.297 14:0.296 15:0.297 16:0.296 17:0.297 18:0.297 19:0.297 20:0.298 21:0.295 22:0.296 23:0.296 24:0.296 25:0.296 26:0.296 27:0.295 28:0.298 29:0.297 30:0.297 31:0.297 32:0.296 33:0.297 34:0.296 35:0.297 36:0.298 37:0.297 38:0.296 39:0.297 40:0.296 41:0.297 42:0.297 43:0.297 44:0.298 45:0.295 46:0.296 47:0.296 48:0.296",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "worm-wheel and worm-frame never overlap along two-turns",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "worm-wheel keeps a 0.3 mm gap to worm-frame where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 12:0.3 24:0.3 36:0.3 48:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "knob-axle and worm-frame never overlap along two-turns",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "knob-axle keeps a 0.3 mm gap to worm-frame where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 12:0.3 24:0.3 36:0.3 48:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "worm and worm-frame never overlap along two-turns",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "worm keeps a 0.3 mm gap to worm-frame where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 12:0.3 24:0.3 36:0.3 48:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "worm and knob-axle never overlap along two-turns",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "worm keeps a 0.3 mm gap to knob-axle where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 12:0.3 24:0.3 36:0.3 48:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "pointer and worm-wheel never overlap along two-turns",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "pointer keeps a 0.3 mm gap to worm-wheel where they touch (±0.02)",
+        "pass": true,
+        "measured": "0:0.3 12:0.3 24:0.3 36:0.3 48:0.3",
+        "expected": "0.3 ± 0.02"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "worm",
+      "type": "revolute",
+      "a": {
+        "part": "worm-frame",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "knob-axle",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "worm-fix",
+      "type": "rigid",
+      "a": {
+        "part": "knob-axle",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "worm",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "wheel",
+      "type": "revolute",
+      "a": {
+        "part": "worm-frame",
+        "point": [
+          0,
+          30,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "worm-wheel",
+        "point": [
+          0,
+          30,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pointer-fix",
+      "type": "rigid",
+      "a": {
+        "part": "worm-wheel",
+        "point": [
+          0,
+          30,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "pointer",
+        "point": [
+          0,
+          30,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "worm-to-wheel",
+      "a": "worm",
+      "b": "wheel",
+      "ratio": -0.05
+    }
+  ],
+  "assembly": [
+    {
+      "part": "worm-wheel",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "wheel slides onto the frame's pin from the front until the pin's barb clicks into its groove; it goes first, because once the worm is in, the helical teeth cannot slide past the thread along the wheel axis"
+    },
+    {
+      "part": "worm",
+      "from": [
+        0,
+        -50,
+        0
+      ],
+      "note": "worm rises from below through the open base, between the uprights, straight up into mesh under the wheel; hold it there"
+    },
+    {
+      "part": "knob-axle",
+      "from": [
+        70,
+        0,
+        0
+      ],
+      "note": "knob axle pushes in from the right through the right upright, the worm's hex socket and the left upright until its barb clicks behind the left upright"
+    },
+    {
+      "part": "pointer",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "pointer pushes onto the wheel's hex until the lips click, needle at 12 o'clock"
+    }
+  ],
+  "drives": [
+    {
+      "name": "two-turns",
+      "steps": 48,
+      "keys": [
+        {
+          "joint": "worm",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              48,
+              720
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}

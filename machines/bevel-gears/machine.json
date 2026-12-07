@@ -1,0 +1,729 @@
+{
+  "rung": 14,
+  "id": "14-bevel-gears",
+  "title": "Bevel gear pair, 2:1",
+  "slug": "bevel-gears",
+  "description": "Two bevel gears on shafts that meet at 90 degrees, in a printed frame: turn the small gear and the big one turns exactly half as fast, about the other axis.",
+  "axis": "gears on intersecting axes",
+  "status": "passed",
+  "parts": [
+    {
+      "name": "right-angle-frame-h25",
+      "folder": "right-angle-frame-h25",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/right-angle-frame-h25/right-angle-frame-h25.glb"
+    },
+    {
+      "name": "snap-axle-d6-l22-x",
+      "folder": "snap-axle-d6-l22-x",
+      "place": {
+        "translate": [
+          47.6,
+          0,
+          25.3
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-l22-x/snap-axle-d6-l22-x.glb"
+    },
+    {
+      "name": "bevel-gear-m2-z36x18",
+      "folder": "bevel-gear-m2-z36x18",
+      "place": {
+        "translate": [
+          0,
+          0,
+          25.3
+        ]
+      },
+      "glb": "../../parts/bevel-gear-m2-z36x18/bevel-gear-m2-z36x18.glb"
+    },
+    {
+      "name": "bevel-gear-m2-z18x36",
+      "folder": "bevel-gear-m2-z18x36",
+      "place": {
+        "translate": [
+          0,
+          0,
+          25.3
+        ]
+      },
+      "glb": "../../parts/bevel-gear-m2-z18x36/bevel-gear-m2-z18x36.glb"
+    }
+  ],
+  "proof": {
+    "pass": true,
+    "passed": 32,
+    "total": 32,
+    "at": "2026-12-05T21:02:43.419Z",
+    "checks": [
+      {
+        "label": "drive: moves freely 0.5 to 359.5",
+        "pass": true,
+        "measured": {
+          "stopped_by": null,
+          "stopped_at": null
+        },
+        "expected": "reaches the end, no contact"
+      },
+      {
+        "label": "drive: exact nearest gap 0.3 mm every 5 inside the range",
+        "pass": true,
+        "measured": "5:0.300 10:0.300 15:0.300 20:0.300 25:0.300 30:0.300 35:0.300 40:0.300 45:0.300 50:0.300 55:0.300 60:0.300 65:0.300 70:0.300 75:0.300 80:0.300 85:0.300 90:0.300 95:0.300 100:0.300 105:0.300 110:0.300 115:0.300 120:0.300 125:0.300 130:0.300 135:0.300 140:0.300 145:0.300 150:0.300 155:0.300 160:0.300 165:0.300 170:0.300 175:0.300 180:0.300 185:0.300 190:0.300 195:0.300 200:0.300 205:0.300 210:0.300 215:0.300 220:0.300 225:0.300 230:0.300 235:0.300 240:0.300 245:0.300 250:0.300 255:0.300 260:0.300 265:0.300 270:0.300 275:0.300 280:0.300 285:0.300 290:0.300 295:0.300 300:0.300 305:0.300 310:0.300 315:0.300 320:0.300 325:0.300 330:0.300 335:0.300 340:0.300 345:0.300 350:0.300 355:0.300",
+        "expected": 0.3
+      },
+      {
+        "label": "follow follows drive at ratio 0.5",
+        "pass": true,
+        "measured": "-340→-170 -270→-135 -180→-90 -90→-45 -20→-10 0→0 35→17.5 90→45 160→80 270→135 340→170",
+        "expected": 0.5
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-gear-m2-z36x18 never overlap along tooth-cycle",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-gear-m2-z36x18 where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.3 1:0.3 2:0.3 3:0.3 4:0.3 5:0.3 6:0.3 7:0.3 8:0.3 9:0.3 10:0.3 11:0.3 12:0.3 13:0.299 14:0.299 15:0.299 16:0.299 17:0.299 18:0.299 19:0.299 20:0.299 21:0.299 22:0.299 23:0.299 24:0.299 25:0.299 26:0.299 27:0.299 28:0.3 29:0.3 30:0.3 31:0.3 32:0.3 33:0.3 34:0.3 35:0.3 36:0.3 37:0.3 38:0.3 39:0.3 40:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 and bevel-gear-m2-z36x18 never overlap along full-turn",
+        "pass": true,
+        "measured": "none",
+        "expected": "no overlap"
+      },
+      {
+        "label": "bevel-gear-m2-z18x36 keeps a 0.3 mm gap to bevel-gear-m2-z36x18 where they touch (±0.03)",
+        "pass": true,
+        "measured": "0:0.3 5:0.299 10:0.3 15:0.299 20:0.3 25:0.299 30:0.3 35:0.299 40:0.3 45:0.299 50:0.3 55:0.299 60:0.3 65:0.299 70:0.3 75:0.299 80:0.3 85:0.299 90:0.3 95:0.299 100:0.3 105:0.299 110:0.3 115:0.299 120:0.3 125:0.299 130:0.3 135:0.299 140:0.3 145:0.299 150:0.3 155:0.299 160:0.3 165:0.299 170:0.3 175:0.299 180:0.3",
+        "expected": "0.3 ± 0.03"
+      },
+      {
+        "label": "motion study turn-000 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-000",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-030 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-030",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-060 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-060",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-090 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-090",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-120 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-120",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-150 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-150",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-180 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-180",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-210 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-210",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-240 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-240",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-270 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-270",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-300 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-300",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "motion study turn-330 checked every step",
+        "pass": true,
+        "measured": {
+          "truncated": false,
+          "checked_to": null
+        },
+        "expected": "to step 15"
+      },
+      {
+        "label": "no part passes into another along turn-330",
+        "pass": true,
+        "measured": [],
+        "expected": "none"
+      },
+      {
+        "label": "every exact measurement was complete",
+        "pass": true,
+        "measured": "all complete",
+        "expected": "no truncated or unchecked clearance"
+      }
+    ]
+  },
+  "sim": null,
+  "hasModel": true,
+  "joints": [
+    {
+      "name": "axle-in-wall",
+      "type": "rigid",
+      "a": {
+        "part": "right-angle-frame-h25",
+        "point": [
+          47.6,
+          0,
+          25.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6-l22-x",
+        "point": [
+          47.6,
+          0,
+          25.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "drive",
+      "type": "revolute",
+      "a": {
+        "part": "right-angle-frame-h25",
+        "point": [
+          0,
+          0,
+          25.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "bevel-gear-m2-z18x36",
+        "point": [
+          0,
+          0,
+          25.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "follow",
+      "type": "revolute",
+      "a": {
+        "part": "right-angle-frame-h25",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "bevel-gear-m2-z36x18",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "mesh",
+      "a": "drive",
+      "b": "follow",
+      "ratio": 0.5
+    }
+  ],
+  "assembly": [
+    {
+      "part": "bevel-gear-m2-z36x18",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "big gear drops onto the upright pin and snaps over its barb"
+    },
+    {
+      "part": "bevel-gear-m2-z18x36",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "small gear is lowered in front of the wall boss, its bottom teeth into the big gear's teeth"
+    },
+    {
+      "part": "snap-axle-d6-l22-x",
+      "from": [
+        40,
+        0,
+        0
+      ],
+      "note": "axle pushes in from outside the wall, through the wall and the small gear, and clicks past its front face"
+    }
+  ],
+  "drives": [
+    {
+      "name": "tooth-cycle",
+      "steps": 40,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "full-turn",
+      "steps": 180,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              180,
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-000",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              15,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-030",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              30
+            ],
+            [
+              15,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-060",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              60
+            ],
+            [
+              15,
+              90
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-090",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              90
+            ],
+            [
+              15,
+              120
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-120",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              120
+            ],
+            [
+              15,
+              150
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-150",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              150
+            ],
+            [
+              15,
+              180
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-180",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              180
+            ],
+            [
+              15,
+              210
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-210",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              210
+            ],
+            [
+              15,
+              240
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-240",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              240
+            ],
+            [
+              15,
+              270
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-270",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              270
+            ],
+            [
+              15,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-300",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              300
+            ],
+            [
+              15,
+              330
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-330",
+      "steps": 15,
+      "keys": [
+        {
+          "joint": "drive",
+          "points": [
+            [
+              0,
+              330
+            ],
+            [
+              15,
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": [],
+  "limits": []
+}
