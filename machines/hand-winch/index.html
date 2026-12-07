@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hand winch · the Inventor's library</title>
+<meta name="description" content="A hand-cranked winch that lifts a 500 g weight on a cord, holds it when the crank is let go, and lowers it under control." />
+<meta property="og:title" content="Hand winch · the Inventor's library" />
+<meta property="og:description" content="A hand-cranked winch that lifts a 500 g weight on a cord, holds it when the crank is let go, and lowers it under control." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#63</span><span>everything together, a winch that lifts, holds and lets go safely</span></div>
+    <h1>Hand winch</h1>
+    <p class="lede">A hand-cranked winch that lifts a 500 g weight on a cord, holds it when the crank is let go, and lowers it under control.</p>
+    <div class="box-facts"><div><b>67/67</b>proof checks pass</div><div><b>36</b>parts</div><div><b>59</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/winch-frame-200/winch-frame-200.glb" title="View in 3D"><img src="../../parts/winch-frame-200/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">winch-frame-200 <span class="rev">rev B</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/winch-frame-200/winch-frame-200.glb">3D</button>
+    <a href="../../parts/winch-frame-200/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/winch-frame-200/drawing.pdf" download>PDF</a>
+    <a href="../../parts/winch-frame-200/winch-frame-200.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/winch-frame-200/winch-frame-200.step" download>STEP <small>0.3 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/winch-end-plate/winch-end-plate.glb" title="View in 3D"><img src="../../parts/winch-end-plate/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">winch-end-plate <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/winch-end-plate/winch-end-plate.glb">3D</button>
+    <a href="../../parts/winch-end-plate/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/winch-end-plate/drawing.pdf" download>PDF</a>
+    <a href="../../parts/winch-end-plate/winch-end-plate.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/winch-end-plate/winch-end-plate.step" download>STEP <small>0.1 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/gearbox-case-75x135/gearbox-case-75x135.glb" title="View in 3D"><img src="../../parts/gearbox-case-75x135/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">gearbox-case-75x135 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/gearbox-case-75x135/gearbox-case-75x135.glb">3D</button>
+    <a href="../../parts/gearbox-case-75x135/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/gearbox-case-75x135/drawing.pdf" download>PDF</a>
+    <a href="../../parts/gearbox-case-75x135/gearbox-case-75x135.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/gearbox-case-75x135/gearbox-case-75x135.step" download>STEP <small>0.1 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/gearbox-lid-75x135/gearbox-lid-75x135.glb" title="View in 3D"><img src="../../parts/gearbox-lid-75x135/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">gearbox-lid-75x135 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/gearbox-lid-75x135/gearbox-lid-75x135.glb">3D</button>
+    <a href="../../parts/gearbox-lid-75x135/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/gearbox-lid-75x135/drawing.pdf" download>PDF</a>
+    <a href="../../parts/gearbox-lid-75x135/gearbox-lid-75x135.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/gearbox-lid-75x135/gearbox-lid-75x135.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/key-shaft-d12-hex8-l80/key-shaft-d12-hex8-l80.glb" title="View in 3D"><img src="../../parts/key-shaft-d12-hex8-l80/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">key-shaft-d12-hex8-l80 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/key-shaft-d12-hex8-l80/key-shaft-d12-hex8-l80.glb">3D</button>
+    <a href="../../parts/key-shaft-d12-hex8-l80/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/key-shaft-d12-hex8-l80/drawing.pdf" download>PDF</a>
+    <a href="../../parts/key-shaft-d12-hex8-l80/key-shaft-d12-hex8-l80.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/key-shaft-d12-hex8-l80/key-shaft-d12-hex8-l80.step" download>STEP <small>76 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/spur-gear-m1p5-z18-keyed/spur-gear-m1p5-z18-keyed.glb" title="View in 3D"><img src="../../parts/spur-gear-m1p5-z18-keyed/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">spur-gear-m1p5-z18-keyed <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/spur-gear-m1p5-z18-keyed/spur-gear-m1p5-z18-keyed.glb">3D</button>
+    <a href="../../parts/spur-gear-m1p5-z18-keyed/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/spur-gear-m1p5-z18-keyed/drawing.pdf" download>PDF</a>
+    <a href="../../parts/spur-gear-m1p5-z18-keyed/spur-gear-m1p5-z18-keyed.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/spur-gear-m1p5-z18-keyed/spur-gear-m1p5-z18-keyed.step" download>STEP <small>1.0 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/spur-gear-m1p5-z36-gate-drum/spur-gear-m1p5-z36-gate-drum.glb" title="View in 3D"><img src="../../parts/spur-gear-m1p5-z36-gate-drum/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">spur-gear-m1p5-z36-gate-drum <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/spur-gear-m1p5-z36-gate-drum/spur-gear-m1p5-z36-gate-drum.glb">3D</button>
+    <a href="../../parts/spur-gear-m1p5-z36-gate-drum/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/spur-gear-m1p5-z36-gate-drum/drawing.pdf" download>PDF</a>
+    <a href="../../parts/spur-gear-m1p5-z36-gate-drum/spur-gear-m1p5-z36-gate-drum.3mf" download>3MF <small>0.5 MB</small></a>
+    <a href="../../parts/spur-gear-m1p5-z36-gate-drum/spur-gear-m1p5-z36-gate-drum.step" download>STEP <small>1.8 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/twin-key-shaft-d16-hex8-l80/twin-key-shaft-d16-hex8-l80.glb" title="View in 3D"><img src="../../parts/twin-key-shaft-d16-hex8-l80/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">twin-key-shaft-d16-hex8-l80 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/twin-key-shaft-d16-hex8-l80/twin-key-shaft-d16-hex8-l80.glb">3D</button>
+    <a href="../../parts/twin-key-shaft-d16-hex8-l80/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/twin-key-shaft-d16-hex8-l80/drawing.pdf" download>PDF</a>
+    <a href="../../parts/twin-key-shaft-d16-hex8-l80/twin-key-shaft-d16-hex8-l80.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/twin-key-shaft-d16-hex8-l80/twin-key-shaft-d16-hex8-l80.step" download>STEP <small>93 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/dog-gear-m1p5-z54/dog-gear-m1p5-z54.glb" title="View in 3D"><img src="../../parts/dog-gear-m1p5-z54/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">dog-gear-m1p5-z54 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/dog-gear-m1p5-z54/dog-gear-m1p5-z54.glb">3D</button>
+    <a href="../../parts/dog-gear-m1p5-z54/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/dog-gear-m1p5-z54/drawing.pdf" download>PDF</a>
+    <a href="../../parts/dog-gear-m1p5-z54/dog-gear-m1p5-z54.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/dog-gear-m1p5-z54/dog-gear-m1p5-z54.step" download>STEP <small>2.0 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/dog-gear-m1p5-z36/dog-gear-m1p5-z36.glb" title="View in 3D"><img src="../../parts/dog-gear-m1p5-z36/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">dog-gear-m1p5-z36 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/dog-gear-m1p5-z36/dog-gear-m1p5-z36.glb">3D</button>
+    <a href="../../parts/dog-gear-m1p5-z36/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/dog-gear-m1p5-z36/drawing.pdf" download>PDF</a>
+    <a href="../../parts/dog-gear-m1p5-z36/dog-gear-m1p5-z36.3mf" download>3MF <small>0.5 MB</small></a>
+    <a href="../../parts/dog-gear-m1p5-z36/dog-gear-m1p5-z36.step" download>STEP <small>2.9 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/dog-ring-3d-r20/dog-ring-3d-r20.glb" title="View in 3D"><img src="../../parts/dog-ring-3d-r20/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">dog-ring-3d-r20</div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/dog-ring-3d-r20/dog-ring-3d-r20.glb">3D</button>
+    
+    
+    <a href="../../parts/dog-ring-3d-r20/dog-ring-3d-r20.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/dog-ring-3d-r20/dog-ring-3d-r20.step" download>STEP <small>97 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/shift-rail-fork-gate/shift-rail-fork-gate.glb" title="View in 3D"><img src="../../parts/shift-rail-fork-gate/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">shift-rail-fork-gate <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/shift-rail-fork-gate/shift-rail-fork-gate.glb">3D</button>
+    <a href="../../parts/shift-rail-fork-gate/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/shift-rail-fork-gate/drawing.pdf" download>PDF</a>
+    <a href="../../parts/shift-rail-fork-gate/shift-rail-fork-gate.3mf" download>3MF <small>73 KB</small></a>
+    <a href="../../parts/shift-rail-fork-gate/shift-rail-fork-gate.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/lever-pinion-m1-z30-hex8/lever-pinion-m1-z30-hex8.glb" title="View in 3D"><img src="../../parts/lever-pinion-m1-z30-hex8/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">lever-pinion-m1-z30-hex8 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/lever-pinion-m1-z30-hex8/lever-pinion-m1-z30-hex8.glb">3D</button>
+    <a href="../../parts/lever-pinion-m1-z30-hex8/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/lever-pinion-m1-z30-hex8/drawing.pdf" download>PDF</a>
+    <a href="../../parts/lever-pinion-m1-z30-hex8/lever-pinion-m1-z30-hex8.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/lever-pinion-m1-z30-hex8/lever-pinion-m1-z30-hex8.step" download>STEP <small>3.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/detent-lever-3pos-r16/detent-lever-3pos-r16.glb" title="View in 3D"><img src="../../parts/detent-lever-3pos-r16/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">detent-lever-3pos-r16 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/detent-lever-3pos-r16/detent-lever-3pos-r16.glb">3D</button>
+    <a href="../../parts/detent-lever-3pos-r16/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/detent-lever-3pos-r16/drawing.pdf" download>PDF</a>
+    <a href="../../parts/detent-lever-3pos-r16/detent-lever-3pos-r16.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/detent-lever-3pos-r16/detent-lever-3pos-r16.step" download>STEP <small>57 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/detent-plunger-10x9/detent-plunger-10x9.glb" title="View in 3D"><img src="../../parts/detent-plunger-10x9/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">detent-plunger-10x9 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/detent-plunger-10x9/detent-plunger-10x9.glb">3D</button>
+    <a href="../../parts/detent-plunger-10x9/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/detent-plunger-10x9/drawing.pdf" download>PDF</a>
+    <a href="../../parts/detent-plunger-10x9/detent-plunger-10x9.3mf" download>3MF <small>83 KB</small></a>
+    <a href="../../parts/detent-plunger-10x9/detent-plunger-10x9.step" download>STEP <small>19 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/crank-arm-r60/crank-arm-r60.glb" title="View in 3D"><img src="../../parts/crank-arm-r60/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">crank-arm-r60 <span class="rev">rev B</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/crank-arm-r60/crank-arm-r60.glb">3D</button>
+    <a href="../../parts/crank-arm-r60/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/crank-arm-r60/drawing.pdf" download>PDF</a>
+    <a href="../../parts/crank-arm-r60/crank-arm-r60.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/crank-arm-r60/crank-arm-r60.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/hex-coupler-8-8/hex-coupler-8-8.glb" title="View in 3D"><img src="../../parts/hex-coupler-8-8/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">hex-coupler-8-8 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/hex-coupler-8-8/hex-coupler-8-8.glb">3D</button>
+    <a href="../../parts/hex-coupler-8-8/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/hex-coupler-8-8/drawing.pdf" download>PDF</a>
+    <a href="../../parts/hex-coupler-8-8/hex-coupler-8-8.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/hex-coupler-8-8/hex-coupler-8-8.step" download>STEP <small>47 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/ring-housing-m1p25-z60-stub-d80/ring-housing-m1p25-z60-stub-d80.glb" title="View in 3D"><img src="../../parts/ring-housing-m1p25-z60-stub-d80/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">ring-housing-m1p25-z60-stub-d80 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../planetary-gearbox/">Planetary gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/ring-housing-m1p25-z60-stub-d80/ring-housing-m1p25-z60-stub-d80.glb">3D</button>
+    <a href="../../parts/ring-housing-m1p25-z60-stub-d80/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/ring-housing-m1p25-z60-stub-d80/drawing.pdf" download>PDF</a>
+    <a href="../../parts/ring-housing-m1p25-z60-stub-d80/ring-housing-m1p25-z60-stub-d80.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/ring-housing-m1p25-z60-stub-d80/ring-housing-m1p25-z60-stub-d80.step" download>STEP <small>1.6 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/sun-shaft-m1p25-z20-stub/sun-shaft-m1p25-z20-stub.glb" title="View in 3D"><img src="../../parts/sun-shaft-m1p25-z20-stub/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">sun-shaft-m1p25-z20-stub <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../planetary-gearbox/">Planetary gearbox</a>, <a href="../two-stage-planetary/">Two-stage planetary</a></div>
+  <div class="files">
+    <button data-glb="../../parts/sun-shaft-m1p25-z20-stub/sun-shaft-m1p25-z20-stub.glb">3D</button>
+    <a href="../../parts/sun-shaft-m1p25-z20-stub/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/sun-shaft-m1p25-z20-stub/drawing.pdf" download>PDF</a>
+    <a href="../../parts/sun-shaft-m1p25-z20-stub/sun-shaft-m1p25-z20-stub.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/sun-shaft-m1p25-z20-stub/sun-shaft-m1p25-z20-stub.step" download>STEP <small>0.7 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb" title="View in 3D"><img src="../../parts/planet-gear-m1p25-z20-stub/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">planet-gear-m1p25-z20-stub <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../planetary-gearbox/">Planetary gearbox</a>, <a href="../two-stage-planetary/">Two-stage planetary</a></div>
+  <div class="files">
+    <button data-glb="../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb">3D</button>
+    <a href="../../parts/planet-gear-m1p25-z20-stub/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/planet-gear-m1p25-z20-stub/drawing.pdf" download>PDF</a>
+    <a href="../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.step" download>STEP <small>0.8 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.glb" title="View in 3D"><img src="../../parts/planet-carrier-4p-r25/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">planet-carrier-4p-r25</div>
+  <div class="shared">also in <a href="../crank-gearbox/">Hand-crank 5:1 gearbox</a>, <a href="../planetary-gearbox/">Planetary gearbox</a>, <a href="../two-stage-planetary/">Two-stage planetary</a></div>
+  <div class="files">
+    <button data-glb="../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.glb">3D</button>
+    
+    
+    <a href="../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.step" download>STEP <small>68 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb" title="View in 3D"><img src="../../parts/snap-axle-d6-tip-down/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6-tip-down</div>
+  <div class="shared">also in <a href="../crank-gearbox/">Hand-crank 5:1 gearbox</a>, <a href="../universal-joint/">Universal joint</a>, <a href="../quick-return/">Quick-return mechanism</a>, <a href="../crank-automaton/">Crank automaton</a> and 2 more</div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb">3D</button>
+    
+    
+    <a href="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/twist-cover-d80/twist-cover-d80.glb" title="View in 3D"><img src="../../parts/twist-cover-d80/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">twist-cover-d80 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../planetary-gearbox/">Planetary gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/twist-cover-d80/twist-cover-d80.glb">3D</button>
+    <a href="../../parts/twist-cover-d80/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/twist-cover-d80/drawing.pdf" download>PDF</a>
+    <a href="../../parts/twist-cover-d80/twist-cover-d80.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/twist-cover-d80/twist-cover-d80.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/clutch-shaft-z18-d48-hex8/clutch-shaft-z18-d48-hex8.glb" title="View in 3D"><img src="../../parts/clutch-shaft-z18-d48-hex8/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">clutch-shaft-z18-d48-hex8 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/clutch-shaft-z18-d48-hex8/clutch-shaft-z18-d48-hex8.glb">3D</button>
+    <a href="../../parts/clutch-shaft-z18-d48-hex8/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/clutch-shaft-z18-d48-hex8/drawing.pdf" download>PDF</a>
+    <a href="../../parts/clutch-shaft-z18-d48-hex8/clutch-shaft-z18-d48-hex8.3mf" download>3MF <small>0.7 MB</small></a>
+    <a href="../../parts/clutch-shaft-z18-d48-hex8/clutch-shaft-z18-d48-hex8.step" download>STEP <small>3.0 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/clutch-disc-z18-d48/clutch-disc-z18-d48.glb" title="View in 3D"><img src="../../parts/clutch-disc-z18-d48/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">clutch-disc-z18-d48 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../slip-clutch/">Slip clutch</a></div>
+  <div class="files">
+    <button data-glb="../../parts/clutch-disc-z18-d48/clutch-disc-z18-d48.glb">3D</button>
+    <a href="../../parts/clutch-disc-z18-d48/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/clutch-disc-z18-d48/drawing.pdf" download>PDF</a>
+    <a href="../../parts/clutch-disc-z18-d48/clutch-disc-z18-d48.3mf" download>3MF <small>1.9 MB</small></a>
+    <a href="../../parts/clutch-disc-z18-d48/clutch-disc-z18-d48.step" download>STEP <small>0.8 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/clutch-drive-ring-3l-d55/clutch-drive-ring-3l-d55.glb" title="View in 3D"><img src="../../parts/clutch-drive-ring-3l-d55/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">clutch-drive-ring-3l-d55 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/clutch-drive-ring-3l-d55/clutch-drive-ring-3l-d55.glb">3D</button>
+    <a href="../../parts/clutch-drive-ring-3l-d55/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/clutch-drive-ring-3l-d55/drawing.pdf" download>PDF</a>
+    <a href="../../parts/clutch-drive-ring-3l-d55/clutch-drive-ring-3l-d55.3mf" download>3MF <small>0.5 MB</small></a>
+    <a href="../../parts/clutch-drive-ring-3l-d55/clutch-drive-ring-3l-d55.step" download>STEP <small>0.3 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/thrust-washer-dd14-d24/thrust-washer-dd14-d24.glb" title="View in 3D"><img src="../../parts/thrust-washer-dd14-d24/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">thrust-washer-dd14-d24 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../slip-clutch/">Slip clutch</a></div>
+  <div class="files">
+    <button data-glb="../../parts/thrust-washer-dd14-d24/thrust-washer-dd14-d24.glb">3D</button>
+    <a href="../../parts/thrust-washer-dd14-d24/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/thrust-washer-dd14-d24/drawing.pdf" download>PDF</a>
+    <a href="../../parts/thrust-washer-dd14-d24/thrust-washer-dd14-d24.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/thrust-washer-dd14-d24/thrust-washer-dd14-d24.step" download>STEP <small>46 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/adjust-nut-m14p2-d30/adjust-nut-m14p2-d30.glb" title="View in 3D"><img src="../../parts/adjust-nut-m14p2-d30/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">adjust-nut-m14p2-d30 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../slip-clutch/">Slip clutch</a></div>
+  <div class="files">
+    <button data-glb="../../parts/adjust-nut-m14p2-d30/adjust-nut-m14p2-d30.glb">3D</button>
+    <a href="../../parts/adjust-nut-m14p2-d30/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/adjust-nut-m14p2-d30/drawing.pdf" download>PDF</a>
+    <a href="../../parts/adjust-nut-m14p2-d30/adjust-nut-m14p2-d30.3mf" download>3MF <small>0.7 MB</small></a>
+    <a href="../../parts/adjust-nut-m14p2-d30/adjust-nut-m14p2-d30.step" download>STEP <small>0.8 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/freewheel-base-d70/freewheel-base-d70.glb" title="View in 3D"><img src="../../parts/freewheel-base-d70/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">freewheel-base-d70 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../freewheel/">Roller freewheel</a></div>
+  <div class="files">
+    <button data-glb="../../parts/freewheel-base-d70/freewheel-base-d70.glb">3D</button>
+    <a href="../../parts/freewheel-base-d70/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/freewheel-base-d70/drawing.pdf" download>PDF</a>
+    <a href="../../parts/freewheel-base-d70/freewheel-base-d70.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/freewheel-base-d70/freewheel-base-d70.step" download>STEP <small>22 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/freewheel-ring-d60/freewheel-ring-d60.glb" title="View in 3D"><img src="../../parts/freewheel-ring-d60/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">freewheel-ring-d60 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../freewheel/">Roller freewheel</a></div>
+  <div class="files">
+    <button data-glb="../../parts/freewheel-ring-d60/freewheel-ring-d60.glb">3D</button>
+    <a href="../../parts/freewheel-ring-d60/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/freewheel-ring-d60/drawing.pdf" download>PDF</a>
+    <a href="../../parts/freewheel-ring-d60/freewheel-ring-d60.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/freewheel-ring-d60/freewheel-ring-d60.step" download>STEP <small>21 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.glb" title="View in 3D"><img src="../../parts/freewheel-hub-6r-d49/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">freewheel-hub-6r-d49 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../freewheel/">Roller freewheel</a></div>
+  <div class="files">
+    <button data-glb="../../parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.glb">3D</button>
+    <a href="../../parts/freewheel-hub-6r-d49/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/freewheel-hub-6r-d49/drawing.pdf" download>PDF</a>
+    <a href="../../parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.3mf" download>3MF <small>0.8 MB</small></a>
+    <a href="../../parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb" title="View in 3D"><img src="../../parts/dowel-pin-d5-l12/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">dowel-pin-d5-l12 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../cycloidal-drive/">Cycloidal drive</a>, <a href="../freewheel/">Roller freewheel</a></div>
+  <div class="files">
+    <button data-glb="../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb">3D</button>
+    <a href="../../parts/dowel-pin-d5-l12/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/dowel-pin-d5-l12/drawing.pdf" download>PDF</a>
+    <a href="../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step" download>STEP <small>8 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/winch-drum-r30/winch-drum-r30.glb" title="View in 3D"><img src="../../parts/winch-drum-r30/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">winch-drum-r30 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/winch-drum-r30/winch-drum-r30.glb">3D</button>
+    <a href="../../parts/winch-drum-r30/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/winch-drum-r30/drawing.pdf" download>PDF</a>
+    <a href="../../parts/winch-drum-r30/winch-drum-r30.3mf" download>3MF <small>0.4 MB</small></a>
+    <a href="../../parts/winch-drum-r30/winch-drum-r30.step" download>STEP <small>0.3 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6/snap-axle-d6.glb" title="View in 3D"><img src="../../parts/snap-axle-d6/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../rack-slider/">Rack and pinion slider</a>, <a href="../cam-follower/">Cam and follower</a>, <a href="../four-bar/">Crank-rocker linkage</a>, <a href="../geneva-drive/">Geneva drive</a> and 18 more</div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6/snap-axle-d6.glb">3D</button>
+    <a href="../../parts/snap-axle-d6/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/snap-axle-d6/drawing.pdf" download>PDF</a>
+    <a href="../../parts/snap-axle-d6/snap-axle-d6.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/snap-axle-d6/snap-axle-d6.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/release-lever-pad-l120/release-lever-pad-l120.glb" title="View in 3D"><img src="../../parts/release-lever-pad-l120/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">release-lever-pad-l120 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/release-lever-pad-l120/release-lever-pad-l120.glb">3D</button>
+    <a href="../../parts/release-lever-pad-l120/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/release-lever-pad-l120/drawing.pdf" download>PDF</a>
+    <a href="../../parts/release-lever-pad-l120/release-lever-pad-l120.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/release-lever-pad-l120/release-lever-pad-l120.step" download>STEP <small>89 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/load-hook-2kg/load-hook-2kg.glb" title="View in 3D"><img src="../../parts/load-hook-2kg/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">load-hook-2kg <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/load-hook-2kg/load-hook-2kg.glb">3D</button>
+    <a href="../../parts/load-hook-2kg/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/load-hook-2kg/drawing.pdf" download>PDF</a>
+    <a href="../../parts/load-hook-2kg/load-hook-2kg.3mf" download>3MF <small>2.4 MB</small></a>
+    <a href="../../parts/load-hook-2kg/load-hook-2kg.step" download>STEP <small>63 KB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> planetary stage, assembled and its cover locked, drops into the cradle: the bottom bayonet window onto the tab</li><li><b>2</b> with the planetary stage</li><li><b>3</b> with the planetary stage</li><li><b>4</b> with the planetary stage</li><li><b>5</b> with the planetary stage</li><li><b>6</b> with the planetary stage</li><li><b>7</b> with the planetary stage</li><li><b>8</b> with the planetary stage</li><li><b>9</b> with the planetary stage</li><li><b>10</b> with the planetary stage</li><li><b>11</b> with the planetary stage</li><li><b>12</b> with the planetary stage</li><li><b>13</b> coupler pushed onto the sun hex until it clicks</li><li><b>14</b> gearbox, assembled, lowered into its pocket 10 mm short of the coupler</li><li><b>15</b> with the gearbox</li><li><b>16</b> with the gearbox</li><li><b>17</b> with the gearbox</li><li><b>18</b> with the gearbox</li><li><b>19</b> with the gearbox</li><li><b>20</b> with the gearbox</li><li><b>21</b> with the gearbox</li><li><b>22</b> with the gearbox</li><li><b>23</b> with the gearbox</li><li><b>24</b> with the gearbox</li><li><b>25</b> with the gearbox</li><li><b>26</b> with the gearbox</li><li><b>27</b> gearbox slides +Z: its output hex clicks into the coupler</li><li><b>28</b> with the gearbox</li><li><b>29</b> with the gearbox</li><li><b>30</b> with the gearbox</li><li><b>31</b> with the gearbox</li><li><b>32</b> with the gearbox</li><li><b>33</b> with the gearbox</li><li><b>34</b> with the gearbox</li><li><b>35</b> with the gearbox</li><li><b>36</b> with the gearbox</li><li><b>37</b> with the gearbox</li><li><b>38</b> with the gearbox</li><li><b>39</b> with the gearbox</li><li><b>40</b> clutch shaft pushed onto the carrier hex until it clicks</li><li><b>41</b> disc over the shaft, teeth down, groove on the shaft crest</li><li><b>42</b> drive ring onto the disc, ribs in the flutes</li><li><b>43</b> thrust washer down the flats; then the spring</li><li><b>44</b> nut screwed down until its top is on the W line</li><li><b>45</b> end plate with the freewheel, drum and release lever slides on from +Z: slots over the lugs, journal into the drum wall; two M3 screws</li><li><b>46</b> with the end plate</li><li><b>47</b> with the end plate</li><li><b>48</b> with the end plate</li><li><b>49</b> with the end plate</li><li><b>50</b> with the end plate</li><li><b>51</b> with the end plate</li><li><b>52</b> with the end plate</li><li><b>53</b> with the end plate</li><li><b>54</b> with the end plate</li><li><b>55</b> with the end plate</li><li><b>56</b> with the end plate</li><li><b>57</b> with the end plate</li><li><b>58</b> crank pushed onto the input hex until it clicks</li><li><b>59</b> cord tied to the drum and the hook</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>67/67 pass</span></div><ul class="checks"><li class="">pl-carrier follows gb-output at ratio 0.25</li><li class="">hook follows drum at ratio 0.52359878</li><li class="">gb-gear-18 and gb-low-gear never overlap along low-lift</li><li class="">gb-gear-18 keeps a 0.35 mm gap to gb-low-gear where they touch (±0.15)</li><li class="">gb-gear-36-drum and gb-high-gear never overlap along low-lift</li><li class="">gb-gear-36-drum keeps a 0.35 mm gap to gb-high-gear where they touch (±0.15)</li><li class="">gb-dog-ring and gb-low-gear never overlap along low-lift</li><li class="">gb-dog-ring keeps a 0.3 mm gap to gb-low-gear where they touch (±0.03)</li><li class="">pl-sun-shaft and pl-planet-gear-1 never overlap along low-lift</li><li class="">pl-sun-shaft keeps a 0.35 mm gap to pl-planet-gear-1 where they touch (±0.15)</li><li class="">pl-planet-gear-1 and pl-housing never overlap along low-lift</li><li class="">pl-planet-gear-1 keeps a 0.35 mm gap to pl-housing where they touch (±0.15)</li><li class="">pl-sun-shaft and pl-planet-gear-2 never overlap along low-lift</li><li class="">pl-sun-shaft keeps a 0.35 mm gap to pl-planet-gear-2 where they touch (±0.15)</li><li class="">pl-planet-gear-2 and pl-housing never overlap along low-lift</li><li class="">pl-planet-gear-2 keeps a 0.35 mm gap to pl-housing where they touch (±0.15)</li><li class="">pl-sun-shaft and pl-planet-gear-3 never overlap along low-lift</li><li class="">pl-sun-shaft keeps a 0.35 mm gap to pl-planet-gear-3 where they touch (±0.15)</li><li class="">pl-planet-gear-3 and pl-housing never overlap along low-lift</li><li class="">pl-planet-gear-3 keeps a 0.35 mm gap to pl-housing where they touch (±0.15)</li><li class="">pl-sun-shaft and pl-planet-gear-4 never overlap along low-lift</li><li class="">pl-sun-shaft keeps a 0.35 mm gap to pl-planet-gear-4 where they touch (±0.15)</li><li class="">pl-planet-gear-4 and pl-housing never overlap along low-lift</li><li class="">pl-planet-gear-4 keeps a 0.35 mm gap to pl-housing where they touch (±0.15)</li><li class="">cl-shaft and cl-disc never overlap along low-lift</li><li class="">cl-shaft keeps a 0.145 mm gap to cl-disc where they touch (±0.02)</li><li class="">cl-drive-ring and drum-barrel never overlap along low-lift</li><li class="">cl-drive-ring keeps a 0.3 mm gap to drum-barrel where they touch (±0.05)</li><li class="">drum-barrel and cl-shaft never overlap along low-lift</li><li class="">drum-barrel keeps a 0.3 mm gap to cl-shaft where they touch (±0.05)</li><li class="">gb-rail and gb-sector never overlap along low-lift</li><li class="">gb-rail keeps a 0.3 mm gap to gb-sector where they touch (±0.03)</li><li class="">gb-gear-18 and gb-low-gear never overlap along high-lift</li><li class="">gb-gear-18 keeps a 0.35 mm gap to gb-low-gear where they touch (±0.15)</li><li class="">gb-gear-36-drum and gb-high-gear never overlap along high-lift</li><li class="">gb-gear-36-drum keeps a 0.35 mm gap to gb-high-gear where they touch (±0.15)</li><li class="">gb-dog-ring and gb-high-gear never overlap along high-lift</li><li class="">gb-dog-ring keeps a 0.3 mm gap to gb-high-gear where they touch (±0.03)</li><li class="">pl-sun-shaft and pl-planet-gear-1 never overlap along high-lift</li><li class="">pl-sun-shaft keeps a 0.35 mm gap to pl-planet-gear-1 where they touch (±0.15)</li><li class="">pl-planet-gear-1 and pl-housing never overlap along high-lift</li><li class="">pl-planet-gear-1 keeps a 0.35 mm gap to pl-housing where they touch (±0.15)</li><li class="">pl-sun-shaft and pl-planet-gear-2 never overlap along high-lift</li><li class="">pl-sun-shaft keeps a 0.35 mm gap to pl-planet-gear-2 where they touch (±0.15)</li><li class="">pl-planet-gear-2 and pl-housing never overlap along high-lift</li><li class="">pl-planet-gear-2 keeps a 0.35 mm gap to pl-housing where they touch (±0.15)</li><li class="">pl-sun-shaft and pl-planet-gear-3 never overlap along high-lift</li><li class="">pl-sun-shaft keeps a 0.35 mm gap to pl-planet-gear-3 where they touch (±0.15)</li><li class="">pl-planet-gear-3 and pl-housing never overlap along high-lift</li><li class="">pl-planet-gear-3 keeps a 0.35 mm gap to pl-housing where they touch (±0.15)</li><li class="">pl-sun-shaft and pl-planet-gear-4 never overlap along high-lift</li><li class="">pl-sun-shaft keeps a 0.35 mm gap to pl-planet-gear-4 where they touch (±0.15)</li><li class="">pl-planet-gear-4 and pl-housing never overlap along high-lift</li><li class="">pl-planet-gear-4 keeps a 0.35 mm gap to pl-housing where they touch (±0.15)</li><li class="">cl-shaft and cl-disc never overlap along high-lift</li><li class="">cl-shaft keeps a 0.145 mm gap to cl-disc where they touch (±0.02)</li><li class="">cl-drive-ring and drum-barrel never overlap along high-lift</li><li class="">cl-drive-ring keeps a 0.3 mm gap to drum-barrel where they touch (±0.05)</li><li class="">drum-barrel and cl-shaft never overlap along high-lift</li><li class="">drum-barrel keeps a 0.3 mm gap to cl-shaft where they touch (±0.05)</li><li class="">gb-rail and gb-sector never overlap along high-lift</li><li class="">gb-rail keeps a 0.3 mm gap to gb-sector where they touch (±0.03)</li><li class="">motion study low-clear checked every step</li><li class="">no part passes into another along low-clear</li><li class="">motion study high-clear checked every step</li><li class="">no part passes into another along high-clear</li><li class="">every exact measurement was complete</li></ul></div>
+    <div class="parts"><div class="parts-title"><span>physics sim</span><span>292/292 pass</span></div><ul class="checks"><li class="">Godot ran every scenario</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling drum&gt;hook held within 0.2</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-input&gt;gb-high held within 1</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-input&gt;gb-low held within 1</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-output&gt;pl-carrier held within 1</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-output&gt;pl-planet-1 held within 1</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-output&gt;pl-planet-2 held within 1</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-output&gt;pl-planet-3 held within 1</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-output&gt;pl-planet-4 held within 1</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-rail&gt;gb-lever held within 1</li><li class="">lifts 500 g in low at 0.37 N on the crank: coupling gb-rail&gt;gb-ring held within 0.2</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact brake-pad sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact dogs-low sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact drive-lugs sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-race-1 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-race-2 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-race-3 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-race-4 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-race-5 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-race-6 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-stop-1 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-stop-2 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-stop-3 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-stop-4 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-stop-5 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: contact fw-stop-6 sank no deeper than 0.1 mm</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint brake held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint brake-axle-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint cl-lift held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint cl-nut held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint cl-ring-on-disc held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint cl-shaft-on-carrier held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint cl-slip held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint coupler-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint drum held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint drum-screwed held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint end-plate-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint fw-base-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint fw-ring held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint fw-roll-1 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint fw-roll-2 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint fw-roll-3 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint fw-roll-4 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint fw-roll-5 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint fw-roll-6 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-case-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-crank-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-gear-18-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-gear-36-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-handle-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-high held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-input held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-lever held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-lid-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-low held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-output held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-plunger held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-rail held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint gb-ring held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint hook held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-axle-1-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-axle-2-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-axle-3-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-axle-4-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-carrier held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-cover-lock held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-housing-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-planet-1 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-planet-2 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-planet-3 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-planet-4 held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: joint pl-sun-fix held together</li><li class="">lifts 500 g in low at 0.37 N on the crank: hook reaches 3 by 0.3 s</li><li class="">let go, holds within 1° of the drum: coupling drum&gt;hook held within 0.2</li><li class="">let go, holds within 1° of the drum: coupling gb-input&gt;gb-high held within 1</li><li class="">let go, holds within 1° of the drum: coupling gb-input&gt;gb-low held within 1</li><li class="">let go, holds within 1° of the drum: coupling gb-output&gt;pl-carrier held within 1</li><li class="">let go, holds within 1° of the drum: coupling gb-output&gt;pl-planet-1 held within 1</li><li class="">let go, holds within 1° of the drum: coupling gb-output&gt;pl-planet-2 held within 1</li><li class="">let go, holds within 1° of the drum: coupling gb-output&gt;pl-planet-3 held within 1</li><li class="">let go, holds within 1° of the drum: coupling gb-output&gt;pl-planet-4 held within 1</li><li class="">let go, holds within 1° of the drum: coupling gb-rail&gt;gb-lever held within 1</li><li class="">let go, holds within 1° of the drum: coupling gb-rail&gt;gb-ring held within 0.2</li><li class="">let go, holds within 1° of the drum: contact brake-pad sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact dogs-low sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact drive-lugs sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-race-1 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-race-2 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-race-3 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-race-4 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-race-5 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-race-6 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-stop-1 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-stop-2 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-stop-3 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-stop-4 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-stop-5 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: contact fw-stop-6 sank no deeper than 0.1 mm</li><li class="">let go, holds within 1° of the drum: joint brake held together</li><li class="">let go, holds within 1° of the drum: joint brake-axle-fix held together</li><li class="">let go, holds within 1° of the drum: joint cl-lift held together</li><li class="">let go, holds within 1° of the drum: joint cl-nut held together</li><li class="">let go, holds within 1° of the drum: joint cl-ring-on-disc held together</li><li class="">let go, holds within 1° of the drum: joint cl-shaft-on-carrier held together</li><li class="">let go, holds within 1° of the drum: joint cl-slip held together</li><li class="">let go, holds within 1° of the drum: joint coupler-fix held together</li><li class="">let go, holds within 1° of the drum: joint drum held together</li><li class="">let go, holds within 1° of the drum: joint drum-screwed held together</li><li class="">let go, holds within 1° of the drum: joint end-plate-fix held together</li><li class="">let go, holds within 1° of the drum: joint fw-base-fix held together</li><li class="">let go, holds within 1° of the drum: joint fw-ring held together</li><li class="">let go, holds within 1° of the drum: joint fw-roll-1 held together</li><li class="">let go, holds within 1° of the drum: joint fw-roll-2 held together</li><li class="">let go, holds within 1° of the drum: joint fw-roll-3 held together</li><li class="">let go, holds within 1° of the drum: joint fw-roll-4 held together</li><li class="">let go, holds within 1° of the drum: joint fw-roll-5 held together</li><li class="">let go, holds within 1° of the drum: joint fw-roll-6 held together</li><li class="">let go, holds within 1° of the drum: joint gb-case-fix held together</li><li class="">let go, holds within 1° of the drum: joint gb-crank-fix held together</li><li class="">let go, holds within 1° of the drum: joint gb-gear-18-fix held together</li><li class="">let go, holds within 1° of the drum: joint gb-gear-36-fix held together</li><li class="">let go, holds within 1° of the drum: joint gb-handle-fix held together</li><li class="">let go, holds within 1° of the drum: joint gb-high held together</li><li class="">let go, holds within 1° of the drum: joint gb-input held together</li><li class="">let go, holds within 1° of the drum: joint gb-lever held together</li><li class="">let go, holds within 1° of the drum: joint gb-lid-fix held together</li><li class="">let go, holds within 1° of the drum: joint gb-low held together</li><li class="">let go, holds within 1° of the drum: joint gb-output held together</li><li class="">let go, holds within 1° of the drum: joint gb-plunger held together</li><li class="">let go, holds within 1° of the drum: joint gb-rail held together</li><li class="">let go, holds within 1° of the drum: joint gb-ring held together</li><li class="">let go, holds within 1° of the drum: joint hook held together</li><li class="">let go, holds within 1° of the drum: joint pl-axle-1-fix held together</li><li class="">let go, holds within 1° of the drum: joint pl-axle-2-fix held together</li><li class="">let go, holds within 1° of the drum: joint pl-axle-3-fix held together</li><li class="">let go, holds within 1° of the drum: joint pl-axle-4-fix held together</li><li class="">let go, holds within 1° of the drum: joint pl-carrier held together</li><li class="">let go, holds within 1° of the drum: joint pl-cover-lock held together</li><li class="">let go, holds within 1° of the drum: joint pl-housing-fix held together</li><li class="">let go, holds within 1° of the drum: joint pl-planet-1 held together</li><li class="">let go, holds within 1° of the drum: joint pl-planet-2 held together</li><li class="">let go, holds within 1° of the drum: joint pl-planet-3 held together</li><li class="">let go, holds within 1° of the drum: joint pl-planet-4 held together</li><li class="">let go, holds within 1° of the drum: joint pl-sun-fix held together</li><li class="">let go, holds within 1° of the drum: drum stays between 19 and 20.5</li><li class="">let go, holds within 1° of the drum: hook stays between 9.9484 and 10.772</li><li class="">release lever lowers it under 100 mm/s: coupling drum&gt;hook held within 0.2</li><li class="">release lever lowers it under 100 mm/s: coupling gb-input&gt;gb-high held within 1</li><li class="">release lever lowers it under 100 mm/s: coupling gb-input&gt;gb-low held within 1</li><li class="">release lever lowers it under 100 mm/s: coupling gb-output&gt;pl-carrier held within 1</li><li class="">release lever lowers it under 100 mm/s: coupling gb-output&gt;pl-planet-1 held within 1</li><li class="">release lever lowers it under 100 mm/s: coupling gb-output&gt;pl-planet-2 held within 1</li><li class="">release lever lowers it under 100 mm/s: coupling gb-output&gt;pl-planet-3 held within 1</li><li class="">release lever lowers it under 100 mm/s: coupling gb-output&gt;pl-planet-4 held within 1</li><li class="">release lever lowers it under 100 mm/s: coupling gb-rail&gt;gb-lever held within 1</li><li class="">release lever lowers it under 100 mm/s: coupling gb-rail&gt;gb-ring held within 0.2</li><li class="">release lever lowers it under 100 mm/s: contact brake-pad sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact dogs-low sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact drive-lugs sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-race-1 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-race-2 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-race-3 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-race-4 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-race-5 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-race-6 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-stop-1 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-stop-2 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-stop-3 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-stop-4 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-stop-5 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: contact fw-stop-6 sank no deeper than 0.1 mm</li><li class="">release lever lowers it under 100 mm/s: joint brake held together</li><li class="">release lever lowers it under 100 mm/s: joint brake-axle-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint cl-lift held together</li><li class="">release lever lowers it under 100 mm/s: joint cl-nut held together</li><li class="">release lever lowers it under 100 mm/s: joint cl-ring-on-disc held together</li><li class="">release lever lowers it under 100 mm/s: joint cl-shaft-on-carrier held together</li><li class="">release lever lowers it under 100 mm/s: joint cl-slip held together</li><li class="">release lever lowers it under 100 mm/s: joint coupler-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint drum held together</li><li class="">release lever lowers it under 100 mm/s: joint drum-screwed held together</li><li class="">release lever lowers it under 100 mm/s: joint end-plate-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint fw-base-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint fw-ring held together</li><li class="">release lever lowers it under 100 mm/s: joint fw-roll-1 held together</li><li class="">release lever lowers it under 100 mm/s: joint fw-roll-2 held together</li><li class="">release lever lowers it under 100 mm/s: joint fw-roll-3 held together</li><li class="">release lever lowers it under 100 mm/s: joint fw-roll-4 held together</li><li class="">release lever lowers it under 100 mm/s: joint fw-roll-5 held together</li><li class="">release lever lowers it under 100 mm/s: joint fw-roll-6 held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-case-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-crank-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-gear-18-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-gear-36-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-handle-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-high held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-input held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-lever held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-lid-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-low held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-output held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-plunger held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-rail held together</li><li class="">release lever lowers it under 100 mm/s: joint gb-ring held together</li><li class="">release lever lowers it under 100 mm/s: joint hook held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-axle-1-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-axle-2-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-axle-3-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-axle-4-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-carrier held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-cover-lock held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-housing-fix held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-planet-1 held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-planet-2 held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-planet-3 held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-planet-4 held together</li><li class="">release lever lowers it under 100 mm/s: joint pl-sun-fix held together</li><li class="">release lever lowers it under 100 mm/s: hook reaches 51.3599 by 0.9 s</li><li class="">release lever lowers it under 100 mm/s: hook stays between 12.3599 and 52.6599</li><li class="">2 kg slips the clutch, not the gears: coupling drum&gt;hook held within 0.2</li><li class="">2 kg slips the clutch, not the gears: coupling gb-input&gt;gb-high held within 1</li><li class="">2 kg slips the clutch, not the gears: coupling gb-input&gt;gb-low held within 1</li><li class="">2 kg slips the clutch, not the gears: coupling gb-output&gt;pl-carrier held within 1</li><li class="">2 kg slips the clutch, not the gears: coupling gb-output&gt;pl-planet-1 held within 1</li><li class="">2 kg slips the clutch, not the gears: coupling gb-output&gt;pl-planet-2 held within 1</li><li class="">2 kg slips the clutch, not the gears: coupling gb-output&gt;pl-planet-3 held within 1</li><li class="">2 kg slips the clutch, not the gears: coupling gb-output&gt;pl-planet-4 held within 1</li><li class="">2 kg slips the clutch, not the gears: coupling gb-rail&gt;gb-lever held within 1</li><li class="">2 kg slips the clutch, not the gears: coupling gb-rail&gt;gb-ring held within 0.2</li><li class="">2 kg slips the clutch, not the gears: contact brake-pad sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact dogs-low sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact drive-lugs sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-race-1 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-race-2 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-race-3 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-race-4 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-race-5 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-race-6 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-stop-1 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-stop-2 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-stop-3 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-stop-4 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-stop-5 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: contact fw-stop-6 sank no deeper than 0.1 mm</li><li class="">2 kg slips the clutch, not the gears: joint brake held together</li><li class="">2 kg slips the clutch, not the gears: joint brake-axle-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint cl-lift held together</li><li class="">2 kg slips the clutch, not the gears: joint cl-nut held together</li><li class="">2 kg slips the clutch, not the gears: joint cl-ring-on-disc held together</li><li class="">2 kg slips the clutch, not the gears: joint cl-shaft-on-carrier held together</li><li class="">2 kg slips the clutch, not the gears: joint cl-slip held together</li><li class="">2 kg slips the clutch, not the gears: joint coupler-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint drum held together</li><li class="">2 kg slips the clutch, not the gears: joint drum-screwed held together</li><li class="">2 kg slips the clutch, not the gears: joint end-plate-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint fw-base-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint fw-ring held together</li><li class="">2 kg slips the clutch, not the gears: joint fw-roll-1 held together</li><li class="">2 kg slips the clutch, not the gears: joint fw-roll-2 held together</li><li class="">2 kg slips the clutch, not the gears: joint fw-roll-3 held together</li><li class="">2 kg slips the clutch, not the gears: joint fw-roll-4 held together</li><li class="">2 kg slips the clutch, not the gears: joint fw-roll-5 held together</li><li class="">2 kg slips the clutch, not the gears: joint fw-roll-6 held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-case-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-crank-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-gear-18-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-gear-36-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-handle-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-high held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-input held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-lever held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-lid-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-low held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-output held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-plunger held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-rail held together</li><li class="">2 kg slips the clutch, not the gears: joint gb-ring held together</li><li class="">2 kg slips the clutch, not the gears: joint hook held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-axle-1-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-axle-2-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-axle-3-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-axle-4-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-carrier held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-cover-lock held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-housing-fix held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-planet-1 held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-planet-2 held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-planet-3 held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-planet-4 held together</li><li class="">2 kg slips the clutch, not the gears: joint pl-sun-fix held together</li><li class="">2 kg slips the clutch, not the gears: cl-slip reaches -8 by 0.3 s</li><li class="">2 kg slips the clutch, not the gears: hook stays between -1.583 and 0</li></ul></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A hand-cranked winch that lifts a 500 g weight on a cord, holds it when the crank is let go, and lowers it under control. Build it from the library: the two-speed gearbox for a fast and a slow lift, the planetary stage for the final reduction, the freewheel or a ratchet to hold the load, and the slip clutch so an overload slips instead of breaking a tooth. A release lever lets the load down slowly against a friction brake. Frame at most 200 mm on each side, crank not counted. Printed parts, bought springs, bought bearings and cord.
+
+Write the user's steps to lift, hold and lower the weight, as a numbered list, in the invention document.
+
+Prove the ratios from crank to drum in both speeds, every mesh within a gap of 0.2 to 0.5 mm, and that nothing overlaps in either speed. Give the crank force at a 60 mm crank radius for the 500 g load in each speed, by hand. In the physics sim, prove four things: the winch lifts the weight in low speed with the crank force you gave; let go, it holds the weight within 1 degree of the drum; with the release lever, the weight goes down at under 100 mm a second; and a 2 kg weight makes the slip clutch slip, not the gears.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Machine frame.** Origin on the main axis (gearbox output, planetary, clutch, drum and freewheel), midway between the gearbox case's end walls. +Z along the main axis from the crank end to the end plate. +Y up; gravity is −Y. +X across, towards the gearbox input shaft at (54, 0). The winch stands on its frame's bottom at y −70.
+
+**The train.**
+- Crank (`crank-arm-r60`, throw 60) on the gearbox input hex. Gearbox (library, turned so its shafts lie along Z and its lid faces up): low 18/54 = 1/3, high 36/36 = 1, neutral free. Output turns the opposite way to the input.
+- `hex-coupler-8-8` joins the gearbox output hex to the planetary sun hex (both are library 8.0 snap ends; the coupler's sockets are turned 30° to each other because the two hexes are).
+- Planetary stage (library, whole): ring fixed, sun in, carrier out, 1 + 60/20 = 4, same direction.
+- Slip clutch: the library disc, thrust washer, nut and spring on a new shaft, `clutch-shaft-z18-d48-hex8`, that pushes onto the carrier's hex. The disc drives the drum through `clutch-drive-ring-3l-d55`, clamped between the disc and the washer: its 36 ribs sit in the disc's flutes, its three lugs slide in three slots in the drum. So when the clutch slips, the disc and the drive ring lift 1.26 and the lugs slide in the slots; the drum stays put.
+- Drum (`winch-drum-r30`): a cup over the clutch, cord centre R30.0, screwed to the freewheel hub with three M3 countersunk screws. Its closed end carries the clutch shaft's Ø10 top journal (0.3), so the shaft line is held at both ends.
+- Freewheel (library base, ring, hub, six rollers and springs; no cap): base on the removable end plate, hub on the base's post. It is turned end for end (rotate (180, 0, 0)), so the drum turns freely in the lifting direction (+Z) and wedges to the ring in the lowering direction.
+- Brake: `release-lever-pad-l120` turns on a library `snap-axle-d6` in the end plate at (40, 44). A Ø8 pad on it presses the ring's Ø60 outside at the top. A close-wound spring from the lever (−50, 41) to a post on the plate (−50, −8) pulls the pad on with 44.3 N.
+
+Crank to drum: low = (54/18) × 4 = 12:1, high = (36/36) × 4 = 4:1. Lifting turns the drum positive about +Z, so the crank turns negative (counter-clockwise seen from the crank end). Hook travel 0.5236 mm per drum degree: 15.71 mm per crank turn in low, 47.12 mm in high.
+
+**What holds, what stops.**
+- **Hold.** Load torque turns the drum negative; the rollers wedge the hub to the ring; the pad holds the ring. The pad friction is self-energising in that direction (the pivot is 14 above the contact), and holds 266, 398 and 531 N·mm at μ 0.2, 0.3 and 0.4: always at least the clutch's crest torque at the same μ (197, 305, 531), so nothing the clutch lets the user lift can run away. 500 g is 148.3 N·mm.
+- **Overload.** Above about 264 N·mm at the clutch (μ 0.3), the disc climbs its teeth and clicks round every 20°. The gears never carry more than the clutch's crest torque. The drum is held meanwhile by the cord (the load) on one side and the freewheel and brake on the other.
+- **Lower.** Lift the release lever: the pad force falls, the ring slips under the pad, the load turns the drum, hub, rollers and ring together, and back-drives the clutch, planetary, gearbox and crank. Let go and the spring puts the pad back.
+- **Stops.** None on the drum, by design. Axially the drum is held between the hub's boss (0.3) and the clutch shaft's shoulder and nut (0.3).
+
+**Why lowering happens with the gearbox in gear.** In neutral the crank stays still, but the sim's contacts are planar: a contact between the dog ring and the low gear would act even with the ring slid clear. So the sim can only run the train in one gear, and the user steps lower in L, which is also the better way: the back-driven train adds 64 N·mm of friction and 7 times the inertia, so the lever is far less touchy. The crank turns backwards while lowering; the steps say hands off.
+
+**Numbers I chose.**
+- Cord centre R30.0 (barrel Ø58.5, cord Ø1.5, one layer, 31.8 of barrel: about 4 m of cord). The clutch window sets it: see Proof.
+- Clutch spring 8.0 N: the library spring (1.0 N/mm, free 32.0) at 24.0, with the nut's top face flush with the thread's end at z 52.0 (shaft frame). Each half turn of the nut is 1 N, about 33 N·mm.
+- Brake: pad Ø8.0 at (0, 34.3), 0.3 off the ring at the proof pose, touching at `brake` = +0.430°. Pivot (40, 44). Spring 1.0 N/mm, 17.4 N at 48.3 between anchors. Release force at the handle (120 from the pivot) 13.3 N.
+- Hook: a printed closed ring at the cord end, rated 2 kg, 3.8 g.
+- Running gaps 0.3 everywhere new, except the drum in the ring (0.5), the clutch teeth (0.145 proof gap on the flanks, the library's), the coupler face to the case (1.6), the crank's hub to the case (1.6) and the crank's arm to the case (9.6).
+- Crank Rev B: the arm is set 8.0 back from the hub's front face (arm z −52.9 to −46.9, hub −52.9 to −38.9, handle to −77.9). The 8.6 socket on the 8.0 hex, 6.0 deep, lets the crank tilt up to 0.6 / 6.0 = 0.1 rad, which moves the arm's end (R67) up to 6.7 along the axis. Rev A's arm was 1.6 from the case, so a hand pushing on the handle tilted it into the case. Rev B's arm is 9.6 away: 2.9 left at full tilt. The hub tilts 0.9 at R9 against its 1.6. The socket keeps the library 8.6 interface; tightening it would halve the tilt but risk a printed hole too tight for the hex.
+
+**Axial stack on the main axis (machine z).** Gearbox case −37.3 to 37.3; gearbox output hex 38.6 to 46.2; coupler 38.9 to 54.5 (sockets 38.9 to 44.9 and 48.5 to 54.5); planetary 54.8 (back face) to 79.1 (cover front face); carrier hex 79.1 to 86.7; clutch shaft 79.4 to 134.7 (teeth crests 86.84, thread 99.4 to 131.4, top journal to 134.7); disc root plane 87.2; drive ring wall 92.4 to 94.4, skirt and lugs from 88.4; washer 94.6 to 97.98; nut 121.4 to 131.4; drum mouth 87.9, cord surface 94.7 to 126.5, inner end face 131.7, seat face 135.2; freewheel hub 135.2 to 149.3, ring 133.7 to 150.0, base 150.3 to 154.3; end plate 154.3 to 160.3. Frame −37.3 to 160.3: 197.6.
+
+**Sizes.** X −80.0 (release lever handle) to 90.5 (gearbox pocket rim): 170.5. Y −70.0 (frame bottom) to 76.6 (gearbox shift knob): 146.6. Z 197.6. The crank (throw 60, handle to y −65) is not counted; the cord and hook hang outside the frame.
+
+**Assembly order** (matches the motion test's `assembly`).
+1. Planetary stage, assembled as in the library and its cover locked, drops into the frame's saddle with its bottom bayonet entry window over the tab.
+2. Push the hex coupler onto the sun's hex from the gearbox side until it clicks.
+3. Gearbox, assembled as in the library (no pointer, no crank), in neutral: lower it into the pocket 10 mm short of the coupler, then slide it +Z until its output hex clicks into the coupler.
+4. Push the clutch shaft onto the carrier's hex until it clicks. Drop on the disc (teeth down, its marker groove over the shaft's marker), the drive ring (ribs into the flutes), the thrust washer (down the flats), the spring, and screw the nut down until its top is flush with the thread's end.
+5. On the bench: freewheel base into the end plate's rim; ring into the base; hub onto the post; a spring into each slot and a roller into each wedge (as in the library); drum onto the hub, three M3 × 10 countersunk screws from inside the drum. Release lever onto the plate; snap axle in from the outer face until it clicks; hook the brake spring between the lever's hole and the post.
+6. Slide the end plate's foot between the frame's rails from +Z: the drum's slots go over the drive ring's lugs (turn the drum to line them up) and its journal bore over the shaft's top journal. Two M3 × 8 screws through the foot.
+7. Push the crank onto the input hex, arm down, until it clicks.
+8. Tie the cord through the drum's cord hole (knot inside), wind two turns, tie the hook on.
+
+**Printing.** Frame on its bottom (197.6 long: lengthwise on a 200 bed). End plate on its outer face. Drum on its mouth, closed end up. Coupler, drive ring, clutch shaft, lever, crank and hook flat as their specs say. Supports only under the crank's arm (tree supports, 8.0 tall, on a face that runs 9.6 clear of everything); none anywhere else. 0.12 layers on the clutch teeth and thread.
+
+**Demo finish.** No digits on the new parts. The gearbox lid's engraved L, N and H may be hand-painted on their visible faces only, matte white on grey, as in the library gearbox; keep paint off the lever's running faces. Cosmetic only; every mechanical tolerance still applies. Colours: frame and end plate grey, crank orange, drum white, drive ring yellow, release lever black, hook orange; the library blocks keep their colours.
+
+**Choices I made without the human.**
+- Freewheel, not the ratchet: the library ratchet can turn back up to 4.7° before it catches; at the drum that misses the 1° hold. The freewheel has no steps.
+- Hold after the clutch (freewheel and brake on the drum), so an overload makes the clutch slip with the load still held, instead of letting the load run down through a slipping clutch.
+- The friction brake works on the freewheel's ring, so one brake does both jobs: it holds (through the wedged rollers) and it lowers (by slipping).
+- Brake sized to hold the clutch's crest torque at μ 0.4 (1.8 kg on the cord), not 2 kg: holding 2 kg at μ 0.2 would need 3× the pad force and a 30 N pull on the lever. So the 2 kg overload test starts with the weight on the floor, which is also how an overload happens in use.
+- Lower in L with hands off the crank, not in neutral (see Mechanism).
+- Cord centre R30: the clutch window (lift 500 g at μ 0.2, slip under 2 kg at μ 0.4) needs R 26 to 33 with the library spring at 8 N.
+- A new clutch shaft (hex socket, round journal under the disc, thread stopped at z 52, top journal) rather than a revision of the library one: the library slip clutch keeps its shaft.
+- New crank `crank-arm-r60`: the brief asks for a 60 mm crank radius; the library crank is 35.
+- Screws: the reused blocks already need screws (gearbox lid) and steel rollers (freewheel); I added three M3 countersunk screws (drum to hub, in the holes the library cap used) and two M3 × 8 (end plate). The end plate must come off for assembly.
+- No ball bearings beyond the gearbox's four: the planetary and freewheel run on printed journals in the library, and the loads here are under the library's (cord pull 4.9 N in use).</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'y', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

@@ -1,0 +1,3761 @@
+{
+  "name": "hand-winch",
+  "parts": [
+    {
+      "name": "winch-frame",
+      "step": "parts/winch-frame-200/winch-frame-200.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/winch-frame-200/winch-frame-200.glb"
+    },
+    {
+      "name": "end-plate",
+      "step": "parts/winch-end-plate/winch-end-plate.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          154.29999999999998
+        ]
+      },
+      "glb": "../../parts/winch-end-plate/winch-end-plate.glb"
+    },
+    {
+      "name": "gb-case",
+      "step": "parts/gearbox-case-75x135/gearbox-case-75x135.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          -90,
+          -90
+        ]
+      },
+      "glb": "../../parts/gearbox-case-75x135/gearbox-case-75x135.glb"
+    },
+    {
+      "name": "gb-lid",
+      "step": "parts/gearbox-lid-75x135/gearbox-lid-75x135.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          -90,
+          -90
+        ]
+      },
+      "glb": "../../parts/gearbox-lid-75x135/gearbox-lid-75x135.glb"
+    },
+    {
+      "name": "gb-input-shaft",
+      "step": "parts/key-shaft-d12-hex8-l80/key-shaft-d12-hex8-l80.step",
+      "place": {
+        "translate": [
+          54,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          -90
+        ]
+      },
+      "glb": "../../parts/key-shaft-d12-hex8-l80/key-shaft-d12-hex8-l80.glb"
+    },
+    {
+      "name": "gb-gear-18",
+      "step": "parts/spur-gear-m1p5-z18-keyed/spur-gear-m1p5-z18-keyed.step",
+      "place": {
+        "translate": [
+          54,
+          0,
+          -26
+        ],
+        "rotate": [
+          0,
+          0,
+          -90
+        ]
+      },
+      "glb": "../../parts/spur-gear-m1p5-z18-keyed/spur-gear-m1p5-z18-keyed.glb"
+    },
+    {
+      "name": "gb-gear-36-drum",
+      "step": "parts/spur-gear-m1p5-z36-gate-drum/spur-gear-m1p5-z36-gate-drum.step",
+      "place": {
+        "translate": [
+          54,
+          0,
+          -15.7
+        ],
+        "rotate": [
+          0,
+          0,
+          -90
+        ]
+      },
+      "glb": "../../parts/spur-gear-m1p5-z36-gate-drum/spur-gear-m1p5-z36-gate-drum.glb"
+    },
+    {
+      "name": "gb-output-shaft",
+      "step": "parts/twin-key-shaft-d16-hex8-l80/twin-key-shaft-d16-hex8-l80.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          -108.4373
+        ]
+      },
+      "glb": "../../parts/twin-key-shaft-d16-hex8-l80/twin-key-shaft-d16-hex8-l80.glb"
+    },
+    {
+      "name": "gb-low-gear",
+      "step": "parts/dog-gear-m1p5-z54/dog-gear-m1p5-z54.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          -26
+        ],
+        "rotate": [
+          0,
+          0,
+          -90
+        ]
+      },
+      "glb": "../../parts/dog-gear-m1p5-z54/dog-gear-m1p5-z54.glb"
+    },
+    {
+      "name": "gb-high-gear",
+      "step": "parts/dog-gear-m1p5-z36/dog-gear-m1p5-z36.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          12
+        ],
+        "rotate": [
+          0,
+          0,
+          -90
+        ]
+      },
+      "glb": "../../parts/dog-gear-m1p5-z36/dog-gear-m1p5-z36.glb"
+    },
+    {
+      "name": "gb-dog-ring",
+      "step": "parts/dog-ring-3d-r20/dog-ring-3d-r20.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          -108.4373
+        ]
+      },
+      "glb": "../../parts/dog-ring-3d-r20/dog-ring-3d-r20.glb"
+    },
+    {
+      "name": "gb-rail",
+      "step": "parts/shift-rail-fork-gate/shift-rail-fork-gate.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          -90,
+          -90
+        ]
+      },
+      "glb": "../../parts/shift-rail-fork-gate/shift-rail-fork-gate.glb"
+    },
+    {
+      "name": "gb-sector",
+      "step": "parts/lever-pinion-m1-z30-hex8/lever-pinion-m1-z30-hex8.step",
+      "place": {
+        "translate": [
+          46,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          -90,
+          -90
+        ]
+      },
+      "glb": "../../parts/lever-pinion-m1-z30-hex8/lever-pinion-m1-z30-hex8.glb"
+    },
+    {
+      "name": "gb-handle",
+      "step": "parts/detent-lever-3pos-r16/detent-lever-3pos-r16.step",
+      "place": {
+        "translate": [
+          46,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          -90,
+          -90
+        ]
+      },
+      "glb": "../../parts/detent-lever-3pos-r16/detent-lever-3pos-r16.glb"
+    },
+    {
+      "name": "gb-plunger",
+      "step": "parts/detent-plunger-10x9/detent-plunger-10x9.step",
+      "place": {
+        "translate": [
+          46,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          -90,
+          -90
+        ]
+      },
+      "glb": "../../parts/detent-plunger-10x9/detent-plunger-10x9.glb"
+    },
+    {
+      "name": "gb-crank",
+      "step": "parts/crank-arm-r60/crank-arm-r60.step",
+      "place": {
+        "translate": [
+          54,
+          0,
+          -38.9
+        ],
+        "rotate": [
+          0,
+          0,
+          -90
+        ]
+      },
+      "glb": "../../parts/crank-arm-r60/crank-arm-r60.glb"
+    },
+    {
+      "name": "hex-coupler",
+      "step": "parts/hex-coupler-8-8/hex-coupler-8-8.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          38.9
+        ],
+        "rotate": [
+          0,
+          0,
+          -18.4373
+        ]
+      },
+      "glb": "../../parts/hex-coupler-8-8/hex-coupler-8-8.glb"
+    },
+    {
+      "name": "pl-housing",
+      "step": "parts/ring-housing-m1p25-z60-stub-d80/ring-housing-m1p25-z60-stub-d80.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          54.8
+        ],
+        "rotate": [
+          0,
+          0,
+          60
+        ]
+      },
+      "glb": "../../parts/ring-housing-m1p25-z60-stub-d80/ring-housing-m1p25-z60-stub-d80.glb"
+    },
+    {
+      "name": "pl-sun-shaft",
+      "step": "parts/sun-shaft-m1p25-z20-stub/sun-shaft-m1p25-z20-stub.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          54.8
+        ],
+        "rotate": [
+          0,
+          0,
+          41.5627
+        ]
+      },
+      "glb": "../../parts/sun-shaft-m1p25-z20-stub/sun-shaft-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "pl-planet-gear-1",
+      "step": "parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.step",
+      "place": {
+        "translate": [
+          14.1994,
+          20.5761,
+          60.8
+        ],
+        "rotate": [
+          0,
+          0,
+          69.2187
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "pl-planet-gear-2",
+      "step": "parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.step",
+      "place": {
+        "translate": [
+          -20.5761,
+          14.1994,
+          60.8
+        ],
+        "rotate": [
+          0,
+          0,
+          69.2187
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "pl-planet-gear-3",
+      "step": "parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.step",
+      "place": {
+        "translate": [
+          -14.1994,
+          -20.5761,
+          60.8
+        ],
+        "rotate": [
+          0,
+          0,
+          69.2187
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "pl-planet-gear-4",
+      "step": "parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.step",
+      "place": {
+        "translate": [
+          20.5761,
+          -14.1994,
+          60.8
+        ],
+        "rotate": [
+          0,
+          0,
+          69.2187
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z20-stub/planet-gear-m1p25-z20-stub.glb"
+    },
+    {
+      "name": "pl-planet-carrier",
+      "step": "parts/planet-carrier-4p-r25/planet-carrier-4p-r25.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          69.5
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.glb"
+    },
+    {
+      "name": "pl-axle-1",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          14.1994,
+          20.5761,
+          73.8
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "pl-axle-2",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          -20.5761,
+          14.1994,
+          73.8
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "pl-axle-3",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          -14.1994,
+          -20.5761,
+          73.8
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "pl-axle-4",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          20.5761,
+          -14.1994,
+          73.8
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "pl-twist-cover",
+      "step": "parts/twist-cover-d80/twist-cover-d80.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          76.1
+        ],
+        "rotate": [
+          0,
+          0,
+          60
+        ]
+      },
+      "glb": "../../parts/twist-cover-d80/twist-cover-d80.glb"
+    },
+    {
+      "name": "cl-shaft",
+      "step": "parts/clutch-shaft-z18-d48-hex8/clutch-shaft-z18-d48-hex8.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          79.4
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/clutch-shaft-z18-d48-hex8/clutch-shaft-z18-d48-hex8.glb"
+    },
+    {
+      "name": "cl-disc",
+      "step": "parts/clutch-disc-z18-d48/clutch-disc-z18-d48.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          87.2
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/clutch-disc-z18-d48/clutch-disc-z18-d48.glb"
+    },
+    {
+      "name": "cl-drive-ring",
+      "step": "parts/clutch-drive-ring-3l-d55/clutch-drive-ring-3l-d55.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          92.4
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/clutch-drive-ring-3l-d55/clutch-drive-ring-3l-d55.glb"
+    },
+    {
+      "name": "cl-washer",
+      "step": "parts/thrust-washer-dd14-d24/thrust-washer-dd14-d24.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          94.6
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/thrust-washer-dd14-d24/thrust-washer-dd14-d24.glb"
+    },
+    {
+      "name": "cl-nut",
+      "step": "parts/adjust-nut-m14p2-d30/adjust-nut-m14p2-d30.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          121.4
+        ],
+        "rotate": [
+          0,
+          0,
+          55.3907
+        ]
+      },
+      "glb": "../../parts/adjust-nut-m14p2-d30/adjust-nut-m14p2-d30.glb"
+    },
+    {
+      "name": "fw-base",
+      "step": "parts/freewheel-base-d70/freewheel-base-d70.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          154.3
+        ],
+        "rotate": [
+          180,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/freewheel-base-d70/freewheel-base-d70.glb"
+    },
+    {
+      "name": "fw-ring",
+      "step": "parts/freewheel-ring-d60/freewheel-ring-d60.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          150
+        ],
+        "rotate": [
+          180,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/freewheel-ring-d60/freewheel-ring-d60.glb"
+    },
+    {
+      "name": "fw-hub",
+      "step": "parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          149.3
+        ],
+        "rotate": [
+          180,
+          0,
+          -4.6093
+        ]
+      },
+      "glb": "../../parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.glb"
+    },
+    {
+      "name": "fw-roller-1",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          22.3774,
+          -1.8041,
+          147.5
+        ],
+        "rotate": [
+          180,
+          0,
+          -4.6093
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "fw-roller-2",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          9.6263,
+          -20.2815,
+          147.5
+        ],
+        "rotate": [
+          180,
+          0,
+          -4.6093
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "fw-roller-3",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -12.7511,
+          -18.4774,
+          147.5
+        ],
+        "rotate": [
+          180,
+          0,
+          -4.6093
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "fw-roller-4",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -22.3774,
+          1.8041,
+          147.5
+        ],
+        "rotate": [
+          180,
+          0,
+          -4.6093
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "fw-roller-5",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -9.6263,
+          20.2815,
+          147.5
+        ],
+        "rotate": [
+          180,
+          0,
+          -4.6093
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "fw-roller-6",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          12.7511,
+          18.4774,
+          147.5
+        ],
+        "rotate": [
+          180,
+          0,
+          -4.6093
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "drum-barrel",
+      "step": "parts/winch-drum-r30/winch-drum-r30.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          135.2
+        ],
+        "rotate": [
+          0,
+          0,
+          -4.6093
+        ]
+      },
+      "glb": "../../parts/winch-drum-r30/winch-drum-r30.glb"
+    },
+    {
+      "name": "brake-axle",
+      "step": "parts/snap-axle-d6/snap-axle-d6.step",
+      "place": {
+        "translate": [
+          40,
+          44,
+          158
+        ],
+        "rotate": [
+          180,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6/snap-axle-d6.glb"
+    },
+    {
+      "name": "release-lever",
+      "step": "parts/release-lever-pad-l120/release-lever-pad-l120.step",
+      "place": {
+        "translate": [
+          40,
+          44,
+          153.99999999999997
+        ]
+      },
+      "glb": "../../parts/release-lever-pad-l120/release-lever-pad-l120.glb"
+    },
+    {
+      "name": "load-hook",
+      "step": "parts/load-hook-2kg/load-hook-2kg.step",
+      "place": {
+        "translate": [
+          30,
+          -150,
+          110.5
+        ]
+      },
+      "glb": "../../parts/load-hook-2kg/load-hook-2kg.glb"
+    }
+  ],
+  "joints": [
+    {
+      "name": "end-plate-fix",
+      "type": "rigid",
+      "a": {
+        "part": "winch-frame",
+        "point": [
+          0,
+          0,
+          154.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "end-plate",
+        "point": [
+          0,
+          0,
+          154.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-case-fix",
+      "type": "rigid",
+      "a": {
+        "part": "winch-frame",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-case",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-lid-fix",
+      "type": "rigid",
+      "a": {
+        "part": "gb-case",
+        "point": [
+          0,
+          46.3,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "gb-lid",
+        "point": [
+          0,
+          46.3,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "gb-input",
+      "type": "revolute",
+      "a": {
+        "part": "gb-case",
+        "point": [
+          54,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-input-shaft",
+        "point": [
+          54,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-gear-18-fix",
+      "type": "rigid",
+      "a": {
+        "part": "gb-input-shaft",
+        "point": [
+          54,
+          0,
+          -26
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-gear-18",
+        "point": [
+          54,
+          0,
+          -26
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-gear-36-fix",
+      "type": "rigid",
+      "a": {
+        "part": "gb-input-shaft",
+        "point": [
+          54,
+          0,
+          -15.7
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-gear-36-drum",
+        "point": [
+          54,
+          0,
+          -15.7
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-crank-fix",
+      "type": "rigid",
+      "a": {
+        "part": "gb-input-shaft",
+        "point": [
+          54,
+          0,
+          -38.9
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-crank",
+        "point": [
+          54,
+          0,
+          -38.9
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-output",
+      "type": "revolute",
+      "a": {
+        "part": "gb-case",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-output-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-low",
+      "type": "revolute",
+      "a": {
+        "part": "gb-case",
+        "point": [
+          0,
+          0,
+          -26
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-low-gear",
+        "point": [
+          0,
+          0,
+          -26
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-high",
+      "type": "revolute",
+      "a": {
+        "part": "gb-case",
+        "point": [
+          0,
+          0,
+          12
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-high-gear",
+        "point": [
+          0,
+          0,
+          12
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-ring",
+      "type": "slider",
+      "a": {
+        "part": "gb-output-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-dog-ring",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-rail",
+      "type": "slider",
+      "a": {
+        "part": "gb-case",
+        "point": [
+          27,
+          42,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "gb-rail",
+        "point": [
+          27,
+          42,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "gb-lever",
+      "type": "revolute",
+      "a": {
+        "part": "gb-case",
+        "point": [
+          46,
+          42,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "gb-sector",
+        "point": [
+          46,
+          42,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "gb-handle-fix",
+      "type": "rigid",
+      "a": {
+        "part": "gb-sector",
+        "point": [
+          46,
+          55.6,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "gb-handle",
+        "point": [
+          46,
+          55.6,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "gb-plunger",
+      "type": "slider",
+      "a": {
+        "part": "gb-case",
+        "point": [
+          70,
+          56.1,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "gb-plunger",
+        "point": [
+          70,
+          56.1,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "coupler-fix",
+      "type": "rigid",
+      "a": {
+        "part": "gb-output-shaft",
+        "point": [
+          0,
+          0,
+          38.9
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "hex-coupler",
+        "point": [
+          0,
+          0,
+          38.9
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-housing-fix",
+      "type": "rigid",
+      "a": {
+        "part": "winch-frame",
+        "point": [
+          0,
+          0,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-housing",
+        "point": [
+          0,
+          0,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-sun-fix",
+      "type": "rigid",
+      "a": {
+        "part": "hex-coupler",
+        "point": [
+          0,
+          0,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-sun-shaft",
+        "point": [
+          0,
+          0,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-cover-lock",
+      "type": "rigid",
+      "a": {
+        "part": "pl-housing",
+        "point": [
+          0,
+          0,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.5,
+          0.866,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-twist-cover",
+        "point": [
+          0,
+          0,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.5,
+          0.866,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-carrier",
+      "type": "revolute",
+      "a": {
+        "part": "pl-housing",
+        "point": [
+          0,
+          0,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.5,
+          0.866,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-planet-carrier",
+        "point": [
+          0,
+          0,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.5,
+          0.866,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-axle-1-fix",
+      "type": "rigid",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          14.1994,
+          20.5761,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-axle-1",
+        "point": [
+          14.1994,
+          20.5761,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-axle-2-fix",
+      "type": "rigid",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          -20.5761,
+          14.1994,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-axle-2",
+        "point": [
+          -20.5761,
+          14.1994,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-axle-3-fix",
+      "type": "rigid",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          -14.1994,
+          -20.5761,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-axle-3",
+        "point": [
+          -14.1994,
+          -20.5761,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-axle-4-fix",
+      "type": "rigid",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          20.5761,
+          -14.1994,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-axle-4",
+        "point": [
+          20.5761,
+          -14.1994,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-planet-1",
+      "type": "revolute",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          14.1994,
+          20.5761,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-planet-gear-1",
+        "point": [
+          14.1994,
+          20.5761,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-planet-2",
+      "type": "revolute",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          -20.5761,
+          14.1994,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-planet-gear-2",
+        "point": [
+          -20.5761,
+          14.1994,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-planet-3",
+      "type": "revolute",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          -14.1994,
+          -20.5761,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-planet-gear-3",
+        "point": [
+          -14.1994,
+          -20.5761,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pl-planet-4",
+      "type": "revolute",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          20.5761,
+          -14.1994,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "pl-planet-gear-4",
+        "point": [
+          20.5761,
+          -14.1994,
+          54.8
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cl-shaft-on-carrier",
+      "type": "rigid",
+      "a": {
+        "part": "pl-planet-carrier",
+        "point": [
+          0,
+          0,
+          79.4
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "cl-shaft",
+        "point": [
+          0,
+          0,
+          79.4
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cl-lift",
+      "type": "slider",
+      "a": {
+        "part": "cl-shaft",
+        "point": [
+          0,
+          0,
+          94.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "cl-washer",
+        "point": [
+          0,
+          0,
+          94.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cl-slip",
+      "type": "revolute",
+      "a": {
+        "part": "cl-washer",
+        "point": [
+          0,
+          0,
+          94.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "cl-disc",
+        "point": [
+          0,
+          0,
+          94.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cl-ring-on-disc",
+      "type": "rigid",
+      "a": {
+        "part": "cl-disc",
+        "point": [
+          0,
+          0,
+          92.4
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "cl-drive-ring",
+        "point": [
+          0,
+          0,
+          92.4
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cl-nut",
+      "type": "slider",
+      "a": {
+        "part": "cl-shaft",
+        "point": [
+          0,
+          0,
+          121.4
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      },
+      "b": {
+        "part": "cl-nut",
+        "point": [
+          0,
+          0,
+          121.4
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          0.568,
+          0.823,
+          0
+        ]
+      }
+    },
+    {
+      "name": "fw-base-fix",
+      "type": "rigid",
+      "a": {
+        "part": "end-plate",
+        "point": [
+          0,
+          0,
+          154.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "fw-base",
+        "point": [
+          0,
+          0,
+          154.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "drum",
+      "type": "revolute",
+      "a": {
+        "part": "fw-base",
+        "point": [
+          0,
+          0,
+          149.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "fw-hub",
+        "point": [
+          0,
+          0,
+          149.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "fw-ring",
+      "type": "revolute",
+      "a": {
+        "part": "fw-base",
+        "point": [
+          0,
+          0,
+          150
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "fw-ring",
+        "point": [
+          0,
+          0,
+          150
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "fw-roll-1",
+      "type": "slider",
+      "a": {
+        "part": "fw-hub",
+        "point": [
+          22.3774,
+          -1.8041,
+          141.5
+        ],
+        "z": [
+          0.2522,
+          0.9677,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "b": {
+        "part": "fw-roller-1",
+        "point": [
+          22.3774,
+          -1.8041,
+          141.5
+        ],
+        "z": [
+          0.2522,
+          0.9677,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "fw-roll-2",
+      "type": "slider",
+      "a": {
+        "part": "fw-hub",
+        "point": [
+          9.6263,
+          -20.2815,
+          141.5
+        ],
+        "z": [
+          0.9641,
+          0.2654,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "b": {
+        "part": "fw-roller-2",
+        "point": [
+          9.6263,
+          -20.2815,
+          141.5
+        ],
+        "z": [
+          0.9641,
+          0.2654,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "fw-roll-3",
+      "type": "slider",
+      "a": {
+        "part": "fw-hub",
+        "point": [
+          -12.7511,
+          -18.4774,
+          141.5
+        ],
+        "z": [
+          0.7119,
+          -0.7023,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "b": {
+        "part": "fw-roller-3",
+        "point": [
+          -12.7511,
+          -18.4774,
+          141.5
+        ],
+        "z": [
+          0.7119,
+          -0.7023,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "fw-roll-4",
+      "type": "slider",
+      "a": {
+        "part": "fw-hub",
+        "point": [
+          -22.3774,
+          1.8041,
+          141.5
+        ],
+        "z": [
+          -0.2522,
+          -0.9677,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "b": {
+        "part": "fw-roller-4",
+        "point": [
+          -22.3774,
+          1.8041,
+          141.5
+        ],
+        "z": [
+          -0.2522,
+          -0.9677,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "fw-roll-5",
+      "type": "slider",
+      "a": {
+        "part": "fw-hub",
+        "point": [
+          -9.6263,
+          20.2815,
+          141.5
+        ],
+        "z": [
+          -0.9641,
+          -0.2654,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "b": {
+        "part": "fw-roller-5",
+        "point": [
+          -9.6263,
+          20.2815,
+          141.5
+        ],
+        "z": [
+          -0.9641,
+          -0.2654,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "fw-roll-6",
+      "type": "slider",
+      "a": {
+        "part": "fw-hub",
+        "point": [
+          12.7511,
+          18.4774,
+          141.5
+        ],
+        "z": [
+          -0.7119,
+          0.7023,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "b": {
+        "part": "fw-roller-6",
+        "point": [
+          12.7511,
+          18.4774,
+          141.5
+        ],
+        "z": [
+          -0.7119,
+          0.7023,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "drum-screwed",
+      "type": "rigid",
+      "a": {
+        "part": "fw-hub",
+        "point": [
+          0,
+          0,
+          135.2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "drum-barrel",
+        "point": [
+          0,
+          0,
+          135.2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "brake-axle-fix",
+      "type": "rigid",
+      "a": {
+        "part": "end-plate",
+        "point": [
+          40,
+          44,
+          154.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "brake-axle",
+        "point": [
+          40,
+          44,
+          154.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "brake",
+      "type": "revolute",
+      "a": {
+        "part": "end-plate",
+        "point": [
+          40,
+          44,
+          154
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "release-lever",
+        "point": [
+          40,
+          44,
+          154
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "hook",
+      "type": "slider",
+      "a": {
+        "part": "winch-frame",
+        "point": [
+          30,
+          -150,
+          110.5
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "load-hook",
+        "point": [
+          30,
+          -150,
+          110.5
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "gb-low-mesh",
+      "a": "gb-input",
+      "b": "gb-low",
+      "ratio": -0.3333333333333333
+    },
+    {
+      "name": "gb-high-mesh",
+      "a": "gb-input",
+      "b": "gb-high",
+      "ratio": -1
+    },
+    {
+      "name": "gb-rack",
+      "a": "gb-rail",
+      "b": "gb-lever",
+      "ratio": 3.8197186342
+    },
+    {
+      "name": "gb-fork",
+      "a": "gb-rail",
+      "b": "gb-ring",
+      "ratio": 1
+    },
+    {
+      "name": "pl-sun-to-carrier",
+      "a": "gb-output",
+      "b": "pl-carrier",
+      "ratio": 0.25
+    },
+    {
+      "name": "pl-sun-to-planet-1",
+      "a": "gb-output",
+      "b": "pl-planet-1",
+      "ratio": -0.75
+    },
+    {
+      "name": "pl-sun-to-planet-2",
+      "a": "gb-output",
+      "b": "pl-planet-2",
+      "ratio": -0.75
+    },
+    {
+      "name": "pl-sun-to-planet-3",
+      "a": "gb-output",
+      "b": "pl-planet-3",
+      "ratio": -0.75
+    },
+    {
+      "name": "pl-sun-to-planet-4",
+      "a": "gb-output",
+      "b": "pl-planet-4",
+      "ratio": -0.75
+    },
+    {
+      "name": "cord",
+      "a": "drum",
+      "b": "hook",
+      "ratio": 0.52359878
+    }
+  ],
+  "drives": [
+    {
+      "name": "low-lift",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "gb-rail",
+          "points": [
+            [
+              0,
+              -4.5
+            ],
+            [
+              24,
+              -4.5
+            ]
+          ]
+        },
+        {
+          "joint": "gb-input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -1080
+            ]
+          ]
+        },
+        {
+          "joint": "gb-output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              360
+            ]
+          ]
+        },
+        {
+          "joint": "drum",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              90
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "high-lift",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "gb-rail",
+          "points": [
+            [
+              0,
+              4.5
+            ],
+            [
+              24,
+              4.5
+            ]
+          ]
+        },
+        {
+          "joint": "gb-input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -720
+            ]
+          ]
+        },
+        {
+          "joint": "gb-output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              720
+            ]
+          ]
+        },
+        {
+          "joint": "drum",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              180
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "low-clear",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "gb-rail",
+          "points": [
+            [
+              0,
+              -4.5
+            ],
+            [
+              24,
+              -4.5
+            ]
+          ]
+        },
+        {
+          "joint": "gb-input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -48
+            ]
+          ]
+        },
+        {
+          "joint": "gb-output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              16
+            ]
+          ]
+        },
+        {
+          "joint": "drum",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "high-clear",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "gb-rail",
+          "points": [
+            [
+              0,
+              4.5
+            ],
+            [
+              24,
+              4.5
+            ]
+          ]
+        },
+        {
+          "joint": "gb-input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -48
+            ]
+          ]
+        },
+        {
+          "joint": "gb-output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              48
+            ]
+          ]
+        },
+        {
+          "joint": "drum",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              12
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ratio": [
+      {
+        "drive": "gb-output",
+        "follow": "pl-carrier",
+        "at": [
+          0,
+          360,
+          720
+        ],
+        "ratio": 0.25,
+        "tolerance": 0.001
+      },
+      {
+        "drive": "drum",
+        "follow": "hook",
+        "at": [
+          0,
+          90,
+          180
+        ],
+        "ratio": 0.52359878,
+        "tolerance": 0.001
+      }
+    ],
+    "tracking": [
+      {
+        "study": "low-lift",
+        "parts": [
+          "gb-gear-18",
+          "gb-low-gear"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "gb-gear-36-drum",
+          "gb-high-gear"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "gb-dog-ring",
+          "gb-low-gear"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "pl-sun-shaft",
+          "pl-planet-gear-1"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "pl-planet-gear-1",
+          "pl-housing"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "pl-sun-shaft",
+          "pl-planet-gear-2"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "pl-planet-gear-2",
+          "pl-housing"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "pl-sun-shaft",
+          "pl-planet-gear-3"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "pl-planet-gear-3",
+          "pl-housing"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "pl-sun-shaft",
+          "pl-planet-gear-4"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "pl-planet-gear-4",
+          "pl-housing"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "cl-shaft",
+          "cl-disc"
+        ],
+        "gap": 0.145,
+        "tolerance": 0.02
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "cl-drive-ring",
+          "drum-barrel"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "drum-barrel",
+          "cl-shaft"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "low-lift",
+        "parts": [
+          "gb-rail",
+          "gb-sector"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "gb-gear-18",
+          "gb-low-gear"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "gb-gear-36-drum",
+          "gb-high-gear"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "gb-dog-ring",
+          "gb-high-gear"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "pl-sun-shaft",
+          "pl-planet-gear-1"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "pl-planet-gear-1",
+          "pl-housing"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "pl-sun-shaft",
+          "pl-planet-gear-2"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "pl-planet-gear-2",
+          "pl-housing"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "pl-sun-shaft",
+          "pl-planet-gear-3"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "pl-planet-gear-3",
+          "pl-housing"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "pl-sun-shaft",
+          "pl-planet-gear-4"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "pl-planet-gear-4",
+          "pl-housing"
+        ],
+        "gap": 0.35,
+        "tolerance": 0.15
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "cl-shaft",
+          "cl-disc"
+        ],
+        "gap": 0.145,
+        "tolerance": 0.02
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "cl-drive-ring",
+          "drum-barrel"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "drum-barrel",
+          "cl-shaft"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "high-lift",
+        "parts": [
+          "gb-rail",
+          "gb-sector"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03
+      }
+    ],
+    "studyClear": [
+      {
+        "study": "low-clear"
+      },
+      {
+        "study": "high-clear"
+      }
+    ]
+  },
+  "assembly": [
+    {
+      "part": "pl-housing",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "planetary stage, assembled and its cover locked, drops into the cradle: the bottom bayonet window onto the tab"
+    },
+    {
+      "part": "pl-sun-shaft",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-planet-gear-1",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-planet-gear-2",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-planet-gear-3",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-planet-gear-4",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-planet-carrier",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-axle-1",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-axle-2",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-axle-3",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-axle-4",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "pl-twist-cover",
+      "from": [
+        0,
+        100,
+        0
+      ],
+      "note": "with the planetary stage"
+    },
+    {
+      "part": "hex-coupler",
+      "from": [
+        0,
+        0,
+        -30
+      ],
+      "note": "coupler pushed onto the sun hex until it clicks"
+    },
+    {
+      "part": "gb-case",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "gearbox, assembled, lowered into its pocket 10 mm short of the coupler"
+    },
+    {
+      "part": "gb-lid",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-input-shaft",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-gear-18",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-gear-36-drum",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-output-shaft",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-low-gear",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-high-gear",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-dog-ring",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-rail",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-sector",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-handle",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-plunger",
+      "from": [
+        0,
+        100,
+        -10
+      ],
+      "to": [
+        0,
+        0,
+        -10
+      ],
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-case",
+      "note": "gearbox slides +Z: its output hex clicks into the coupler"
+    },
+    {
+      "part": "gb-lid",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-input-shaft",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-gear-18",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-gear-36-drum",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-output-shaft",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-low-gear",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-high-gear",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-dog-ring",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-rail",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-sector",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-handle",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "gb-plunger",
+      "note": "with the gearbox"
+    },
+    {
+      "part": "cl-shaft",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "clutch shaft pushed onto the carrier hex until it clicks"
+    },
+    {
+      "part": "cl-disc",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "disc over the shaft, teeth down, groove on the shaft crest"
+    },
+    {
+      "part": "cl-drive-ring",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "drive ring onto the disc, ribs in the flutes"
+    },
+    {
+      "part": "cl-washer",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "thrust washer down the flats; then the spring"
+    },
+    {
+      "part": "cl-nut",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "nut screwed down until its top is on the W line"
+    },
+    {
+      "part": "end-plate",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "end plate with the freewheel, drum and release lever slides on from +Z: slots over the lugs, journal into the drum wall; two M3 screws"
+    },
+    {
+      "part": "fw-base",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "fw-ring",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "fw-hub",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "fw-roller-1",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "fw-roller-2",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "fw-roller-3",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "fw-roller-4",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "fw-roller-5",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "fw-roller-6",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "drum-barrel",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "brake-axle",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "release-lever",
+      "from": [
+        0,
+        0,
+        70
+      ],
+      "note": "with the end plate"
+    },
+    {
+      "part": "gb-crank",
+      "from": [
+        0,
+        0,
+        -40
+      ],
+      "note": "crank pushed onto the input hex until it clicks"
+    },
+    {
+      "part": "load-hook",
+      "from": [
+        0,
+        -60,
+        0
+      ],
+      "note": "cord tied to the drum and the hook"
+    }
+  ]
+}

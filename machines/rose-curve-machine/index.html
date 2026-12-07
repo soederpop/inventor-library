@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rose-curve machine · the Inventor's library</title>
+<meta name="description" content="A machine that draws rose curves, r = R cos(kθ): flowers of 3, 4, 5 and 8 petals." />
+<meta property="og:title" content="Rose-curve machine · the Inventor's library" />
+<meta property="og:description" content="A machine that draws rose curves, r = R cos(kθ): flowers of 3, 4, 5 and 8 petals." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#42</span><span>a cam and a turntable, a flower set by one number</span></div>
+    <h1>Rose-curve machine</h1>
+    <p class="lede">A machine that draws rose curves, r = R cos(kθ): flowers of 3, 4, 5 and 8 petals.</p>
+    <div class="box-facts"><div><b>74/74</b>proof checks pass</div><div><b>10</b>parts</div><div><b>9</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/rose-base-143x154/rose-base-143x154.glb" title="View in 3D"><img src="../../parts/rose-base-143x154/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-base-143x154 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-base-143x154/rose-base-143x154.glb">3D</button>
+    <a href="../../parts/rose-base-143x154/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-base-143x154/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-base-143x154/rose-base-143x154.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/rose-base-143x154/rose-base-143x154.step" download>STEP <small>63 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rose-turntable-m2-z36-r45/rose-turntable-m2-z36-r45.glb" title="View in 3D"><img src="../../parts/rose-turntable-m2-z36-r45/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-turntable-m2-z36-r45 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-turntable-m2-z36-r45/rose-turntable-m2-z36-r45.glb">3D</button>
+    <a href="../../parts/rose-turntable-m2-z36-r45/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-turntable-m2-z36-r45/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-turntable-m2-z36-r45/rose-turntable-m2-z36-r45.3mf" download>3MF <small>0.4 MB</small></a>
+    <a href="../../parts/rose-turntable-m2-z36-r45/rose-turntable-m2-z36-r45.step" download>STEP <small>2.4 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rose-cam-shaft-m2-z36-d12/rose-cam-shaft-m2-z36-d12.glb" title="View in 3D"><img src="../../parts/rose-cam-shaft-m2-z36-d12/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-cam-shaft-m2-z36-d12 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-cam-shaft-m2-z36-d12/rose-cam-shaft-m2-z36-d12.glb">3D</button>
+    <a href="../../parts/rose-cam-shaft-m2-z36-d12/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-cam-shaft-m2-z36-d12/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-cam-shaft-m2-z36-d12/rose-cam-shaft-m2-z36-d12.3mf" download>3MF <small>0.4 MB</small></a>
+    <a href="../../parts/rose-cam-shaft-m2-z36-d12/rose-cam-shaft-m2-z36-d12.step" download>STEP <small>2.5 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rose-rocker-13x65/rose-rocker-13x65.glb" title="View in 3D"><img src="../../parts/rose-rocker-13x65/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-rocker-13x65 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-rocker-13x65/rose-rocker-13x65.glb">3D</button>
+    <a href="../../parts/rose-rocker-13x65/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-rocker-13x65/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-rocker-13x65/rose-rocker-13x65.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/rose-rocker-13x65/rose-rocker-13x65.step" download>STEP <small>37 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rose-pen-slide-l132/rose-pen-slide-l132.glb" title="View in 3D"><img src="../../parts/rose-pen-slide-l132/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-pen-slide-l132 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-pen-slide-l132/rose-pen-slide-l132.glb">3D</button>
+    <a href="../../parts/rose-pen-slide-l132/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-pen-slide-l132/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-pen-slide-l132/rose-pen-slide-l132.3mf" download>3MF <small>79 KB</small></a>
+    <a href="../../parts/rose-pen-slide-l132/rose-pen-slide-l132.step" download>STEP <small>69 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/pen-sleeve-d9/pen-sleeve-d9.glb" title="View in 3D"><img src="../../parts/pen-sleeve-d9/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">pen-sleeve-d9 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../spirograph/">Spirograph</a></div>
+  <div class="files">
+    <button data-glb="../../parts/pen-sleeve-d9/pen-sleeve-d9.glb">3D</button>
+    <a href="../../parts/pen-sleeve-d9/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/pen-sleeve-d9/drawing.pdf" download>PDF</a>
+    <a href="../../parts/pen-sleeve-d9/pen-sleeve-d9.3mf" download>3MF <small>1.7 MB</small></a>
+    <a href="../../parts/pen-sleeve-d9/pen-sleeve-d9.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rose-cam-3p-d12/rose-cam-3p-d12.glb" title="View in 3D"><img src="../../parts/rose-cam-3p-d12/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-cam-3p-d12 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-cam-3p-d12/rose-cam-3p-d12.glb">3D</button>
+    <a href="../../parts/rose-cam-3p-d12/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-cam-3p-d12/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-cam-3p-d12/rose-cam-3p-d12.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/rose-cam-3p-d12/rose-cam-3p-d12.step" download>STEP <small>0.5 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rose-cam-4p-d12/rose-cam-4p-d12.glb" title="View in 3D"><img src="../../parts/rose-cam-4p-d12/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-cam-4p-d12 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-cam-4p-d12/rose-cam-4p-d12.glb">3D</button>
+    <a href="../../parts/rose-cam-4p-d12/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-cam-4p-d12/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-cam-4p-d12/rose-cam-4p-d12.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/rose-cam-4p-d12/rose-cam-4p-d12.step" download>STEP <small>0.4 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rose-cam-5p-d12/rose-cam-5p-d12.glb" title="View in 3D"><img src="../../parts/rose-cam-5p-d12/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-cam-5p-d12 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-cam-5p-d12/rose-cam-5p-d12.glb">3D</button>
+    <a href="../../parts/rose-cam-5p-d12/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-cam-5p-d12/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-cam-5p-d12/rose-cam-5p-d12.3mf" download>3MF <small>95 KB</small></a>
+    <a href="../../parts/rose-cam-5p-d12/rose-cam-5p-d12.step" download>STEP <small>0.4 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rose-cam-8p-d12/rose-cam-8p-d12.glb" title="View in 3D"><img src="../../parts/rose-cam-8p-d12/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rose-cam-8p-d12 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/rose-cam-8p-d12/rose-cam-8p-d12.glb">3D</button>
+    <a href="../../parts/rose-cam-8p-d12/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rose-cam-8p-d12/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rose-cam-8p-d12/rose-cam-8p-d12.3mf" download>3MF <small>79 KB</small></a>
+    <a href="../../parts/rose-cam-8p-d12/rose-cam-8p-d12.step" download>STEP <small>0.5 MB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> turntable drops onto the centre post; it rests on the post tip</li><li><b>2</b> cam shaft drops onto its post, gear teeth in mesh with the table gear</li><li><b>3</b> rocker drops onto its pivot post, nose and pin up; hold it towards +X</li><li><b>4</b> slide lowers onto the guide tongue, the rocker pin rising into its slot; hook the spring from the base post to the slide ear</li><li><b>5</b> pen sleeve drops into the slide hole and is bonded</li><li><b>6</b> first cam drops onto the D key and rests on the shoulder, beside the nose</li><li><b>7</b> next cam stacks on the key above it</li><li><b>8</b> next cam stacks on the key above it</li><li><b>9</b> next cam stacks on the key above it</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>74/74 pass</span></div><ul class="checks"><li class="">rose-rocker-13x65 and rose-cam-3p-d12 never overlap along figure-3p</li><li class="">rose-rocker-13x65 keeps a 0.05 mm gap to rose-cam-3p-d12 where they touch (±0.04)</li><li class="">rose-rocker-13x65 and rose-pen-slide-l132 never overlap along figure-3p</li><li class="">rose-rocker-13x65 keeps a 0.05 mm gap to rose-pen-slide-l132 where they touch (±0.04)</li><li class="">rose-rocker-13x65 and rose-cam-4p-d12 never overlap along figure-4p</li><li class="">rose-rocker-13x65 keeps a 0.05 mm gap to rose-cam-4p-d12 where they touch (±0.04)</li><li class="">rose-rocker-13x65 and rose-pen-slide-l132 never overlap along figure-4p</li><li class="">rose-rocker-13x65 keeps a 0.05 mm gap to rose-pen-slide-l132 where they touch (±0.04)</li><li class="">rose-rocker-13x65 and rose-cam-5p-d12 never overlap along figure-5p</li><li class="">rose-rocker-13x65 keeps a 0.05 mm gap to rose-cam-5p-d12 where they touch (±0.04)</li><li class="">rose-rocker-13x65 and rose-pen-slide-l132 never overlap along figure-5p</li><li class="">rose-rocker-13x65 keeps a 0.05 mm gap to rose-pen-slide-l132 where they touch (±0.04)</li><li class="">rose-rocker-13x65 and rose-cam-8p-d12 never overlap along figure-8p</li><li class="">rose-rocker-13x65 keeps a 0.05 mm gap to rose-cam-8p-d12 where they touch (±0.04)</li><li class="">rose-rocker-13x65 and rose-pen-slide-l132 never overlap along figure-8p</li><li class="">rose-rocker-13x65 keeps a 0.05 mm gap to rose-pen-slide-l132 where they touch (±0.04)</li><li class="">motion study clear-3p-1 checked every step</li><li class="">no part passes into another along clear-3p-1</li><li class="">motion study clear-3p-2 checked every step</li><li class="">no part passes into another along clear-3p-2</li><li class="">motion study clear-3p-3 checked every step</li><li class="">no part passes into another along clear-3p-3</li><li class="">motion study clear-3p-4 checked every step</li><li class="">no part passes into another along clear-3p-4</li><li class="">motion study clear-3p-5 checked every step</li><li class="">no part passes into another along clear-3p-5</li><li class="">motion study clear-4p-1 checked every step</li><li class="">no part passes into another along clear-4p-1</li><li class="">motion study clear-4p-2 checked every step</li><li class="">no part passes into another along clear-4p-2</li><li class="">motion study clear-4p-3 checked every step</li><li class="">no part passes into another along clear-4p-3</li><li class="">motion study clear-4p-4 checked every step</li><li class="">no part passes into another along clear-4p-4</li><li class="">motion study clear-4p-5 checked every step</li><li class="">no part passes into another along clear-4p-5</li><li class="">motion study clear-5p-1 checked every step</li><li class="">no part passes into another along clear-5p-1</li><li class="">motion study clear-5p-2 checked every step</li><li class="">no part passes into another along clear-5p-2</li><li class="">motion study clear-5p-3 checked every step</li><li class="">no part passes into another along clear-5p-3</li><li class="">motion study clear-5p-4 checked every step</li><li class="">no part passes into another along clear-5p-4</li><li class="">motion study clear-5p-5 checked every step</li><li class="">no part passes into another along clear-5p-5</li><li class="">motion study clear-8p-1 checked every step</li><li class="">no part passes into another along clear-8p-1</li><li class="">motion study clear-8p-2 checked every step</li><li class="">no part passes into another along clear-8p-2</li><li class="">motion study clear-8p-3 checked every step</li><li class="">no part passes into another along clear-8p-3</li><li class="">motion study clear-8p-4 checked every step</li><li class="">no part passes into another along clear-8p-4</li><li class="">motion study clear-8p-5 checked every step</li><li class="">no part passes into another along clear-8p-5</li><li class="">every exact measurement was complete</li><li class="">the motion test names the pen tip and the paper</li><li class="">trace rose 3 petals: the pen never goes more than 0.2 mm into the paper</li><li class="">trace rose 3 petals: the pen is down (within 0.2 mm of the paper) all the way</li><li class="">trace rose 3 petals: the figure closes (last point within 0.1 mm of the first)</li><li class="">trace rose 3 petals: every point is within 0.4 mm of the figure worked out by hand (361 points, same steps)</li><li class="">trace rose 4 petals: the pen never goes more than 0.2 mm into the paper</li><li class="">trace rose 4 petals: the pen is down (within 0.2 mm of the paper) all the way</li><li class="">trace rose 4 petals: the figure closes (last point within 0.1 mm of the first)</li><li class="">trace rose 4 petals: every point is within 0.4 mm of the figure worked out by hand (361 points, same steps)</li><li class="">trace rose 5 petals: the pen never goes more than 0.2 mm into the paper</li><li class="">trace rose 5 petals: the pen is down (within 0.2 mm of the paper) all the way</li><li class="">trace rose 5 petals: the figure closes (last point within 0.1 mm of the first)</li><li class="">trace rose 5 petals: every point is within 0.4 mm of the figure worked out by hand (361 points, same steps)</li><li class="">trace rose 8 petals: the pen never goes more than 0.2 mm into the paper</li><li class="">trace rose 8 petals: the pen is down (within 0.2 mm of the paper) all the way</li><li class="">trace rose 8 petals: the figure closes (last point within 0.1 mm of the first)</li><li class="">trace rose 8 petals: every point is within 0.4 mm of the figure worked out by hand (361 points, same steps)</li></ul></div>
+    <div class="parts"><div class="parts-title"><span>physics sim</span><span>19/19 pass</span></div><ul class="checks"><li class="">Godot ran every scenario</li><li class="">crank-5p: coupling table&gt;cam held within 1</li><li class="">crank-5p: contact nose-on-cam sank no deeper than 0.1 mm</li><li class="">crank-5p: contact pin-in-slot sank no deeper than 0.1 mm</li><li class="">crank-5p: joint cam held together</li><li class="">crank-5p: joint rocker held together</li><li class="">crank-5p: joint sleeve held together</li><li class="">crank-5p: joint slide held together</li><li class="">crank-5p: joint swap-3p held together</li><li class="">crank-5p: joint swap-4p held together</li><li class="">crank-5p: joint swap-5p held together</li><li class="">crank-5p: joint swap-8p held together</li><li class="">crank-5p: joint table held together</li><li class="">crank-5p: table reaches 350 by 3 s</li><li class="">crank-5p: table stays between -1 and 375</li><li class="">the motion test names the pen tip and the paper</li><li class="">trace sim rose 5 petals: the pen never goes more than 0.2 mm into the paper</li><li class="">trace sim rose 5 petals: the pen is down (within 0.2 mm of the paper) all the way</li><li class="">trace sim rose 5 petals: every pen-down point is within 0.45 mm of the figure worked out by hand</li></ul></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A machine that draws rose curves, r = R cos(kθ): flowers of 3, 4, 5 and 8 petals. A crank turns a paper turntable and, through gears, a cam; a follower on a slide carries the pen in and out along a radius of the table as the cam turns. Four cams, one per flower, swap on a keyed shaft. Give the gear ratio and each cam's profile from k, and say how many table turns each flower takes. Footprint at most 200 by 200 mm. Printed parts, a bought spring for the follower and a bought pen.
+
+Look up the rhodonea curve and why odd and even k give different petal counts before you design.
+
+**The drawing is the proof.** In the motion test, name the pen tip as a point `pen` on the part that holds the pen, and the part that carries the paper as `paper`. The factory samples the pen tip in the paper's frame along the drawing drive and writes `&lt;slug&gt;.trace.json` (points in order, each marked pen down or up) and `&lt;slug&gt;.trace.svg`. The pen is down where the tip is within 0.2 mm of the paper. These files are what the inventions page draws, so the drawing can be seen before anything is printed.
+
+Prove that the follower stays on each cam through a full figure and that nothing overlaps. For each of the four cams, sample the pen every degree of the table for the whole figure and prove every point is within 0.4 mm of the rose worked out by hand, with the petal count right. In the physics sim, crank at one table turn every 3 seconds and prove the follower stays on the cam: the gap never exceeds 0.1 mm.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Rose and table turns.** The pen moves on the slide's line through the table axis, pen x = R cos(k·table), R = 25. The paper turns under it by the table angle, so on the paper the pen draws r = 25 cos(kα): a radius that goes negative puts the pen on the other side of the centre, which is why the slide crosses the axis. For odd k, r(α + 180°) = −r(α), which is the same point, so the figure has k petals and closes after half a turn; the second half retraces it. For even k it does not repeat until 360°, and the negative lobes become k extra petals: 2k petals in one full turn.
+
+| Flower | Cam | k | Lobes on the cam | Table turns to draw it | Cam turns |
+|---|---|---|---|---|---|
+| 3 petals | rose-cam-3p-d12 | 3 | 3 | 1/2 (one full turn retraces it) | 1/2 |
+| 4 petals | rose-cam-4p-d12 | 2 | 2 | 1 | 1 |
+| 5 petals | rose-cam-5p-d12 | 5 | 5 | 1/2 (one full turn retraces it) | 1/2 |
+| 8 petals | rose-cam-8p-d12 | 4 | 4 | 1 | 1 |
+
+**Gear ratio: 1:1.** Table gear and cam-shaft gear are both module 2, 36 teeth (pitch Ø72, centre distance 72.0), the library's spur-gear-m2-z36 tooth form. The cam turns once per table turn, the other way (cam = −table). It has to be 1:1: one shaft and one ratio serve all four cams, and the lift must be a single-valued function of the cam angle, so k lobes per cam turn needs the cam at table speed. The direction does not matter because cos is even.
+
+**Why a lever.** A cam lift of ±25 mm with 5 lobes on a cam that fits the footprint gives a pressure angle near 60°. So the cam drives a rocker (pivot (45, 85), nose Ø8 at 13, drive pin Ø6 at 65, same side of the pivot): the nose moves ±5 mm, the pin ±25 mm. The pin works in a cross slot in the slide, so pen x = 65 sin β, β = asin(x / 65), from −22.62° to +22.62°. The slot takes up the pin's 5.0 mm sideways travel (y 20.0 to 25.0).
+
+**Cam profile from k.** In use the nose touches the cam (gap 0). For each table angle θ: pen x = 25 cos kθ, β = asin(x / 65), nose centre N = (45 + 13 sin β, 85 − 13 cos β). In the cam's own frame (turned −θ) the nose centre is q(θ) = Rot(θ)·(N − (0, 72)); that is the pitch curve, 40.0 to 50.0 from the cam axis, roughly 45 + 5 cos kψ. The cam outline is the inner envelope of the Ø8 nose circles along it: for each ray ψ from the axis, the first point where it meets one of those circles (computed every 0.02° of θ). Every cam runs from R36.013 to R46.010. The tables (1°) are in each cam's spec and in rose-curve-machine.design-check.json.
+
+| Cam | Worst pressure angle | Smallest convex radius of the outline |
+|---|---|---|
+| 3p (k 3) | 30.3° | 21.5 |
+| 4p (k 2) | 27.3° | 31.3 |
+| 5p (k 5) | 37.1° | 9.3 |
+| 8p (k 4) | 33.7° | 14.3 |
+
+37° is fine for a pivoted follower (the usual limit is 45°; 30° is the limit for a follower on a straight guide). No undercut: the nose radius 4 is below every convex radius.
+
+**Spring and stops.** An extension spring from the base post (55, −18) to the slide ear pulls the slide towards −X: 32 mm long with the pen at −25 (0.50 N), 82 mm at +25 (2.0 N). The largest pull is at the outer petal tips, which is exactly where the slide must turn back on its own. There are no stops: every joint turns or slides without end, and the cam alone sets where the follower is.
+
+**What holds what.** The table and cam shaft rest on their posts' tips. The rocker rests on a post shoulder and the slide on the tower top, both by gravity; the spring's pull is horizontal. The cam stack rests on the key shoulder.
+
+**Layers (z).** Base 0–5; gears 6–14; table disc 15–21, paper top 21.1; knob to 34; rocker arm 36–41; slide 42–48; working cam 49–57; stored cams 57.3–81.9; key top 83. The rocker passes over the knob and under the slide, and the slide passes under the cams. Nothing on the table side reaches into the cam column, and nothing in a cam layer reaches the pen line (cams stay above y 26.0, the pen holder below y 11.4).
+
+**Footprint.** Base 143 × 154. The overall machine spans x −48 to 147.3 (slide end with the pen at +25) and y −45 to 118: 195.3 × 163, inside 200 × 200.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

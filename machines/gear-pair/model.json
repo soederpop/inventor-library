@@ -1,0 +1,190 @@
+{
+  "name": "gear-pair",
+  "parts": [
+    {
+      "name": "twin-pin-plate",
+      "step": "parts/twin-pin-plate/twin-pin-plate.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/twin-pin-plate/twin-pin-plate.glb"
+    },
+    {
+      "name": "spur-gear-m2-z18",
+      "step": "parts/spur-gear-m2-z18/spur-gear-m2-z18.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          1.3
+        ]
+      },
+      "glb": "../../parts/spur-gear-m2-z18/spur-gear-m2-z18.glb"
+    },
+    {
+      "name": "spur-gear-m2-z36",
+      "step": "parts/spur-gear-m2-z36/spur-gear-m2-z36.step",
+      "place": {
+        "translate": [
+          54,
+          0,
+          1.3
+        ]
+      },
+      "glb": "../../parts/spur-gear-m2-z36/spur-gear-m2-z36.glb"
+    }
+  ],
+  "joints": [
+    {
+      "name": "drive",
+      "type": "revolute",
+      "a": {
+        "part": "twin-pin-plate",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "spur-gear-m2-z18",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "follow",
+      "type": "revolute",
+      "a": {
+        "part": "twin-pin-plate",
+        "point": [
+          54,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "spur-gear-m2-z36",
+        "point": [
+          54,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "mesh",
+      "a": "drive",
+      "b": "follow",
+      "ratio": -0.5
+    }
+  ],
+  "expect": {
+    "clear": [
+      {
+        "joint": "drive",
+        "from": 0,
+        "to": 360,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      },
+      {
+        "joint": "drive",
+        "from": -4,
+        "to": 21,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      },
+      {
+        "joint": "drive",
+        "from": -3,
+        "to": 22,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      },
+      {
+        "joint": "drive",
+        "from": -2,
+        "to": 23,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      },
+      {
+        "joint": "drive",
+        "from": -1,
+        "to": 24,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      }
+    ],
+    "ratio": [
+      {
+        "drive": "drive",
+        "follow": "follow",
+        "at": [
+          0,
+          30,
+          75,
+          120,
+          165,
+          210,
+          255,
+          300,
+          345,
+          360
+        ],
+        "ratio": -0.5,
+        "tolerance": 0.001
+      }
+    ]
+  }
+}

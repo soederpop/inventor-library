@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Crank automaton · the Inventor's library</title>
+<meta name="description" content="A small hand-crank automaton in a box that comes apart for assembly and closes with printed snap or twist-lock features." />
+<meta property="og:title" content="Crank automaton · the Inventor's library" />
+<meta property="og:description" content="A small hand-crank automaton in a box that comes apart for assembly and closes with printed snap or twist-lock features." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#20</span><span>everything together, three motions from one crank, in a case</span></div>
+    <h1>Crank automaton</h1>
+    <p class="lede">A small hand-crank automaton in a box that comes apart for assembly and closes with printed snap or twist-lock features.</p>
+    <div class="box-facts"><div><b>38/38</b>proof checks pass</div><div><b>14</b>parts</div><div><b>15</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/automaton-base-116/automaton-base-116.glb" title="View in 3D"><img src="../../parts/automaton-base-116/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">automaton-base-116 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/automaton-base-116/automaton-base-116.glb">3D</button>
+    <a href="../../parts/automaton-base-116/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/automaton-base-116/drawing.pdf" download>PDF</a>
+    <a href="../../parts/automaton-base-116/automaton-base-116.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/automaton-base-116/automaton-base-116.step" download>STEP <small>84 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/automaton-lid-116/automaton-lid-116.glb" title="View in 3D"><img src="../../parts/automaton-lid-116/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">automaton-lid-116 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/automaton-lid-116/automaton-lid-116.glb">3D</button>
+    <a href="../../parts/automaton-lid-116/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/automaton-lid-116/drawing.pdf" download>PDF</a>
+    <a href="../../parts/automaton-lid-116/automaton-lid-116.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/automaton-lid-116/automaton-lid-116.step" download>STEP <small>0.1 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/automaton-crankshaft/automaton-crankshaft.glb" title="View in 3D"><img src="../../parts/automaton-crankshaft/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">automaton-crankshaft <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/automaton-crankshaft/automaton-crankshaft.glb">3D</button>
+    <a href="../../parts/automaton-crankshaft/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/automaton-crankshaft/drawing.pdf" download>PDF</a>
+    <a href="../../parts/automaton-crankshaft/automaton-crankshaft.3mf" download>3MF <small>0.6 MB</small></a>
+    <a href="../../parts/automaton-crankshaft/automaton-crankshaft.step" download>STEP <small>0.9 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6-tip-px/snap-axle-d6-tip-px.glb" title="View in 3D"><img src="../../parts/snap-axle-d6-tip-px/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6-tip-px <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6-tip-px/snap-axle-d6-tip-px.glb">3D</button>
+    <a href="../../parts/snap-axle-d6-tip-px/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/snap-axle-d6-tip-px/drawing.pdf" download>PDF</a>
+    <a href="../../parts/snap-axle-d6-tip-px/snap-axle-d6-tip-px.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/snap-axle-d6-tip-px/snap-axle-d6-tip-px.step" download>STEP <small>44 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/automaton-coupler-c63/automaton-coupler-c63.glb" title="View in 3D"><img src="../../parts/automaton-coupler-c63/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">automaton-coupler-c63 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/automaton-coupler-c63/automaton-coupler-c63.glb">3D</button>
+    <a href="../../parts/automaton-coupler-c63/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/automaton-coupler-c63/drawing.pdf" download>PDF</a>
+    <a href="../../parts/automaton-coupler-c63/automaton-coupler-c63.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/automaton-coupler-c63/automaton-coupler-c63.step" download>STEP <small>25 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/geneva-driver-mitre-c32/geneva-driver-mitre-c32.glb" title="View in 3D"><img src="../../parts/geneva-driver-mitre-c32/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">geneva-driver-mitre-c32 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/geneva-driver-mitre-c32/geneva-driver-mitre-c32.glb">3D</button>
+    <a href="../../parts/geneva-driver-mitre-c32/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/geneva-driver-mitre-c32/drawing.pdf" download>PDF</a>
+    <a href="../../parts/geneva-driver-mitre-c32/geneva-driver-mitre-c32.3mf" download>3MF <small>1.5 MB</small></a>
+    <a href="../../parts/geneva-driver-mitre-c32/geneva-driver-mitre-c32.step" download>STEP <small>1.0 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/geneva-wheel-4-c32/geneva-wheel-4-c32.glb" title="View in 3D"><img src="../../parts/geneva-wheel-4-c32/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">geneva-wheel-4-c32 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/geneva-wheel-4-c32/geneva-wheel-4-c32.glb">3D</button>
+    <a href="../../parts/geneva-wheel-4-c32/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/geneva-wheel-4-c32/drawing.pdf" download>PDF</a>
+    <a href="../../parts/geneva-wheel-4-c32/geneva-wheel-4-c32.3mf" download>3MF <small>0.9 MB</small></a>
+    <a href="../../parts/geneva-wheel-4-c32/geneva-wheel-4-c32.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/turntable-r20-d8/turntable-r20-d8.glb" title="View in 3D"><img src="../../parts/turntable-r20-d8/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">turntable-r20-d8 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/turntable-r20-d8/turntable-r20-d8.glb">3D</button>
+    <a href="../../parts/turntable-r20-d8/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/turntable-r20-d8/drawing.pdf" download>PDF</a>
+    <a href="../../parts/turntable-r20-d8/turntable-r20-d8.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/turntable-r20-d8/turntable-r20-d8.step" download>STEP <small>25 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/automaton-body/automaton-body.glb" title="View in 3D"><img src="../../parts/automaton-body/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">automaton-body <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/automaton-body/automaton-body.glb">3D</button>
+    <a href="../../parts/automaton-body/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/automaton-body/drawing.pdf" download>PDF</a>
+    <a href="../../parts/automaton-body/automaton-body.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/automaton-body/automaton-body.step" download>STEP <small>70 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb" title="View in 3D"><img src="../../parts/snap-axle-d6-tip-down/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6-tip-down</div>
+  <div class="shared">also in <a href="../crank-gearbox/">Hand-crank 5:1 gearbox</a>, <a href="../universal-joint/">Universal joint</a>, <a href="../quick-return/">Quick-return mechanism</a>, <a href="../planetary-gearbox/">Planetary gearbox</a> and 2 more</div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb">3D</button>
+    
+    
+    <a href="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/automaton-pushrod-l69/automaton-pushrod-l69.glb" title="View in 3D"><img src="../../parts/automaton-pushrod-l69/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">automaton-pushrod-l69 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/automaton-pushrod-l69/automaton-pushrod-l69.glb">3D</button>
+    <a href="../../parts/automaton-pushrod-l69/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/automaton-pushrod-l69/drawing.pdf" download>PDF</a>
+    <a href="../../parts/automaton-pushrod-l69/automaton-pushrod-l69.3mf" download>3MF <small>25 KB</small></a>
+    <a href="../../parts/automaton-pushrod-l69/automaton-pushrod-l69.step" download>STEP <small>14 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/automaton-head/automaton-head.glb" title="View in 3D"><img src="../../parts/automaton-head/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">automaton-head <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/automaton-head/automaton-head.glb">3D</button>
+    <a href="../../parts/automaton-head/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/automaton-head/drawing.pdf" download>PDF</a>
+    <a href="../../parts/automaton-head/automaton-head.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/automaton-head/automaton-head.step" download>STEP <small>44 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6-l22-x/snap-axle-d6-l22-x.glb" title="View in 3D"><img src="../../parts/snap-axle-d6-l22-x/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6-l22-x <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../bevel-gears/">Bevel gear pair, 2:1</a>, <a href="../differential/">Bevel gear differential</a></div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6-l22-x/snap-axle-d6-l22-x.glb">3D</button>
+    <a href="../../parts/snap-axle-d6-l22-x/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/snap-axle-d6-l22-x/drawing.pdf" download>PDF</a>
+    <a href="../../parts/snap-axle-d6-l22-x/snap-axle-d6-l22-x.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/snap-axle-d6-l22-x/snap-axle-d6-l22-x.step" download>STEP <small>44 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/automaton-arm-b29/automaton-arm-b29.glb" title="View in 3D"><img src="../../parts/automaton-arm-b29/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">automaton-arm-b29 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/automaton-arm-b29/automaton-arm-b29.glb">3D</button>
+    <a href="../../parts/automaton-arm-b29/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/automaton-arm-b29/drawing.pdf" download>PDF</a>
+    <a href="../../parts/automaton-arm-b29/automaton-arm-b29.3mf" download>3MF <small>0.6 MB</small></a>
+    <a href="../../parts/automaton-arm-b29/automaton-arm-b29.step" download>STEP <small>38 KB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> crankshaft drops into the slot in the right wall and the slot in the inner bearing wall</li><li><b>2</b> coupler rod drops in beside the crank web, its lower eye over the web bore</li><li><b>3</b> crank pin axle pushes in from the left through the rod eye and clicks in the web</li><li><b>4</b> Geneva driver drops onto the crank gear, in mesh, pin pointing to the front</li><li><b>5</b> Geneva wheel drops in beside it, a scallop round the locking disc</li><li><b>6</b> lid comes down over both shafts and the rod; tongues cap the crankshaft; four hooks click into the wall windows</li><li><b>7</b> turntable drops onto the wheel shaft and clicks</li><li><b>8</b> figure body sits down on the lid over the pushrod hole</li><li><b>9</b> axle pushes down through the foot and the lid and clicks</li><li><b>10</b> second axle pushes down and clicks</li><li><b>11</b> pushrod drops down the body channel onto the cam</li><li><b>12</b> head drops over the neck tab and rests on the pushrod</li><li><b>13</b> neck axle pushes in from the right and clicks</li><li><b>14</b> arm slides on from the left: elbow pin into the rod, shoulder bore over the shoulder block bore</li><li><b>15</b> shoulder axle pushes in from the left and clicks</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>38/38 pass</span></div><ul class="checks"><li class="">index: motion study checked the whole range -2 to 2</li><li class="">index: blocked at -2 (motion study)</li><li class="">index: blocked at 2 (motion study)</li><li class="">spin follows crank at ratio -1</li><li class="">wave follows its profile as crank moves (±0.1)</li><li class="">automaton-crankshaft and automaton-pushrod-l69 never overlap along crank-turn</li><li class="">automaton-crankshaft keeps a 0.3 mm gap to automaton-pushrod-l69 where they touch (±0.02)</li><li class="">automaton-pushrod-l69 and automaton-head never overlap along crank-turn</li><li class="">automaton-pushrod-l69 keeps a 0.3 mm gap to automaton-head where they touch (±0.02)</li><li class="">geneva-driver-mitre-c32 and geneva-wheel-4-c32 never overlap along crank-turn</li><li class="">geneva-driver-mitre-c32 keeps a 0.3 mm gap to geneva-wheel-4-c32 where they touch (±0.02)</li><li class="">automaton-crankshaft and geneva-driver-mitre-c32 never overlap along crank-turn</li><li class="">automaton-crankshaft keeps a 0.3 mm gap to geneva-driver-mitre-c32 where they touch (±0.03)</li><li class="">motion study clear-000 checked every step</li><li class="">no part passes into another along clear-000</li><li class="">motion study clear-030 checked every step</li><li class="">no part passes into another along clear-030</li><li class="">motion study clear-060 checked every step</li><li class="">no part passes into another along clear-060</li><li class="">motion study clear-090 checked every step</li><li class="">no part passes into another along clear-090</li><li class="">motion study clear-120 checked every step</li><li class="">no part passes into another along clear-120</li><li class="">motion study clear-150 checked every step</li><li class="">no part passes into another along clear-150</li><li class="">motion study clear-180 checked every step</li><li class="">no part passes into another along clear-180</li><li class="">motion study clear-210 checked every step</li><li class="">no part passes into another along clear-210</li><li class="">motion study clear-240 checked every step</li><li class="">no part passes into another along clear-240</li><li class="">motion study clear-270 checked every step</li><li class="">no part passes into another along clear-270</li><li class="">motion study clear-300 checked every step</li><li class="">no part passes into another along clear-300</li><li class="">motion study clear-330 checked every step</li><li class="">no part passes into another along clear-330</li><li class="">every exact measurement was complete</li></ul></div>
+    <div></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A small hand-crank automaton in a box that comes apart for assembly and closes with printed snap or twist-lock features. One crank drives three motions on top of the box: a figure whose head nods 20 degrees on a cam, an arm that waves through about 45 degrees on a linkage, and a turntable that turns a quarter turn on every crank turn and holds still in between. The whole box is at most 120 mm on each side, crank not counted. Every part is printed, no metal. Prove each motion against the crank angle at eight crank angles, the turntable's quarter turn and its hold, and that no two parts overlap at any of them.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Machine frame.** Origin at the centre of the box's bottom face, Z up. X along the crankshaft, +X towards the crank handle. +Y towards the back; the figure faces -Y. The machine stands on the bottom face at z = 0.
+
+**Joints** (all values right-hand about the named axis):
+
+- `crank`: the crankshaft turns about +X through (y -8, z 22). θ in degrees. At θ = 0 the crank-pin bore and the knob point up, and the cam's low side points down.
+- `spin`: the Geneva driver turns about +Z through (24, -8). Coupled to the crank by the mitre pair: spin = -1 × θ.
+- `index`: the Geneva wheel and turntable turn about +Z through (24, 24).
+- `lift`: the pushrod slides along +Z, mm, 0 at θ = 0.
+- `nod`: the head turns about +X through (y -23, z 101). Positive lifts the back of the head, so the face tips down.
+- `crank-pin`, `elbow`, `wave`: the four-bar's other three joints, all about +X. `wave` is the arm about the shoulder (y -28, z 85).
+
+**Head (cam).** Cam: a circle R10.0 centred 2.5 off the crank axis, low at θ = 0. A 6 × 10 pushrod with a flat foot rides on it with a 0.3 running gap, so lift = 2.5 (1 − cos θ), 0 to 5.0. The rod slides in a 6.6 × 10.6 channel through the figure's body. Its half-round top (R5.0, axis X) pushes a flat face under the back of the head, 15.0 behind the neck axis and 1.86 below it, with a 0.3 gap. With k = 1.86 + 5.0 + 0.3 = 7.16 and H = 7.16 − lift, the face is tangent when 15 sin φ + H cos φ = 7.16, so nod φ = atan2(15, H) − acos(7.16 / √(15² + H²)): 0 at θ = 0 and 20.0° at θ = 180°. The head's bulk is behind the axis, so its weight keeps the face on the rod.
+
+**Arm (linkage).** A crank-rocker four-bar in the YZ plane: crank O2 at (y -8, z 22), r 11.0; rocker pivot (shoulder) O4 at (-28, 85), rocker 29.0; coupler 63.5; ground 66.098. Shortest plus longest 77.1 against 92.5 for the other two: Grashof, the crank turns fully. Transmission angle 60.1° to 106.9°. The arm is a bell crank: the 29.0 lever goes to the elbow pin, the visible arm (26.0 to the hand) points 115° from the lever. Swing 44.9° (wave +0.12° at θ 354.75°, -44.77° at θ 172.5°).
+
+The crank is overhung: the web is the crankshaft's left end, and the coupler runs on a snap-axle crank pin outside it. A crank pin between two webs on a through-shaft cannot work here: at θ = 180° the coupler would have to pass through the shaft. So the left end of the crankshaft runs in an inner bearing wall instead of the box's left wall, and the web and a collar take the axial thrust on both faces of that wall.
+
+**Turntable (Geneva).** External 4-slot Geneva, centre distance C = 32: pin radius a = C sin 45° = 22.627, slot mouth b = C cos 45° = 22.627 (tangential entry and exit). Pin Ø6.0 in slots 6.6 wide; rim R23.2 (above √(b² + 3.3²) = 22.87); slot end centre 8.373, 1.0 deeper than the pin reaches. Locking disc R17.0 in arcs R17.3 centred 32 out on the bisectors; the arcs meet the rim 31.725° off each axis, leaving a land of 2.06 before each slot mouth (slot edge at 36.822°). Relief R24.2 centred 32 out on the pin side, 1.0 clear of the rim at mid-index. The pin is at machine angle 270° − θ, in a slot for θ 135° to 225°, where index = atan2(a sin ψ − 32, a cos ψ) + 135°, ψ = 270° − θ: 0 → 45° at 180° → 90°. Elsewhere it holds: 0 before, 90 after.
+
+**Mitre pair.** Module 2 at the heel, 16 teeth each, 20°, straight, shafts at 90°, apexes together at (24, -8, 22). Cone distance 15.627 (toe) to 22.627 (heel), face 7.0, toe module 1.38. Tip cone 50.064°, root cone 38.416°, base cone 41.641°. Half tooth thickness at the pitch cone 4.79733° (full 5.625°, thinned 0.82767° for a 0.300 normal flank gap at the toe). The tooth tables are the central projection of a spherical involute; my code reproduces the library's z18 and z36 tables to 0.0001°. Crank gear: tooth 0 on +Z; driver gear: a gap on +X, so they interleave at the mesh point (24 + 16, -8, 22 + 16).
+
+**Layers (machine z).** Floor 0 to 3; crank axis 22; crank gear 4.65 to 39.35 below/above it; driver gear 32.0 to 40.7; driver crank plate 40.7 to 44.7; wheel 45.7 to 55.7 (pin to 54.7, locking disc to 55.7); lid bosses 56.0 to 62.0; wall tops 61.7; lid 62.0 to 66.0; turntable 66.3 to 72.3 (fin to 78.3); figure foot 66.3 to 74.7; torso to 89; shoulder 85; neck 101; head top 113, 118.4 at full nod; hand top 117.0.
+
+**Box and closure.** Base 116 × 116 × 61.7, walls and floor 3.0. Lid 4.0 thick with four cantilever hooks (8.0 × 1.6 × 18 long, barb 1.2 deep) that click into 8.6 × 2.5 windows in the front and back walls: bending strain at 1.2 deflection 3 × 1.2 × 1.6 / (2 × 18²) = 0.9 %, well under PLA's ~2 %. Two lid tongues fill the U-slots above the crankshaft journals and cap them. The figure body is held by two library tip-down snap axles through its foot and the lid; the head and arm by snap axles; the turntable by a barb on the wheel's D-keyed shaft; the driver by a barb above the lid. Shaft barbs Ø9.2 through Ø8.6 holes: each prong flexes 0.3 over a 11.5 slot, 1.1 % strain.
+
+**Assembly order.** In the test's `assembly`: crankshaft down into both U-slots; coupler down beside the web; crank-pin axle in from the left; driver down onto the crank gear; wheel down beside it; lid down over both shafts and the rod (tongues cap the crankshaft, hooks click); turntable onto the wheel shaft; body onto the lid; two axles down through foot and lid; pushrod down the channel; head down over the neck tab; neck axle in from the right; arm in from the left (elbow pin into the rod, bore over the shoulder); shoulder axle in from the left.
+
+**Choices I made without the human:**
+- &quot;The whole box at most 120 mm on each side&quot;: I kept everything, figure included, inside 116 × 116 × 118.4. The crank sticks out 34.3 on the right.
+- Pushrod between cam and head, not a long follower arm: the head pivot is 79 above the crank axis, and a direct follower would need a 12 mm cam throw and a 24 mm swing through the lid.
+- All three outputs move in vertical planes along the crank axis or on vertical axes, so every linkage is planar. The arm waves forward and back (about X), the same axis the head nods on.
+- Geneva hidden under the lid; only the turntable shows. Mitre pair 1:1 so the Geneva driver turns once per crank turn and a single-pin driver gives one quarter turn.
+- Clearance convention from the library: every running gap 0.3, every clear-only gap at least 1.0; fixed parts that rest on each other are modelled 0.3 apart.
+- Colours: box brown, crankshaft and driver orange, wheel and turntable blue, body and arm green, head yellow, rod, pushrod and axles white.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

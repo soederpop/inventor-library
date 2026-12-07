@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Three-stage compound gear train · the Inventor's library</title>
+<meta name="description" content="A gear train in an open frame with three stages of reduction, about 27:1 overall, so the output turns once for every 27 turns of the input." />
+<meta property="og:title" content="Three-stage compound gear train · the Inventor's library" />
+<meta property="og:description" content="A gear train in an open frame with three stages of reduction, about 27:1 overall, so the output turns once for every 27 turns of the input." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#9</span><span>scale, repeated parts, parallel builds</span></div>
+    <h1>Three-stage compound gear train</h1>
+    <p class="lede">A gear train in an open frame with three stages of reduction, about 27:1 overall, so the output turns once for every 27 turns of the input.</p>
+    <div class="box-facts"><div><b>16/16</b>proof checks pass</div><div><b>4</b>parts</div><div><b>4</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/quad-pin-frame/quad-pin-frame.glb" title="View in 3D"><img src="../../parts/quad-pin-frame/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">quad-pin-frame <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/quad-pin-frame/quad-pin-frame.glb">3D</button>
+    <a href="../../parts/quad-pin-frame/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/quad-pin-frame/drawing.pdf" download>PDF</a>
+    <a href="../../parts/quad-pin-frame/quad-pin-frame.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/quad-pin-frame/quad-pin-frame.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/spur-gear-m2-z18/spur-gear-m2-z18.glb" title="View in 3D"><img src="../../parts/spur-gear-m2-z18/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">spur-gear-m2-z18 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../gear-pair/">Spur gear pair, 2:1</a></div>
+  <div class="files">
+    <button data-glb="../../parts/spur-gear-m2-z18/spur-gear-m2-z18.glb">3D</button>
+    <a href="../../parts/spur-gear-m2-z18/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/spur-gear-m2-z18/drawing.pdf" download>PDF</a>
+    <a href="../../parts/spur-gear-m2-z18/spur-gear-m2-z18.3mf" download>3MF <small>0.7 MB</small></a>
+    <a href="../../parts/spur-gear-m2-z18/spur-gear-m2-z18.step" download>STEP <small>1.1 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/cluster-gear-m2-z54-z18/cluster-gear-m2-z54-z18.glb" title="View in 3D"><img src="../../parts/cluster-gear-m2-z54-z18/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">cluster-gear-m2-z54-z18 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/cluster-gear-m2-z54-z18/cluster-gear-m2-z54-z18.glb">3D</button>
+    <a href="../../parts/cluster-gear-m2-z54-z18/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/cluster-gear-m2-z54-z18/drawing.pdf" download>PDF</a>
+    <a href="../../parts/cluster-gear-m2-z54-z18/cluster-gear-m2-z54-z18.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/cluster-gear-m2-z54-z18/cluster-gear-m2-z54-z18.step" download>STEP <small>3.1 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/spur-gear-m2-z54/spur-gear-m2-z54.glb" title="View in 3D"><img src="../../parts/spur-gear-m2-z54/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">spur-gear-m2-z54 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/spur-gear-m2-z54/spur-gear-m2-z54.glb">3D</button>
+    <a href="../../parts/spur-gear-m2-z54/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/spur-gear-m2-z54/drawing.pdf" download>PDF</a>
+    <a href="../../parts/spur-gear-m2-z54/spur-gear-m2-z54.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/spur-gear-m2-z54/spur-gear-m2-z54.step" download>STEP <small>1.9 MB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> input gear drops onto pin A and snaps over its barb</li><li><b>2</b> cluster 1 drops onto pin B; its big gear slides into mesh with the input</li><li><b>3</b> cluster 2 drops onto pin C, its big gear over cluster 1's, in mesh with cluster 1's pinion</li><li><b>4</b> output drops onto pin D, in mesh with cluster 2's pinion</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>16/16 pass</span></div><ul class="checks"><li class="">in: moves freely 0.5 to 359.5</li><li class="">in: exact nearest gap 0.3 mm every 5 inside the range</li><li class="">c1 follows in at ratio -0.3333333333</li><li class="">c2 follows in at ratio 0.1111111111</li><li class="">out follows in at ratio -0.037037037</li><li class="">spur-gear-m2-z18 and cluster-1 never overlap along tooth-cycles</li><li class="">spur-gear-m2-z18 keeps a 0.3 mm gap to cluster-1 where they touch (±0.02)</li><li class="">cluster-1 and cluster-2 never overlap along tooth-cycles</li><li class="">cluster-1 keeps a 0.3 mm gap to cluster-2 where they touch (±0.02)</li><li class="">cluster-2 and spur-gear-m2-z54 never overlap along tooth-cycles</li><li class="">cluster-2 keeps a 0.3 mm gap to spur-gear-m2-z54 where they touch (±0.02)</li><li class="">cluster-1 and spur-gear-m2-z54 never overlap along tooth-cycles</li><li class="">cluster-1 keeps a 10 mm gap to spur-gear-m2-z54 where they touch (±0.05)</li><li class="">motion study tooth-cycles checked every step</li><li class="">no part passes into another along tooth-cycles</li><li class="">every exact measurement was complete</li></ul></div>
+    <div></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A gear train in an open frame with three stages of reduction, about 27:1 overall, so the output turns once for every 27 turns of the input. Use the same gear pair design for every stage where you can. Every part is printed, no metal. Prove the overall ratio and each stage's ratio, and that no gear touches another except where it meshes.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Joints.** Four revolutes about +Z, all on printed pins in one frame part (assembly frame = frame part frame, origin at the frame's centre in its top face):
+
+| Joint | Part | Pin | Axis through |
+|---|---|---|---|
+| in | input, spur-gear-m2-z18 (library, reused) | A | (-36, -36) |
+| c1 | cluster 1, cluster-gear-m2-z54-z18 | B | (36, -36) |
+| c2 | cluster 2, cluster-gear-m2-z54-z18 (same part) | C | (36, 36) |
+| out | output, spur-gear-m2-z54 | D | (-36, 36) |
+
+**Stages.** Stage 1: input (18) drives cluster 1's 54, mesh along +X. Stage 2: cluster 1's 18 drives cluster 2's 54, along +Y. Stage 3: cluster 2's 18 drives the output's 54, along -X. Each stage is -1/3 (external gears reverse). So c1 = -1/3 in, c2 = +1/9 in, out = -1/27 in: the output turns once, the opposite way, for 27 turns of the input.
+
+**Teeth.** Module 2.0, 20° pressure angle, every gear thinned to 2.822 tooth thickness at the pitch circle (0.30 normal backlash per flank), the same as the library's 18 and 36. 18-tooth: tip Ø40, root Ø31. 54-tooth: tip Ø112, root Ø103, base Ø101.49 (its root is outside the base circle, so its flanks are involute all the way down). Centre distance (36 + 108) / 2 = 72.0. Tip to root 0.5 both ways. 18 teeth is above the 17-tooth undercut limit. The big gear's tip path along the line of action is 5.22 from the pitch point, inside the pinion's 6.16 limit, so no tip interference.
+
+**Phase, with every part placed unrotated.** The 18s have a tooth on +X; the 54s have a gap on +X (teeth at 3.333° + k × 6.667°). Stage 1: input tooth on the line, cluster 1 gap on the line. Stage 2 (along +Y): cluster 1's pinion has a gap on +Y (teeth at 80° and 100°), cluster 2's 54 has a tooth on -Y (270° = 3.333° + 40 × 6.667°): tooth in gap the other way round, still centred. Stage 3 (along -X): cluster 2's pinion has a tooth on -X, the output a gap on +X. So both clusters are the same part with the same orientation, and every part goes in by translation only.
+
+**Layers (assembly z).** Face width 8.0 throughout.
+- Layer 1, z 1.3 to 9.3: input and cluster 1's 54, on bosses 1.0 high.
+- Layer 2, z 10.3 to 18.3: cluster 2's 54 (on a pedestal 10.0 high) and cluster 1's pinion (z 9.3 to 18.3, 9.0 long).
+- Layer 3, z 19.3 to 27.3: the output (on a pedestal 19.0 high) and cluster 2's pinion (z 18.3 to 27.3).
+The 54s overlap in plan, so they are stacked 1.0 apart: cluster 1's 54 to cluster 2's 54, and cluster 2's 54 to the output. 1.0, not 0.3, so a slightly warped 112 mm print cannot rub its neighbour.
+
+**Pins.** Ø6.0 pins in Ø6.6 bores: 0.3 radial. Each part sits 0.3 above its boss or pedestal (Ø12) and 0.3 below a split barb Ø7.2 at the pin tip, the same snap as the gear-pair's pins. Pin tips: A 11.0, B 20.0, C and D 29.0.
+
+**Frame.** 196 × 196 × 4, open: a 12 rim and two 20 diagonal ribs, four triangular windows. All four pins sit on the diagonals, so every boss and pedestal stands on a rib. Every gear tip stays 6 inside the outer edge (gears reach ±92).
+
+**Assembly order.** The frame lies flat, pins up. Then each gear drops straight down onto its pin from 40 above and snaps over the barb: input on A, cluster 1 on B (its 54 slides axially into mesh with the input), cluster 2 on C (its 54 comes down over cluster 1's 54 into mesh with cluster 1's pinion), output on D (into mesh with cluster 2's pinion). Each gear must be turned to find the mesh as it drops; nothing placed earlier is in the way of a later gear's straight path.
+
+**Running gaps.** 0.30 at every pin, boss, pedestal, barb and tooth flank; 1.0 between stacked big gears. So the global nearest gap is 0.30 at every angle.
+
+**Choices I made without the human:**
+- 3:1 per stage, exactly 27:1, with one pair design (18:54) for all three stages.
+- Module 2, the library's tooth: the 18-tooth input is the library's spur-gear-m2-z18, reused as is.
+- One pin per shaft on four shafts, not a two-shaft reverted train. A reverted train puts two gears turning at different speeds on one pin, and the upper one then rests on the lower one, which is a gear touching a gear outside the mesh. Four pins cost a bigger frame but keep both clusters identical and every bore Ø6.6.
+- &quot;Open frame&quot; read as a ribbed base frame, open on every side and from above, with windows under the gears.
+- 1.0 axial gap between stacked 54s.
+- No crank or pointer: the brief asks for neither; index marks on the input (r 10), clusters (r 40) and output (r 45) show the motion.
+- PLA: frame grey, input orange (library), clusters green, output blue.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

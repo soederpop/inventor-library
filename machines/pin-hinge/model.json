@@ -1,0 +1,152 @@
+{
+  "name": "pin-hinge",
+  "parts": [
+    {
+      "name": "hinge-leaf-a",
+      "step": "parts/hinge-leaf-a/hinge-leaf-a.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/hinge-leaf-a/hinge-leaf-a.glb"
+    },
+    {
+      "name": "hinge-leaf-b",
+      "step": "parts/hinge-leaf-b/hinge-leaf-b.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/hinge-leaf-b/hinge-leaf-b.glb"
+    },
+    {
+      "name": "hinge-pin",
+      "step": "parts/hinge-pin/hinge-pin.step",
+      "place": {
+        "translate": [
+          -25.3,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/hinge-pin/hinge-pin.glb"
+    }
+  ],
+  "joints": [
+    {
+      "name": "fold",
+      "type": "revolute",
+      "a": {
+        "part": "hinge-leaf-a",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "hinge-leaf-b",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pin-in-a",
+      "type": "rigid",
+      "a": {
+        "part": "hinge-leaf-a",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "hinge-pin",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "expect": {
+    "limits": [
+      {
+        "joint": "fold",
+        "min": 0,
+        "max": 180,
+        "tolerance": 0.5
+      }
+    ],
+    "clear": [
+      {
+        "joint": "fold",
+        "from": 2,
+        "to": 178,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      }
+    ],
+    "blocked": [
+      {
+        "joint": "fold",
+        "at": -3
+      },
+      {
+        "joint": "fold",
+        "at": 183
+      }
+    ]
+  }
+}

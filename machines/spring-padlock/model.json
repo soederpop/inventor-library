@@ -1,0 +1,589 @@
+{
+  "name": "spring-padlock",
+  "parts": [
+    {
+      "name": "padlock-body-64x66",
+      "step": "parts/padlock-body-64x66/padlock-body-64x66.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/padlock-body-64x66/padlock-body-64x66.glb"
+    },
+    {
+      "name": "shackle-u40-s10",
+      "step": "parts/shackle-u40-s10/shackle-u40-s10.step",
+      "place": {
+        "translate": [
+          0,
+          48,
+          3.3
+        ]
+      },
+      "glb": "../../parts/shackle-u40-s10/shackle-u40-s10.glb"
+    },
+    {
+      "name": "button-latch-bolt-t4",
+      "step": "parts/button-latch-bolt-t4/button-latch-bolt-t4.step",
+      "place": {
+        "translate": [
+          -8,
+          36,
+          3.3
+        ]
+      },
+      "glb": "../../parts/button-latch-bolt-t4/button-latch-bolt-t4.glb"
+    },
+    {
+      "name": "padlock-cover-64x66",
+      "step": "parts/padlock-cover-64x66/padlock-cover-64x66.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          13.6
+        ]
+      },
+      "glb": "../../parts/padlock-cover-64x66/padlock-cover-64x66.glb"
+    }
+  ],
+  "joints": [
+    {
+      "name": "shackle",
+      "type": "slider",
+      "a": {
+        "part": "padlock-body-64x66",
+        "point": [
+          -20,
+          40,
+          8.3
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "shackle-u40-s10",
+        "point": [
+          -20,
+          40,
+          8.3
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "latch",
+      "type": "slider",
+      "a": {
+        "part": "padlock-body-64x66",
+        "point": [
+          10,
+          40,
+          8.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "button-latch-bolt-t4",
+        "point": [
+          10,
+          40,
+          8.3
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cover-fixed",
+      "type": "rigid",
+      "a": {
+        "part": "padlock-body-64x66",
+        "point": [
+          0,
+          0,
+          13.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "padlock-cover-64x66",
+        "point": [
+          0,
+          0,
+          13.6
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "drives": [
+    {
+      "name": "close",
+      "steps": 40,
+      "keys": [
+        {
+          "joint": "shackle",
+          "points": [
+            [
+              0,
+              24.7
+            ],
+            [
+              40,
+              0.3
+            ]
+          ]
+        },
+        {
+          "joint": "latch",
+          "follow": {
+            "against": [
+              "shackle-u40-s10"
+            ],
+            "gap": 0.3,
+            "from": 0,
+            "to": 3.7,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              3.7
+            ],
+            [
+              23,
+              3.7
+            ],
+            [
+              24,
+              3.6357
+            ],
+            [
+              25,
+              3.0257
+            ],
+            [
+              26,
+              2.4157
+            ],
+            [
+              27,
+              1.8057
+            ],
+            [
+              28,
+              1.1957
+            ],
+            [
+              29,
+              0.7002
+            ],
+            [
+              30,
+              0.7
+            ],
+            [
+              38,
+              0.7
+            ],
+            [
+              39,
+              0.7138
+            ],
+            [
+              40,
+              3.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ramp",
+      "steps": 30,
+      "keys": [
+        {
+          "joint": "shackle",
+          "points": [
+            [
+              0,
+              11
+            ],
+            [
+              30,
+              6.5
+            ]
+          ]
+        },
+        {
+          "joint": "latch",
+          "follow": {
+            "against": [
+              "shackle-u40-s10"
+            ],
+            "gap": 0.3,
+            "from": 0,
+            "to": 3.7,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              3.7
+            ],
+            [
+              5,
+              3.7
+            ],
+            [
+              6,
+              3.6757
+            ],
+            [
+              25,
+              0.8257
+            ],
+            [
+              26,
+              0.7172
+            ],
+            [
+              27,
+              0.7
+            ],
+            [
+              30,
+              0.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hold-square",
+      "steps": 11,
+      "keys": [
+        {
+          "joint": "latch",
+          "points": [
+            [
+              0,
+              3.7
+            ],
+            [
+              11,
+              1.5
+            ]
+          ]
+        },
+        {
+          "joint": "shackle",
+          "follow": {
+            "against": [
+              "button-latch-bolt-t4"
+            ],
+            "gap": 0.3,
+            "from": 0,
+            "to": 24.7,
+            "check": 0.02
+          },
+          "points": [
+            [
+              0,
+              0.7
+            ],
+            [
+              11,
+              0.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "press",
+      "steps": 16,
+      "keys": [
+        {
+          "joint": "latch",
+          "points": [
+            [
+              0,
+              3.6
+            ],
+            [
+              16,
+              0.4
+            ]
+          ]
+        },
+        {
+          "joint": "shackle",
+          "follow": {
+            "against": [
+              "button-latch-bolt-t4"
+            ],
+            "gap": 0.3,
+            "from": 0,
+            "to": 24.7,
+            "check": 0.05
+          },
+          "points": [
+            [
+              0,
+              0.7
+            ],
+            [
+              13,
+              0.7
+            ],
+            [
+              14,
+              0.7764
+            ],
+            [
+              15,
+              24.7
+            ],
+            [
+              16,
+              24.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open-free",
+      "steps": 61,
+      "keys": [
+        {
+          "joint": "latch",
+          "points": [
+            [
+              0,
+              0.3
+            ],
+            [
+              61,
+              0.3
+            ]
+          ]
+        },
+        {
+          "joint": "shackle",
+          "points": [
+            [
+              0,
+              0.3
+            ],
+            [
+              61,
+              24.7
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "limits": [
+      {
+        "joint": "shackle",
+        "min": 0,
+        "max": 25,
+        "tolerance": 0.5
+      },
+      {
+        "joint": "latch",
+        "min": 0,
+        "max": 4,
+        "tolerance": 0.5
+      }
+    ],
+    "tracking": [
+      {
+        "study": "close",
+        "parts": [
+          "shackle-u40-s10",
+          "button-latch-bolt-t4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "contactSteps": [
+          [
+            24,
+            39
+          ]
+        ]
+      },
+      {
+        "study": "ramp",
+        "parts": [
+          "shackle-u40-s10",
+          "button-latch-bolt-t4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "contactSteps": [
+          [
+            6,
+            30
+          ]
+        ]
+      },
+      {
+        "study": "hold-square",
+        "parts": [
+          "shackle-u40-s10",
+          "button-latch-bolt-t4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      },
+      {
+        "study": "press",
+        "parts": [
+          "shackle-u40-s10",
+          "button-latch-bolt-t4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "contactSteps": [
+          [
+            0,
+            14
+          ]
+        ]
+      },
+      {
+        "study": "open-free",
+        "parts": [
+          "shackle-u40-s10",
+          "padlock-body-64x66"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 4
+      },
+      {
+        "study": "open-free",
+        "parts": [
+          "shackle-u40-s10",
+          "button-latch-bolt-t4"
+        ],
+        "gap": 0.99,
+        "tolerance": 0.05,
+        "every": 4,
+        "contactSteps": [
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "studyClear": [
+      {
+        "study": "close"
+      },
+      {
+        "study": "ramp"
+      },
+      {
+        "study": "hold-square"
+      },
+      {
+        "study": "press"
+      },
+      {
+        "study": "open-free"
+      }
+    ]
+  },
+  "assembly": [
+    {
+      "part": "shackle-u40-s10",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "shackle, with its spring in the long leg, goes down into the body from the front"
+    },
+    {
+      "part": "button-latch-bolt-t4",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "latch bolt, with its spring, goes down into the body with the button pressed"
+    },
+    {
+      "part": "padlock-cover-64x66",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "cover closes the front; five M3 screws hold it"
+    }
+  ]
+}

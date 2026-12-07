@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Print-in-place hinge · the Inventor's library</title>
+<meta name="description" content="A three-knuckle hinge that prints as one job, already assembled, with its pin formed in place: nothing is put together after printing." />
+<meta property="og:title" content="Print-in-place hinge · the Inventor's library" />
+<meta property="og:description" content="A three-knuckle hinge that prints as one job, already assembled, with its pin formed in place: nothing is put together after printing." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#12</span><span>assembled in the print, no assembly step</span></div>
+    <h1>Print-in-place hinge</h1>
+    <p class="lede">A three-knuckle hinge that prints as one job, already assembled, with its pin formed in place: nothing is put together after printing.</p>
+    <div class="box-facts"><div><b>18/18</b>proof checks pass</div><div><b>2</b>parts</div><div><b>3</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/pip-leaf-pins-l40/pip-leaf-pins-l40.glb" title="View in 3D"><img src="../../parts/pip-leaf-pins-l40/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">pip-leaf-pins-l40 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/pip-leaf-pins-l40/pip-leaf-pins-l40.glb">3D</button>
+    <a href="../../parts/pip-leaf-pins-l40/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/pip-leaf-pins-l40/drawing.pdf" download>PDF</a>
+    <a href="../../parts/pip-leaf-pins-l40/pip-leaf-pins-l40.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/pip-leaf-pins-l40/pip-leaf-pins-l40.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/pip-leaf-sockets-l40/pip-leaf-sockets-l40.glb" title="View in 3D"><img src="../../parts/pip-leaf-sockets-l40/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">pip-leaf-sockets-l40 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/pip-leaf-sockets-l40/pip-leaf-sockets-l40.glb">3D</button>
+    <a href="../../parts/pip-leaf-sockets-l40/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/pip-leaf-sockets-l40/drawing.pdf" download>PDF</a>
+    <a href="../../parts/pip-leaf-sockets-l40/pip-leaf-sockets-l40.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/pip-leaf-sockets-l40/pip-leaf-sockets-l40.step" download>STEP <small>38 KB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> nothing to put together: the sockets leaf prints in place, its middle knuckle already around both cone pins</li><li><b>2</b> proof fixture only: a second printed hinge, used to push the sockets leaf along the axis</li><li><b>3</b> proof fixture only: printed in place with its pins leaf</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>18/18 pass</span></div><ul class="checks"><li class="">fold: reaches its stop at -4.2 (exact)</li><li class="">fold: blocked 1° past the stop at -4.2 (exact)</li><li class="">fold: reaches its stop at 180 (exact)</li><li class="">fold: blocked 1° past the stop at 180 (exact)</li><li class="">fold: moves freely 0.5 to 174.5</li><li class="">fold: exact nearest gap 0.4 mm every 5 inside the range</li><li class="">slide: motion study checked the whole range -2 to 2</li><li class="">slide: blocked at -2 (motion study)</li><li class="">slide: blocked at -1 (motion study)</li><li class="">slide: blocked at 1 (motion study)</li><li class="">slide: blocked at 2 (motion study)</li><li class="">pip-leaf-pins-l40 and pip-leaf-sockets-l40 never overlap along fold-angles</li><li class="">pip-leaf-pins-l40 keeps a 0.4 mm gap to pip-leaf-sockets-l40 where they touch (±0.01)</li><li class="">slide-check-pins and slide-check-sockets never overlap along slide-play</li><li class="">slide-check-pins keeps a 0.4 mm gap to slide-check-sockets where they touch (±0.01)</li><li class="">motion study fold-range checked every step</li><li class="">no part passes into another along fold-range</li><li class="">every exact measurement was complete</li></ul></div>
+    <div></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A three-knuckle hinge that prints as one job, already assembled, with its pin formed in place: nothing is put together after printing. Each leaf is about 40 mm along the pin axis and 30 mm wide, and the hinge prints lying flat. Every gap between moving bodies is at least 0.4 mm so they do not fuse in the print, and nothing needs support inside a knuckle. The leaves open from 0 degrees (folded flat, face to face) to 180 degrees (open flat), with hard stops at both ends. Every part is printed, no metal. Prove the opening range, the stops, every gap between moving bodies at several angles, and that the pin cannot slide out along its axis.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Frame.** Origin on the knuckle axis at mid-length. X along the axis, Z up from the bed, bed plane z = -5.0. Pins leaf along -Y, sockets leaf along +Y.
+
+**Joint.** The sockets leaf turns about +X through the origin. The joint value is the fold: 0 is open flat as printed (hinge angle 180°), 180 is folded flat (hinge angle 0°). Hinge angle = 180 − fold.
+
+**Leaves.** 40.0 along the axis, 30.0 from the axis to the free edge, 5.0 thick. The knuckle radius equals the thickness, so every knuckle touches the bed plane. The inner faces lie on the plane z = 0 through the axis, so the leaves fold face to face with no gap.
+
+**Knuckles.** Three, along x -20 to 20:
+- Knuckle 1 (pins leaf): x -20.0 to -7.0.
+- Knuckle 2 (sockets leaf): x -6.6 to 6.6.
+- Knuckle 3 (pins leaf): x 7.0 to 20.0.
+Axial gap 0.4 at each end of knuckle 2.
+
+**Pin.** On knuckles 1 and 3, a solid cone, base R3.2 at the knuckle end, 45° half-angle, flat tip R0.6, 2.6 long (tips at x ±4.4). Knuckle 2 has a socket at each end: mouth R3.366 at x ±6.6, 45°, flat floor R0.766 at x ±4.0. The socket is the cone grown by 0.4 normal to its faces: 0.566 radial × sin 45° = 0.400, and the floor sits 0.4 past the tip. Knuckle 2 is solid from x -4.0 to 4.0. Its thinnest wall is 1.63 at the socket mouth.
+
+**Reliefs.** Where a leaf passes the other leaf's knuckle, its plate is cleared to R5.5 about the axis: 0.5 radial to the R5.0 knuckle.
+
+**Stops.**
+- Folded flat (fold 180, hinge 0°): the two inner faces meet on z = 0.
+- Open (fold -4.2, hinge 184.2°): each knuckle carries a stop tooth bounded by a plane through the axis at 50° below the horizontal, on the side towards the other leaf. The other leaf's cut zone has a stop face through the axis at 45.8°. They meet flat after 4.2° of overtravel past flat. Both stop faces lie on planes through the axis, so they meet flat and do not slide on each other.
+
+**Why 4.2° past flat.** The hinge prints at 180°, so a stop that touches at 180° would have a gap of 0 in the print and fuse. A 0.4 gap at r 5.5 needs 4.2° of overtravel (5.5 × sin 4.2° = 0.403). This changes the brief, so it is in escalation 1. It does not block the build.
+
+**Printing without support.** Every surface that faces the bed is 45° or steeper: cone undersides and socket ceilings at 45°, the stop faces in the cut zones at 44.2° from vertical. The 50° tooth fills under each knuckle, so the knuckle cylinder needs no support. The only surface past 45° is a 0.44 mm band of the knuckle cylinder between 45° and 50° below horizontal, outside the knuckle.
+
+**Choices I made without the human:**
+- Cone pins on one leaf, not a separate pin. A separate pin would print floating in its bore and need support. A straight pin fixed to one leaf would need a 14 mm bridge inside the knuckle, and a sagging bridge 0.4 mm over the bore floor can fuse.
+- Open stop at fold -4.2 (hinge 184.2°), as above. Escalation 1 offers the alternatives.
+- &quot;30 mm wide&quot; is the plate from the axis to the free edge, as on the pin hinge.
+- Running gaps exactly 0.4 (axial, cones) and 0.5 at the reliefs. The brief's minimum, so the leaf rocks as little as possible.
+- Tooth at 50° rather than 45°, so the matching stop face (45.8°) stays printable.
+- PLA for both leaves. Two colours (light grey, charcoal) to tell the leaves apart on screen; one colour prints the same.
+- No screw holes: the brief does not ask for mounting.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

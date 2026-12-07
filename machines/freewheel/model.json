@@ -1,0 +1,1774 @@
+{
+  "name": "freewheel",
+  "parts": [
+    {
+      "name": "base",
+      "step": "parts/freewheel-base-d70/freewheel-base-d70.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/freewheel-base-d70/freewheel-base-d70.glb"
+    },
+    {
+      "name": "ring",
+      "step": "parts/freewheel-ring-d60/freewheel-ring-d60.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          4.3
+        ]
+      },
+      "glb": "../../parts/freewheel-ring-d60/freewheel-ring-d60.glb"
+    },
+    {
+      "name": "hub",
+      "step": "parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          5
+        ]
+      },
+      "glb": "../../parts/freewheel-hub-6r-d49/freewheel-hub-6r-d49.glb"
+    },
+    {
+      "name": "cap",
+      "step": "parts/freewheel-cap-d49-bar/freewheel-cap-d49-bar.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          19.1
+        ]
+      },
+      "glb": "../../parts/freewheel-cap-d49-bar/freewheel-cap-d49-bar.glb"
+    },
+    {
+      "name": "roller-1",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          22.45,
+          0,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-2",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          11.225,
+          19.4423,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-3",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -11.225,
+          19.4423,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-4",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -22.45,
+          0,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-5",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -11.225,
+          -19.4423,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "roller-6",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          11.225,
+          -19.4423,
+          6.8
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    }
+  ],
+  "joints": [
+    {
+      "name": "hub",
+      "type": "revolute",
+      "a": {
+        "part": "base",
+        "point": [
+          0,
+          0,
+          5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "hub",
+        "point": [
+          0,
+          0,
+          5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring",
+      "type": "revolute",
+      "a": {
+        "part": "base",
+        "point": [
+          0,
+          0,
+          4.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring",
+        "point": [
+          0,
+          0,
+          4.3
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cap-screwed",
+      "type": "rigid",
+      "a": {
+        "part": "hub",
+        "point": [
+          0,
+          0,
+          19.1
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cap",
+        "point": [
+          0,
+          0,
+          19.1
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "roll-1",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          22.45,
+          0,
+          12.8
+        ],
+        "z": [
+          0.1736,
+          -0.9848,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-1",
+        "point": [
+          22.45,
+          0,
+          12.8
+        ],
+        "z": [
+          0.1736,
+          -0.9848,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-2",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          11.225,
+          19.4423,
+          12.8
+        ],
+        "z": [
+          0.9397,
+          -0.342,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-2",
+        "point": [
+          11.225,
+          19.4423,
+          12.8
+        ],
+        "z": [
+          0.9397,
+          -0.342,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-3",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          -11.225,
+          19.4423,
+          12.8
+        ],
+        "z": [
+          0.766,
+          0.6428,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-3",
+        "point": [
+          -11.225,
+          19.4423,
+          12.8
+        ],
+        "z": [
+          0.766,
+          0.6428,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-4",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          -22.45,
+          0,
+          12.8
+        ],
+        "z": [
+          -0.1736,
+          0.9848,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-4",
+        "point": [
+          -22.45,
+          0,
+          12.8
+        ],
+        "z": [
+          -0.1736,
+          0.9848,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-5",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          -11.225,
+          -19.4423,
+          12.8
+        ],
+        "z": [
+          -0.9397,
+          0.342,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-5",
+        "point": [
+          -11.225,
+          -19.4423,
+          12.8
+        ],
+        "z": [
+          -0.9397,
+          0.342,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "roll-6",
+      "type": "slider",
+      "a": {
+        "part": "hub",
+        "point": [
+          11.225,
+          -19.4423,
+          12.8
+        ],
+        "z": [
+          -0.766,
+          -0.6428,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "roller-6",
+        "point": [
+          11.225,
+          -19.4423,
+          12.8
+        ],
+        "z": [
+          -0.766,
+          -0.6428,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "drives": [
+    {
+      "name": "engage",
+      "steps": 5,
+      "keys": [
+        {
+          "joint": "hub",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0.5
+            ]
+          ]
+        },
+        {
+          "joint": "roll-1",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-2",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-3",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-4",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-5",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "joint": "roll-6",
+          "follow": {
+            "against": [
+              "ring"
+            ],
+            "gap": 0.05,
+            "from": -1.8897,
+            "to": 2,
+            "step": 0.1
+          },
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "free",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "hub",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -12
+            ]
+          ]
+        },
+        {
+          "joint": "roll-1",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-2",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-3",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-4",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-5",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        },
+        {
+          "joint": "roll-6",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -0.1091
+            ],
+            [
+              2,
+              -0.2182
+            ],
+            [
+              3,
+              -0.3272
+            ],
+            [
+              4,
+              -0.4363
+            ],
+            [
+              5,
+              -0.5454
+            ],
+            [
+              6,
+              -0.6545
+            ],
+            [
+              7,
+              -0.7636
+            ],
+            [
+              8,
+              -0.8727
+            ],
+            [
+              9,
+              -0.9817
+            ],
+            [
+              10,
+              -1.0908
+            ],
+            [
+              11,
+              -1.1999
+            ],
+            [
+              12,
+              -1.309
+            ],
+            [
+              13,
+              -1.4181
+            ],
+            [
+              14,
+              -1.5272
+            ],
+            [
+              15,
+              -1.6362
+            ],
+            [
+              16,
+              -1.7453
+            ],
+            [
+              17,
+              -1.8544
+            ],
+            [
+              18,
+              -1.8897
+            ],
+            [
+              19,
+              -1.8897
+            ],
+            [
+              20,
+              -1.8897
+            ],
+            [
+              21,
+              -1.8897
+            ],
+            [
+              22,
+              -1.8897
+            ],
+            [
+              23,
+              -1.8897
+            ],
+            [
+              24,
+              -1.8897
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "tracking": [
+      {
+        "study": "engage",
+        "parts": [
+          "roller-1",
+          "ring"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-1",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-1",
+          "cap"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-1",
+          "ring"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03,
+        "every": 2,
+        "contactSteps": [
+          [
+            18,
+            24
+          ]
+        ]
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-1",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02,
+        "every": 2
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-2",
+          "ring"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-2",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-2",
+          "cap"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-2",
+          "ring"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03,
+        "every": 2,
+        "contactSteps": [
+          [
+            18,
+            24
+          ]
+        ]
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-2",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02,
+        "every": 2
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-3",
+          "ring"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-3",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-3",
+          "cap"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-3",
+          "ring"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03,
+        "every": 2,
+        "contactSteps": [
+          [
+            18,
+            24
+          ]
+        ]
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-3",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02,
+        "every": 2
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-4",
+          "ring"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-4",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-4",
+          "cap"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-4",
+          "ring"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03,
+        "every": 2,
+        "contactSteps": [
+          [
+            18,
+            24
+          ]
+        ]
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-4",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02,
+        "every": 2
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-5",
+          "ring"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-5",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-5",
+          "cap"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-5",
+          "ring"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03,
+        "every": 2,
+        "contactSteps": [
+          [
+            18,
+            24
+          ]
+        ]
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-5",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02,
+        "every": 2
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-6",
+          "ring"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-6",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "roller-6",
+          "cap"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-6",
+          "ring"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.03,
+        "every": 2,
+        "contactSteps": [
+          [
+            18,
+            24
+          ]
+        ]
+      },
+      {
+        "study": "free",
+        "parts": [
+          "roller-6",
+          "hub"
+        ],
+        "gap": 0.05,
+        "tolerance": 0.02,
+        "every": 2
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "hub",
+          "ring"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 1
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "cap",
+          "ring"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 1
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "hub",
+          "base"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 1
+      },
+      {
+        "study": "engage",
+        "parts": [
+          "ring",
+          "base"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 1
+      },
+      {
+        "study": "free",
+        "parts": [
+          "hub",
+          "ring"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 4
+      },
+      {
+        "study": "free",
+        "parts": [
+          "cap",
+          "ring"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 4
+      },
+      {
+        "study": "free",
+        "parts": [
+          "hub",
+          "base"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 4
+      },
+      {
+        "study": "free",
+        "parts": [
+          "ring",
+          "base"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 4
+      }
+    ]
+  },
+  "assembly": [
+    {
+      "part": "ring",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "ring drops into the base cup"
+    },
+    {
+      "part": "hub",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "hub lowers onto the post, inside the ring; springs go into the six slots"
+    },
+    {
+      "part": "roller-1",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-2",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-3",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-4",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-5",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "roller-6",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "roller drops into its wedge, the spring held back with a finger"
+    },
+    {
+      "part": "cap",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "cap down onto the hub over the rollers and springs; three M3 screws"
+    }
+  ]
+}

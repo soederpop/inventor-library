@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sliding drawer box · the Inventor's library</title>
+<meta name="description" content="A small box with a drawer that slides out." />
+<meta property="og:title" content="Sliding drawer box · the Inventor's library" />
+<meta property="og:description" content="A small box with a drawer that slides out." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#3</span><span>straight-line motion</span></div>
+    <h1>Sliding drawer box</h1>
+    <p class="lede">A small box with a drawer that slides out.</p>
+    <div class="box-facts"><div><b>11/11</b>proof checks pass</div><div><b>2</b>parts</div><div><b>–</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/drawer-shell/drawer-shell.glb" title="View in 3D"><img src="../../parts/drawer-shell/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">drawer-shell</div>
+  
+  <div class="files">
+    <button data-glb="../../parts/drawer-shell/drawer-shell.glb">3D</button>
+    
+    
+    <a href="../../parts/drawer-shell/drawer-shell.3mf" download>3MF <small>34 KB</small></a>
+    <a href="../../parts/drawer-shell/drawer-shell.step" download>STEP <small>45 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/drawer-tray/drawer-tray.glb" title="View in 3D"><img src="../../parts/drawer-tray/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">drawer-tray <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/drawer-tray/drawer-tray.glb">3D</button>
+    <a href="../../parts/drawer-tray/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/drawer-tray/drawing.pdf" download>PDF</a>
+    <a href="../../parts/drawer-tray/drawer-tray.3mf" download>3MF <small>26 KB</small></a>
+    <a href="../../parts/drawer-tray/drawer-tray.step" download>STEP <small>38 KB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <p class="muted">No assembly order was recorded for this machine. The 3D view shows it assembled.</p>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>11/11 pass</span></div><ul class="checks"><li class="">travel: reaches its stop at 0 (exact)</li><li class="">travel: blocked 1° past the stop at 0 (exact)</li><li class="">travel: reaches its stop at 70 (exact)</li><li class="">travel: blocked 1° past the stop at 70 (exact)</li><li class="">travel: moves freely 0.5 to 69.5</li><li class="">travel: exact nearest gap 0.3 mm every 5 inside the range</li><li class="">travel: motion study checked the whole range -3 to 73</li><li class="">travel: blocked at -3 (motion study)</li><li class="">travel: blocked at 73 (motion study)</li><li class="">travel: no collision inside 0 to 70 (motion study)</li><li class="">every exact measurement was complete</li></ul></div>
+    <div class="parts"><div class="parts-title"><span>physics sim</span><span>11/11 pass</span></div><ul class="checks"><li class="">Godot ran every scenario</li><li class="">a 0.4 N pull opens it to the stop: joint travel held together</li><li class="">a 0.4 N pull opens it to the stop: travel reaches 70 by 0.6 s</li><li class="">a 0.4 N pull opens it to the stop: travel stays between -0.5 and 70.5</li><li class="">a 0.4 N push shuts it: joint travel held together</li><li class="">a 0.4 N push shuts it: travel reaches 0 by 0.6 s</li><li class="">a 0.4 N push shuts it: travel settles at 0 ±0.5 within 0.8 s</li><li class="">left half open, friction holds it: joint travel held together</li><li class="">left half open, friction holds it: travel stays between 34.5 and 35.5</li><li class="">a 0.1 N nudge is below friction: joint travel held together</li><li class="">a 0.1 N nudge is below friction: travel stays between 19.5 and 20.5</li></ul></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A small box with a drawer that slides out. The outside is about 80 mm wide, 100 mm deep and 40 mm tall. The drawer slides out 70 mm and then stops by itself, so it cannot fall out, and it can still be pulled out on purpose for cleaning. Every part is printed, no metal. Prove the travel and the stop.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Joint.** The tray slides along +Y relative to the shell. The joint value is the travel in mm: 0 closed, 70 fully out.
+
+**Guidance.** Shell cavity 76.0 wide (x ±38.0), 36.0 tall (z 2.0 to 38.0), 94.0 deep (y −46.0 to 48.0, open at y = 48). Tray body 75.4 wide, 34.7 tall, 93.0 deep. Side clearance 0.3 each side. The tray rests on the floor; its wall tops are 1.3 below the roof (1.0 in the centred model placement), so a sagging roof does not rub.
+
+**Closed stop (0).** The tray's front panel (79.4 × 37.4 × 4.0) is larger than the opening (76.0 × 36.0). Its back face meets the shell's 2.0 front frame at y = 48.0. At this position the tray's back wall is 1.0 clear of the shell's back wall, so the panel alone takes the stop.
+
+**Open stop (70).** A 68.0 × 7.0 × 1.6 beam in the roof (x ±34, y 26 to 33) is cut free on its long sides by two 1.0 slots and fixed at both ends. A tooth 10.0 wide hangs from its centre: stop face at y = 27.0, bottom at z = 35.0, 45° ramp on its front side. The tray's wall tops are at z = 37.0, so the tooth overlaps the back wall by 2.0. The back wall's inner face starts at y = −43.0 and meets the stop face after 27.0 − (−43.0) = 70.0 mm.
+
+**Release.** Push the tooth up by 2.0 or more. Beam bending, fixed at both ends with a centre load: strain = 12 · δ · t / L² = 12 × 2.3 × 1.6 / 68² = 0.95 % at 2.3 mm lift, under PLA's ~2 % yield. Force ≈ 192 · E · I · δ / L³ ≈ 12 N (E 3500 MPa, I = 7 × 1.6³ / 12 = 2.39 mm⁴), a firm fingertip push.
+
+**Printing.** Shell on its back face, open front up: walls vertical, the beam flat in the layers so it bends along the layer lines, not across them. Tray on its bottom face, no supports.
+
+**Choices I made without the human:**
+- &quot;Pulled out on purpose&quot; means a deliberate release: push the tooth up and pull. I did not use a ramp that gives way under a hard pull, because then the stop strength depends on print quality and wears with use.
+- Outside size: 80.0 wide, 40.0 tall, 100.0 deep with the drawer closed (shell 96.0 + panel 4.0), handle adds 8.0 in front.
+- Travel 70 is measured from closed to stop. At 70 the tray is still 23 mm inside the shell.
+- Two parts only, both PLA, 2.0 walls.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

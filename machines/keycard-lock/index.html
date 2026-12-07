@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Keycard lock · the Inventor's library</title>
+<meta name="description" content="A lock opened by a punched card." />
+<meta property="og:title" content="Keycard lock · the Inventor's library" />
+<meta property="og:description" content="A lock opened by a punched card." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#52</span><span>a card as a key, a pattern that must match a code</span></div>
+    <h1>Keycard lock</h1>
+    <p class="lede">A lock opened by a punched card.</p>
+    <div class="box-facts"><div><b>144/144</b>proof checks pass</div><div><b>17</b>parts</div><div><b>26</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/keycard-lock-case-76x79/keycard-lock-case-76x79.glb" title="View in 3D"><img src="../../parts/keycard-lock-case-76x79/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">keycard-lock-case-76x79 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/keycard-lock-case-76x79/keycard-lock-case-76x79.glb">3D</button>
+    <a href="../../parts/keycard-lock-case-76x79/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/keycard-lock-case-76x79/drawing.pdf" download>PDF</a>
+    <a href="../../parts/keycard-lock-case-76x79/keycard-lock-case-76x79.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/keycard-lock-case-76x79/keycard-lock-case-76x79.step" download>STEP <small>0.3 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/keycard-lock-lid-50x79/keycard-lock-lid-50x79.glb" title="View in 3D"><img src="../../parts/keycard-lock-lid-50x79/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">keycard-lock-lid-50x79 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/keycard-lock-lid-50x79/keycard-lock-lid-50x79.glb">3D</button>
+    <a href="../../parts/keycard-lock-lid-50x79/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/keycard-lock-lid-50x79/drawing.pdf" download>PDF</a>
+    <a href="../../parts/keycard-lock-lid-50x79/keycard-lock-lid-50x79.3mf" download>3MF <small>70 KB</small></a>
+    <a href="../../parts/keycard-lock-lid-50x79/keycard-lock-lid-50x79.step" download>STEP <small>58 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6/snap-axle-d6.glb" title="View in 3D"><img src="../../parts/snap-axle-d6/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../rack-slider/">Rack and pinion slider</a>, <a href="../cam-follower/">Cam and follower</a>, <a href="../four-bar/">Crank-rocker linkage</a>, <a href="../geneva-drive/">Geneva drive</a> and 18 more</div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6/snap-axle-d6.glb">3D</button>
+    <a href="../../parts/snap-axle-d6/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/snap-axle-d6/drawing.pdf" download>PDF</a>
+    <a href="../../parts/snap-axle-d6/snap-axle-d6.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/snap-axle-d6/snap-axle-d6.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/needle-press-handle-72/needle-press-handle-72.glb" title="View in 3D"><img src="../../parts/needle-press-handle-72/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">needle-press-handle-72 <span class="rev">rev B</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/needle-press-handle-72/needle-press-handle-72.glb">3D</button>
+    <a href="../../parts/needle-press-handle-72/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/needle-press-handle-72/drawing.pdf" download>PDF</a>
+    <a href="../../parts/needle-press-handle-72/needle-press-handle-72.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/needle-press-handle-72/needle-press-handle-72.step" download>STEP <small>81 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/yoke-pin-d3-l78/yoke-pin-d3-l78.glb" title="View in 3D"><img src="../../parts/yoke-pin-d3-l78/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">yoke-pin-d3-l78 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/yoke-pin-d3-l78/yoke-pin-d3-l78.glb">3D</button>
+    <a href="../../parts/yoke-pin-d3-l78/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/yoke-pin-d3-l78/drawing.pdf" download>PDF</a>
+    <a href="../../parts/yoke-pin-d3-l78/yoke-pin-d3-l78.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/yoke-pin-d3-l78/yoke-pin-d3-l78.step" download>STEP <small>10 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/sprung-needle-4x4/sprung-needle-4x4.glb" title="View in 3D"><img src="../../parts/sprung-needle-4x4/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">sprung-needle-4x4 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/sprung-needle-4x4/sprung-needle-4x4.glb">3D</button>
+    <a href="../../parts/sprung-needle-4x4/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/sprung-needle-4x4/drawing.pdf" download>PDF</a>
+    <a href="../../parts/sprung-needle-4x4/sprung-needle-4x4.3mf" download>3MF <small>0.6 MB</small></a>
+    <a href="../../parts/sprung-needle-4x4/sprung-needle-4x4.step" download>STEP <small>35 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/code-frame-101101/code-frame-101101.glb" title="View in 3D"><img src="../../parts/code-frame-101101/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">code-frame-101101 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/code-frame-101101/code-frame-101101.glb">3D</button>
+    <a href="../../parts/code-frame-101101/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/code-frame-101101/drawing.pdf" download>PDF</a>
+    <a href="../../parts/code-frame-101101/code-frame-101101.3mf" download>3MF <small>74 KB</small></a>
+    <a href="../../parts/code-frame-101101/code-frame-101101.step" download>STEP <small>0.1 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/button-latch-bolt-t4/button-latch-bolt-t4.glb" title="View in 3D"><img src="../../parts/button-latch-bolt-t4/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">button-latch-bolt-t4 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../spring-padlock/">Spring padlock</a></div>
+  <div class="files">
+    <button data-glb="../../parts/button-latch-bolt-t4/button-latch-bolt-t4.glb">3D</button>
+    <a href="../../parts/button-latch-bolt-t4/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/button-latch-bolt-t4/drawing.pdf" download>PDF</a>
+    <a href="../../parts/button-latch-bolt-t4/button-latch-bolt-t4.3mf" download>3MF <small>50 KB</small></a>
+    <a href="../../parts/button-latch-bolt-t4/button-latch-bolt-t4.step" download>STEP <small>35 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-101101/punch-card-6bit-101101.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-101101/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-101101 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-101101/punch-card-6bit-101101.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-101101/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-101101/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-101101/punch-card-6bit-101101.3mf" download>3MF <small>51 KB</small></a>
+    <a href="../../parts/punch-card-6bit-101101/punch-card-6bit-101101.step" download>STEP <small>0.1 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-000000/punch-card-6bit-000000.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-000000/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-000000 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-000000/punch-card-6bit-000000.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-000000/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-000000/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-000000/punch-card-6bit-000000.3mf" download>3MF <small>40 KB</small></a>
+    <a href="../../parts/punch-card-6bit-000000/punch-card-6bit-000000.step" download>STEP <small>0.4 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-111111/punch-card-6bit-111111.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-111111/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-111111 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-111111/punch-card-6bit-111111.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-111111/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-111111/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-111111/punch-card-6bit-111111.3mf" download>3MF <small>65 KB</small></a>
+    <a href="../../parts/punch-card-6bit-111111/punch-card-6bit-111111.step" download>STEP <small>82 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-001101/punch-card-6bit-001101.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-001101/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-001101 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-001101/punch-card-6bit-001101.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-001101/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-001101/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-001101/punch-card-6bit-001101.3mf" download>3MF <small>54 KB</small></a>
+    <a href="../../parts/punch-card-6bit-001101/punch-card-6bit-001101.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-111101/punch-card-6bit-111101.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-111101/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-111101 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-111101/punch-card-6bit-111101.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-111101/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-111101/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-111101/punch-card-6bit-111101.3mf" download>3MF <small>58 KB</small></a>
+    <a href="../../parts/punch-card-6bit-111101/punch-card-6bit-111101.step" download>STEP <small>90 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-100101/punch-card-6bit-100101.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-100101/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-100101 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-100101/punch-card-6bit-100101.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-100101/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-100101/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-100101/punch-card-6bit-100101.3mf" download>3MF <small>57 KB</small></a>
+    <a href="../../parts/punch-card-6bit-100101/punch-card-6bit-100101.step" download>STEP <small>0.3 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-101001/punch-card-6bit-101001.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-101001/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-101001 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-101001/punch-card-6bit-101001.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-101001/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-101001/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-101001/punch-card-6bit-101001.3mf" download>3MF <small>56 KB</small></a>
+    <a href="../../parts/punch-card-6bit-101001/punch-card-6bit-101001.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-101111/punch-card-6bit-101111.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-101111/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-101111 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-101111/punch-card-6bit-101111.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-101111/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-101111/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-101111/punch-card-6bit-101111.3mf" download>3MF <small>62 KB</small></a>
+    <a href="../../parts/punch-card-6bit-101111/punch-card-6bit-101111.step" download>STEP <small>96 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/punch-card-6bit-101100/punch-card-6bit-101100.glb" title="View in 3D"><img src="../../parts/punch-card-6bit-101100/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">punch-card-6bit-101100 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/punch-card-6bit-101100/punch-card-6bit-101100.glb">3D</button>
+    <a href="../../parts/punch-card-6bit-101100/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/punch-card-6bit-101100/drawing.pdf" download>PDF</a>
+    <a href="../../parts/punch-card-6bit-101100/punch-card-6bit-101100.3mf" download>3MF <small>55 KB</small></a>
+    <a href="../../parts/punch-card-6bit-101100/punch-card-6bit-101100.step" download>STEP <small>0.3 MB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> code frame goes down 7.5 mm right of its place, its lower bar beside the guide block</li><li><b>2</b> bolt, its spring in its bore, drops onto the frame between the two tines</li><li><b>3</b> frame slides left under the card plane and the guide rise; the bolt goes with it and its spring closes on the bridge</li><li><b>4</b> the bolt rides on the frame</li><li><b>5</b> needle 1 drops into its guide hole; its spring goes on the ear post</li><li><b>6</b> needle 2 drops into its guide hole; its spring goes on the ear post</li><li><b>7</b> needle 3 drops into its guide hole; its spring goes on the ear post</li><li><b>8</b> needle 4 drops into its guide hole; its spring goes on the ear post</li><li><b>9</b> needle 5 drops into its guide hole; its spring goes on the ear post</li><li><b>10</b> needle 6 drops into its guide hole; its spring goes on the ear post</li><li><b>11</b> handle goes down over the needle springs and the two return springs; posts into their slots, gate into its hole</li><li><b>12</b> yoke pin goes in through the front wall slot, under the six ears, and on through the rear post into the back wall pocket</li><li><b>13</b> lid goes down over the bolt: the thumb tab through its slot, the nose into the open slot of the skirt</li><li><b>14</b> snap axle down through the lid into a corner post; the barb clicks into the cavity</li><li><b>15</b> snap axle down through the lid into a corner post; the barb clicks into the cavity</li><li><b>16</b> snap axle down through the lid into a corner post; the barb clicks into the cavity</li><li><b>17</b> snap axle down through the lid into a corner post; the barb clicks into the cavity</li><li><b>18</b> the card 101101 waits in front of the slot</li><li><b>19</b> test card 000000, parked for the proof</li><li><b>20</b> test card 111111, parked for the proof</li><li><b>21</b> test card 001101, parked for the proof</li><li><b>22</b> test card 111101, parked for the proof</li><li><b>23</b> test card 100101, parked for the proof</li><li><b>24</b> test card 101001, parked for the proof</li><li><b>25</b> test card 101111, parked for the proof</li><li><b>26</b> test card 101100, parked for the proof</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>144/144 pass</span></div><ul class="checks"><li class="">press: reaches its stop at 0 (exact)</li><li class="">press: blocked 1° past the stop at 0 (exact)</li><li class="">press: reaches its stop at 9.5 (exact)</li><li class="">press: blocked 1° past the stop at 9.5 (exact)</li><li class="">contact solver placed every follower of read-101101</li><li class="">needle-1 goes where its designed table says along read-101101 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-101101 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-101101 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-101101 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-101101 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-101101 (±0.05)</li><li class="">draw goes where its designed table says along read-101101 (±0.03)</li><li class="">contact solver placed every follower of read-000000</li><li class="">needle-1 goes where its designed table says along read-000000 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-000000 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-000000 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-000000 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-000000 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-000000 (±0.05)</li><li class="">draw goes where its designed table says along read-000000 (±0.03)</li><li class="">contact solver placed every follower of read-111111</li><li class="">needle-1 goes where its designed table says along read-111111 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-111111 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-111111 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-111111 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-111111 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-111111 (±0.05)</li><li class="">draw goes where its designed table says along read-111111 (±0.03)</li><li class="">contact solver placed every follower of read-001101</li><li class="">needle-1 goes where its designed table says along read-001101 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-001101 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-001101 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-001101 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-001101 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-001101 (±0.05)</li><li class="">draw goes where its designed table says along read-001101 (±0.03)</li><li class="">contact solver placed every follower of read-111101</li><li class="">needle-1 goes where its designed table says along read-111101 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-111101 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-111101 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-111101 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-111101 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-111101 (±0.05)</li><li class="">draw goes where its designed table says along read-111101 (±0.03)</li><li class="">contact solver placed every follower of read-100101</li><li class="">needle-1 goes where its designed table says along read-100101 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-100101 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-100101 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-100101 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-100101 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-100101 (±0.05)</li><li class="">draw goes where its designed table says along read-100101 (±0.03)</li><li class="">contact solver placed every follower of read-101001</li><li class="">needle-1 goes where its designed table says along read-101001 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-101001 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-101001 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-101001 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-101001 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-101001 (±0.05)</li><li class="">draw goes where its designed table says along read-101001 (±0.03)</li><li class="">contact solver placed every follower of read-101111</li><li class="">needle-1 goes where its designed table says along read-101111 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-101111 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-101111 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-101111 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-101111 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-101111 (±0.05)</li><li class="">draw goes where its designed table says along read-101111 (±0.03)</li><li class="">contact solver placed every follower of read-101100</li><li class="">needle-1 goes where its designed table says along read-101100 (±0.05)</li><li class="">needle-2 goes where its designed table says along read-101100 (±0.05)</li><li class="">needle-3 goes where its designed table says along read-101100 (±0.05)</li><li class="">needle-4 goes where its designed table says along read-101100 (±0.05)</li><li class="">needle-5 goes where its designed table says along read-101100 (±0.05)</li><li class="">needle-6 goes where its designed table says along read-101100 (±0.05)</li><li class="">draw goes where its designed table says along read-101100 (±0.03)</li><li class="">contact solver placed every follower of read-none</li><li class="">needle-1 goes where its designed table says along read-none (±0.05)</li><li class="">needle-2 goes where its designed table says along read-none (±0.05)</li><li class="">needle-3 goes where its designed table says along read-none (±0.05)</li><li class="">needle-4 goes where its designed table says along read-none (±0.05)</li><li class="">needle-5 goes where its designed table says along read-none (±0.05)</li><li class="">needle-6 goes where its designed table says along read-none (±0.05)</li><li class="">draw goes where its designed table says along read-none (±0.03)</li><li class="">contact solver placed every follower of idle-handle-up</li><li class="">needle-1 goes where its designed table says along idle-handle-up (±0.05)</li><li class="">needle-2 goes where its designed table says along idle-handle-up (±0.05)</li><li class="">needle-3 goes where its designed table says along idle-handle-up (±0.05)</li><li class="">needle-4 goes where its designed table says along idle-handle-up (±0.05)</li><li class="">needle-5 goes where its designed table says along idle-handle-up (±0.05)</li><li class="">needle-6 goes where its designed table says along idle-handle-up (±0.05)</li><li class="">draw goes where its designed table says along idle-handle-up (±0.03)</li><li class="">contact solver placed every follower of press-101101</li><li class="">needle-1 goes where its designed table says along press-101101 (±0.05)</li><li class="">needle-2 goes where its designed table says along press-101101 (±0.05)</li><li class="">needle-3 goes where its designed table says along press-101101 (±0.05)</li><li class="">needle-4 goes where its designed table says along press-101101 (±0.05)</li><li class="">needle-5 goes where its designed table says along press-101101 (±0.05)</li><li class="">needle-6 goes where its designed table says along press-101101 (±0.05)</li><li class="">contact solver placed every follower of card-hold</li><li class="">card goes where its designed table says along card-hold (±0.05)</li><li class="">code-frame-101101 and needle-1 never overlap along draw-101101</li><li class="">code-frame-101101 keeps a 0.3 mm gap to needle-1 where they touch (±0.05)</li><li class="">code-frame-101101 and needle-2 never overlap along draw-101101</li><li class="">code-frame-101101 keeps a 0.3 mm gap to needle-2 where they touch (±0.05)</li><li class="">code-frame-101101 and needle-3 never overlap along draw-101101</li><li class="">code-frame-101101 keeps a 0.3 mm gap to needle-3 where they touch (±0.05)</li><li class="">code-frame-101101 and needle-4 never overlap along draw-101101</li><li class="">code-frame-101101 keeps a 0.3 mm gap to needle-4 where they touch (±0.05)</li><li class="">code-frame-101101 and needle-5 never overlap along draw-101101</li><li class="">code-frame-101101 keeps a 0.3 mm gap to needle-5 where they touch (±0.05)</li><li class="">code-frame-101101 and needle-6 never overlap along draw-101101</li><li class="">code-frame-101101 keeps a 0.3 mm gap to needle-6 where they touch (±0.05)</li><li class="">motion study read-101101 checked every step</li><li class="">no part passes into another along read-101101</li><li class="">motion study read-000000 checked every step</li><li class="">no part passes into another along read-000000</li><li class="">motion study read-111111 checked every step</li><li class="">no part passes into another along read-111111</li><li class="">motion study read-001101 checked every step</li><li class="">no part passes into another along read-001101</li><li class="">motion study read-111101 checked every step</li><li class="">no part passes into another along read-111101</li><li class="">motion study read-100101 checked every step</li><li class="">no part passes into another along read-100101</li><li class="">motion study read-101001 checked every step</li><li class="">no part passes into another along read-101001</li><li class="">motion study read-101111 checked every step</li><li class="">no part passes into another along read-101111</li><li class="">motion study read-101100 checked every step</li><li class="">no part passes into another along read-101100</li><li class="">motion study read-none checked every step</li><li class="">no part passes into another along read-none</li><li class="">motion study idle-handle-up checked every step</li><li class="">no part passes into another along idle-handle-up</li><li class="">motion study draw-101101 checked every step</li><li class="">no part passes into another along draw-101101</li><li class="">motion study press-101101 checked every step</li><li class="">no part passes into another along press-101101</li><li class="">motion study card-hold checked every step</li><li class="">no part passes into another along card-hold</li><li class="">motion study card-out checked every step</li><li class="">no part passes into another along card-out</li><li class="">every exact measurement was complete</li></ul></div>
+    <div class="parts"><div class="parts-title"><span>physics sim</span><span>73/73 pass</span></div><ul class="checks"><li class="">Godot ran every scenario</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact finger-on-needle-1 sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact lower-bar-on-needle-2 sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact needle-1-deep-stop sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact needle-1-on-001101 sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact needle-1-on-111101 sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact needle-2-deep-stop sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact needle-2-on-001101 sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact needle-2-on-111101 sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: contact thumb-tab-in-lid-slot sank no deeper than 0.1 mm</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint axle-1-in-lid held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint axle-2-in-lid held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint axle-3-in-lid held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint axle-4-in-lid held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint bolt-on-frame held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card-000000 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card-001101 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card-100101 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card-101001 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card-101100 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card-101111 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card-111101 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint card-111111 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint draw held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint lid-on-case held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint needle-1 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint needle-2 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint needle-3 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint needle-4 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint needle-5 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint needle-6 held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint pin-in-handle held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: joint press held together</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: draw stays between -0.05 and 0.3</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: needle-1 stays between 1.9 and 2.1</li><li class="">card 001101 (no hole at bit 1): 20 N on the bolt moves it at most 0.3 mm: needle-2 stays between 1.9 and 2.1</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact finger-on-needle-1 sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact lower-bar-on-needle-2 sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact needle-1-deep-stop sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact needle-1-on-001101 sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact needle-1-on-111101 sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact needle-2-deep-stop sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact needle-2-on-001101 sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact needle-2-on-111101 sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: contact thumb-tab-in-lid-slot sank no deeper than 0.1 mm</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint axle-1-in-lid held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint axle-2-in-lid held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint axle-3-in-lid held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint axle-4-in-lid held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint bolt-on-frame held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card-000000 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card-001101 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card-100101 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card-101001 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card-101100 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card-101111 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card-111101 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint card-111111 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint draw held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint lid-on-case held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint needle-1 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint needle-2 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint needle-3 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint needle-4 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint needle-5 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint needle-6 held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint pin-in-handle held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: joint press held together</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: draw stays between -0.05 and 0.3</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: needle-2 stays between 7.9 and 8.1</li><li class="">card 111101 (extra hole at bit 2): 20 N on the bolt moves it at most 0.3 mm: needle-1 stays between 7.9 and 8.1</li></ul></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A lock opened by a punched card. Pushing a card into a slot, the user presses a handle that lets six needles forward. A blocking bar under the needles has notches at the code's places: the bolt can be drawn only if every needle that passes a hole lands in a notch, and every needle that meets card stops above the bar. So the card must have holes exactly at the code's places. Reuse the library's card reader needles and the library padlock's bolt and spring where they fit. Nothing over 150 mm. Printed parts and bought springs.
+
+Prove that the card with the code 101101 draws the bolt. Prove that the bolt stays blocked with no card, with a card with no holes, with a card with every hole, and with each of the six cards that differ from the code in one place. Prove that the card can come out only with the needles drawn back, and that nothing overlaps. In the physics sim, prove that a 20 N pull on the bolt with a wrong card does not move it more than 0.3 mm.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>Machine frame: origin on the needle row's centre line, in the plane of the card's bottom face. X across the case (+X towards the bolt's nose), Y up, Z along the row (+Z to the front slot). Needle k stands at z = 28 - 8k.
+
+**Card.** A 2.0 plate, 23 wide, slides along -Z in a 2.6 slot (0.3 each side) until its back edge meets the stop at z = -26.3. Holes Ø5.0 at the code's places. A shoulder at z = 26.5 faces the front; the narrower grip (12 wide) stands 10.5 out of the slot.
+
+**Handle** (joint `press`, slider along -Y, 0 to 9.5). A plate with six spring pockets, two posts in slots at the ends of the row, a gate under the front post, and a Ø3.0 yoke pin through both posts. The pin runs under all six ears. Up stop: the pin's top meets the tops of its slots in the front and back walls (y 19.7). Down stop: the pin's underside meets the yoke slot's floor (y 7.2). Two return springs (0.40 N each at rest) hold it up.
+
+**Needles** (joints `needle-1` to `needle-6`, sliders along -Y, from 0). Each slides in a square guide, 0.15 clear across X and 0.3 across Z. Its spring (the padlock latch spring, 14.0 long at rest, 0.16 N) pushes it down onto the pin, so needle-k = press + 0.3 while the handle goes down, until the needle stops:
+- over card at 2.0, its tip on the card's top face (y 2.0);
+- over a hole, or with no card, at 8.0, its ear on the guide block's top (y 12.0), tip 4.0 below the card's underside.
+At press 9.2 the shallow springs are 6.8 long (0.74 N) and the deep ones 12.8 (0.26 N).
+
+**Code frame and bolt** (joint `draw`, slider along -X, 0 to 4.0). One C-shaped slide around the guide block's front edge:
+- *Lower bar* under the card, y -3.6 to -0.6. Its edge is at x = 2.15, 0.15 off every needle's flat face (x = 2.0). At bits 1, 3, 4, 6 it has notches 4.6 wide and 4.15 deep, so a deep needle there lets it pass. At bits 2 and 5 it has none, so a deep needle there (an unwanted hole) holds it after 0.15. A shallow needle's tip stands at y 2.0, 2.6 above the bar.
+- *Upper comb* over the guide block, y 15.6 to 18.6, riding 0.3 over a fixed rise. At bits 1, 3, 4, 6 its fingers stand 0.15 off the needles' faces. A needle there that is shallow (top at y 21) or retracted (top at 23) is in the fingers' path. A deep one (top at y 15.0) passes 0.6 under them. At bits 2 and 5 the comb has notches, so the shallow needles there pass.
+- *Bolt*: the library bolt rests on the frame's carrier between two tines, 0.05 off each end, so it and the frame move as one. The lid's slot ends stop its riser at 0 (locked) and at 4.0 (drawn). The bolt spring (the padlock's latch spring, 12.7 long locked, 0.26 N; 8.7 drawn, 0.58 N) pushes it from a bridge in the case back to 0.
+
+**Truth table.** Per place: the frame passes if the needle is deep at a 1 or shallow at a 0. Card 101101: all six pass, the bolt draws 4.0. No card, or 111111: needles at bits 2 and 5 are deep and hold the bar. 000000: needles at bits 1, 3, 4, 6 are shallow and hold the comb. Each one-place change holds at exactly that place. Handle up: all needles retracted, the comb holds at bits 1, 3, 4, 6, so the lock stays shut until the handle is pressed.
+
+**Card interlock.** The gate hangs from the handle, x -6.6 to -4.1, z 27 to 30, 0.5 in front of the card's shoulder. Its bottom is at y = 3.0 - press. With the handle up it is 1.0 above the card. From press 1.0 it is below the card's top, so the card can move at most 0.5. A needle rests on the pin, so its tip is at y ≥ 3.7 - press: at press 1.0 every tip is still at least 0.7 above the card's top (y 2.0). So the gate holds the card before any tip can reach it, and lets it go only after every tip is back out. A deep needle in a hole holds the card as well.
+
+**While the bolt is drawn**, the deep needles at bits 1, 3, 4, 6 sit under the comb's fingers. The handle cannot rise until the bolt is back, so the card stays captive while the lock is open.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'y', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

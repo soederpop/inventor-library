@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sequential puzzle box · the Inventor's library</title>
+<meta name="description" content="A closed printed box with a lid that opens only after three hidden steps done in order: slide a side panel, then turn a knob that the panel's slide has freed, then press a button that the knob's turn has freed; the…" />
+<meta property="og:title" content="Sequential puzzle box · the Inventor's library" />
+<meta property="og:description" content="A closed printed box with a lid that opens only after three hidden steps done in order: slide a side panel, then turn a knob that the panel's slide has freed, then press a button that the knob's turn has freed; the…" />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#36</span><span>interlocks in a chain, each step frees only the next</span></div>
+    <h1>Sequential puzzle box</h1>
+    <p class="lede">A closed printed box with a lid that opens only after three hidden steps done in order: slide a side panel, then turn a knob that the panel's slide has freed, then press a button that the knob's turn has freed; the…</p>
+    <div class="box-facts"><div><b>83/83</b>proof checks pass</div><div><b>6</b>parts</div><div><b>8</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/puzzle-box-body-110x90/puzzle-box-body-110x90.glb" title="View in 3D"><img src="../../parts/puzzle-box-body-110x90/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">puzzle-box-body-110x90 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/puzzle-box-body-110x90/puzzle-box-body-110x90.glb">3D</button>
+    <a href="../../parts/puzzle-box-body-110x90/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/puzzle-box-body-110x90/drawing.pdf" download>PDF</a>
+    <a href="../../parts/puzzle-box-body-110x90/puzzle-box-body-110x90.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/puzzle-box-body-110x90/puzzle-box-body-110x90.step" download>STEP <small>0.1 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/slide-panel-90x66-pin/slide-panel-90x66-pin.glb" title="View in 3D"><img src="../../parts/slide-panel-90x66-pin/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">slide-panel-90x66-pin <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/slide-panel-90x66-pin/slide-panel-90x66-pin.glb">3D</button>
+    <a href="../../parts/slide-panel-90x66-pin/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/slide-panel-90x66-pin/drawing.pdf" download>PDF</a>
+    <a href="../../parts/slide-panel-90x66-pin/slide-panel-90x66-pin.3mf" download>3MF <small>58 KB</small></a>
+    <a href="../../parts/slide-panel-90x66-pin/slide-panel-90x66-pin.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/sequence-disc-r18/sequence-disc-r18.glb" title="View in 3D"><img src="../../parts/sequence-disc-r18/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">sequence-disc-r18 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/sequence-disc-r18/sequence-disc-r18.glb">3D</button>
+    <a href="../../parts/sequence-disc-r18/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/sequence-disc-r18/drawing.pdf" download>PDF</a>
+    <a href="../../parts/sequence-disc-r18/sequence-disc-r18.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/sequence-disc-r18/sequence-disc-r18.step" download>STEP <small>45 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/knob-hex-snap-d28/knob-hex-snap-d28.glb" title="View in 3D"><img src="../../parts/knob-hex-snap-d28/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">knob-hex-snap-d28 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../counter/">Three-digit counter</a></div>
+  <div class="files">
+    <button data-glb="../../parts/knob-hex-snap-d28/knob-hex-snap-d28.glb">3D</button>
+    <a href="../../parts/knob-hex-snap-d28/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/knob-hex-snap-d28/drawing.pdf" download>PDF</a>
+    <a href="../../parts/knob-hex-snap-d28/knob-hex-snap-d28.3mf" download>3MF <small>0.6 MB</small></a>
+    <a href="../../parts/knob-hex-snap-d28/knob-hex-snap-d28.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/push-bolt-d8-l39/push-bolt-d8-l39.glb" title="View in 3D"><img src="../../parts/push-bolt-d8-l39/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">push-bolt-d8-l39 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/push-bolt-d8-l39/push-bolt-d8-l39.glb">3D</button>
+    <a href="../../parts/push-bolt-d8-l39/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/push-bolt-d8-l39/drawing.pdf" download>PDF</a>
+    <a href="../../parts/push-bolt-d8-l39/push-bolt-d8-l39.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/push-bolt-d8-l39/push-bolt-d8-l39.step" download>STEP <small>37 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/slide-lid-104x77-tab/slide-lid-104x77-tab.glb" title="View in 3D"><img src="../../parts/slide-lid-104x77-tab/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">slide-lid-104x77-tab</div>
+  
+  <div class="files">
+    <button data-glb="../../parts/slide-lid-104x77-tab/slide-lid-104x77-tab.glb">3D</button>
+    
+    
+    <a href="../../parts/slide-lid-104x77-tab/slide-lid-104x77-tab.3mf" download>3MF <small>36 KB</small></a>
+    <a href="../../parts/slide-lid-104x77-tab/slide-lid-104x77-tab.step" download>STEP <small>71 KB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> push bolt, spring in its back end, drops into the cradle behind the front wall</li><li><b>2</b> the spring pushes it through the button bore; the button is held pressed</li><li><b>3</b> lid slides on from the right; its tab passes over the low right wall and beside the pressed bolt</li><li><b>4</b> button let go: the bolt springs out and holds the lid's tab</li><li><b>5</b> disc goes in through the open left side, hub under the tooth</li><li><b>6</b> disc moves forward; its stop pin enters the arc groove</li><li><b>7</b> knob pushes through the front bore and clicks into the disc</li><li><b>8</b> panel slides on from the left: foot into the floor slot, top under the lid, pin into the notch. Locked.</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>83/83 pass</span></div><ul class="checks"><li class="">contact solver placed every follower of relatch-ramp</li><li class="">plunger goes where its designed table says along relatch-ramp (±0.05)</li><li class="">contact solver placed every follower of knob-blocked</li><li class="">knob goes where its designed table says along knob-blocked (±0.02)</li><li class="">contact solver placed every follower of button-blocked-home</li><li class="">plunger goes where its designed table says along button-blocked-home (±0.02)</li><li class="">contact solver placed every follower of button-blocked-panel</li><li class="">plunger goes where its designed table says along button-blocked-panel (±0.02)</li><li class="">contact solver placed every follower of lid-locked-home</li><li class="">lid goes where its designed table says along lid-locked-home (±0.02)</li><li class="">contact solver placed every follower of lid-locked-panel</li><li class="">lid goes where its designed table says along lid-locked-panel (±0.02)</li><li class="">contact solver placed every follower of lid-locked-knob</li><li class="">lid goes where its designed table says along lid-locked-knob (±0.02)</li><li class="">contact solver placed every follower of knob-held-by-button</li><li class="">knob goes where its designed table says along knob-held-by-button (±0.05)</li><li class="">contact solver placed every follower of panel-held-by-knob</li><li class="">panel goes where its designed table says along panel-held-by-knob (±0.02)</li><li class="">slide-panel-90x66-pin and puzzle-box-body-110x90 never overlap along open-1-panel</li><li class="">slide-panel-90x66-pin keeps a 0.3 mm gap to puzzle-box-body-110x90 where they touch (±0.02)</li><li class="">push-bolt-d8-l39 and sequence-disc-r18 never overlap along open-2-knob</li><li class="">push-bolt-d8-l39 keeps a 0.3 mm gap to sequence-disc-r18 where they touch (±0.02)</li><li class="">push-bolt-d8-l39 and sequence-disc-r18 never overlap along open-3-button</li><li class="">push-bolt-d8-l39 keeps a 0.3 mm gap to sequence-disc-r18 where they touch (±0.02)</li><li class="">slide-lid-104x77-tab and puzzle-box-body-110x90 never overlap along open-4-lid</li><li class="">slide-lid-104x77-tab keeps a 0.3 mm gap to puzzle-box-body-110x90 where they touch (±0.02)</li><li class="">slide-lid-104x77-tab and puzzle-box-body-110x90 never overlap along close-1-lid</li><li class="">slide-lid-104x77-tab keeps a 0.3 mm gap to puzzle-box-body-110x90 where they touch (±0.02)</li><li class="">slide-panel-90x66-pin and puzzle-box-body-110x90 never overlap along close-4-panel</li><li class="">slide-panel-90x66-pin keeps a 0.3 mm gap to puzzle-box-body-110x90 where they touch (±0.02)</li><li class="">push-bolt-d8-l39 and slide-lid-104x77-tab never overlap along relatch-ramp</li><li class="">push-bolt-d8-l39 keeps a 0.2 mm gap to slide-lid-104x77-tab where they touch (±0.05)</li><li class="">slide-panel-90x66-pin and sequence-disc-r18 never overlap along knob-blocked</li><li class="">slide-panel-90x66-pin keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)</li><li class="">push-bolt-d8-l39 and sequence-disc-r18 never overlap along button-blocked-home</li><li class="">push-bolt-d8-l39 keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)</li><li class="">push-bolt-d8-l39 and sequence-disc-r18 never overlap along button-blocked-panel</li><li class="">push-bolt-d8-l39 keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)</li><li class="">slide-lid-104x77-tab and push-bolt-d8-l39 never overlap along lid-locked-home</li><li class="">slide-lid-104x77-tab keeps a 0.1 mm gap to push-bolt-d8-l39 where they touch (±0.02)</li><li class="">slide-lid-104x77-tab and push-bolt-d8-l39 never overlap along lid-locked-panel</li><li class="">slide-lid-104x77-tab keeps a 0.1 mm gap to push-bolt-d8-l39 where they touch (±0.02)</li><li class="">slide-lid-104x77-tab and push-bolt-d8-l39 never overlap along lid-locked-knob</li><li class="">slide-lid-104x77-tab keeps a 0.1 mm gap to push-bolt-d8-l39 where they touch (±0.02)</li><li class="">push-bolt-d8-l39 and sequence-disc-r18 never overlap along knob-held-by-button</li><li class="">push-bolt-d8-l39 keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)</li><li class="">slide-panel-90x66-pin and sequence-disc-r18 never overlap along panel-held-by-knob</li><li class="">slide-panel-90x66-pin keeps a 0.1 mm gap to sequence-disc-r18 where they touch (±0.02)</li><li class="">motion study open-1-panel checked every step</li><li class="">no part passes into another along open-1-panel</li><li class="">motion study open-2-knob checked every step</li><li class="">no part passes into another along open-2-knob</li><li class="">motion study open-3-button checked every step</li><li class="">no part passes into another along open-3-button</li><li class="">motion study open-4-lid checked every step</li><li class="">no part passes into another along open-4-lid</li><li class="">motion study close-1-lid checked every step</li><li class="">no part passes into another along close-1-lid</li><li class="">motion study close-2-release checked every step</li><li class="">no part passes into another along close-2-release</li><li class="">motion study close-3-knob checked every step</li><li class="">no part passes into another along close-3-knob</li><li class="">motion study close-4-panel checked every step</li><li class="">no part passes into another along close-4-panel</li><li class="">motion study relatch-ramp checked every step</li><li class="">no part passes into another along relatch-ramp</li><li class="">motion study knob-blocked checked every step</li><li class="">no part passes into another along knob-blocked</li><li class="">motion study button-blocked-home checked every step</li><li class="">no part passes into another along button-blocked-home</li><li class="">motion study button-blocked-panel checked every step</li><li class="">no part passes into another along button-blocked-panel</li><li class="">motion study lid-locked-home checked every step</li><li class="">no part passes into another along lid-locked-home</li><li class="">motion study lid-locked-panel checked every step</li><li class="">no part passes into another along lid-locked-panel</li><li class="">motion study lid-locked-knob checked every step</li><li class="">no part passes into another along lid-locked-knob</li><li class="">motion study knob-held-by-button checked every step</li><li class="">no part passes into another along knob-held-by-button</li><li class="">motion study panel-held-by-knob checked every step</li><li class="">no part passes into another along panel-held-by-knob</li><li class="">every exact measurement was complete</li></ul></div>
+    <div class="parts"><div class="parts-title"><span>physics sim</span><span>9/9 pass</span></div><ul class="checks"><li class="">Godot ran every scenario</li><li class="">button let go halfway returns to its start: contact tooth-on-front-wall sank no deeper than 0.1 mm</li><li class="">button let go halfway returns to its start: joint knob held together</li><li class="">button let go halfway returns to its start: joint knob-on-disc held together</li><li class="">button let go halfway returns to its start: joint lid held together</li><li class="">button let go halfway returns to its start: joint panel held together</li><li class="">button let go halfway returns to its start: joint plunger held together</li><li class="">button let go halfway returns to its start: plunger settles at -0.3 ±0.15 within 0.3 s</li><li class="">button let go halfway returns to its start: knob stays between 89 and 91</li></ul></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A closed printed box with a lid that opens only after three hidden steps done in order: slide a side panel, then turn a knob that the panel's slide has freed, then press a button that the knob's turn has freed; the button frees the lid. Each step is blocked by a hidden part until the step before it is done. Nothing on the outside shows the order. Box at most 120 mm on each side. Printed parts and bought springs.
+
+Look up how Japanese puzzle boxes and sequential discovery puzzles hide their interlocks before you design.
+
+Prove the right order opens the lid. Prove that each of the other five orders of the three steps is blocked at its first wrong step, by geometry and not by friction. Prove that the steps undo in reverse order to close the box, and that the box locks again when the panel slides back, and that nothing overlaps at any step. If springs return the parts, prove in the physics sim that a part let go halfway through its step returns to its start.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>Machine frame: origin at the centre of the bottom face, X left to right, Y from the front face (y = -45) to the back, Z up.
+
+**Panel** (joint `panel`, slider along +Y, 0 to 12.0; hard stops at -0.3 and 12.3). The left wall, 5.7 thick, x -55 to -49.3. Three features on its hidden inner face:
+
+- A bottom tongue (x -49.3 to -39.3, z 4.3 to 6.7, 30 long) in a floor slot (z 4.0 to 7.0, 42.6 long). The slot's ends are the stops.
+- A top tongue (z 60.3 to 63.7) under the lid. A lip under the lid stands 0.6 inside its end. The lid keeps the panel down and in.
+- An arm with a Ø5.0 pin along +Y at (x -40, z 30). At panel 0 its tip is at y -31.4, 5.0 deep in the disc's notch. At panel 5.0 the tip leaves the disc's back face (y -26.4); at 12.0 it is 7.0 behind it.
+
+**Knob and disc** (joint `knob`, revolute about +Y through (x -25, z 30), 0 to 90°, clockwise seen from the front; hard stops at -0.5° and 90.5°). The library knob turns in a Ø10.6 bore in the 6.0 front wall and drives the disc by its hex. The disc: hub Ø24 (y -38.7 to -32.4), plate R18 (y -32.4 to -26.4), one notch 5.6 wide from r 12 through the rim. At 0° the notch faces -X, where the pin is; at 90° it faces +Z, under the tooth. The stop pin (Ø3.0 on r 9.5) runs in a groove with R1.8 ends, 0.07 short of each end at 0° and 90°.
+
+**Button and bolt** (joint `plunger`, slider along +Y, 0 to 5.5; hard stops at -0.3 and 5.8). A Ø8.0 rod at (x -25, z 52.3) through a Ø8.6 bore in the front wall and back into an open-top cradle. The button end stands 6.0 proud at rest.
+
+- Tooth under the rod: x -27.2 to -22.8, z 42.3 to 50, y -38.7 to -32.7 at rest. It is 0.3 in front of the disc's front face. Its front face on the wall is the out-stop.
+- Pressed 5.5, the tooth is 5.2 into the disc's thickness and still 0.8 short of its back face, so it stays in the notch and holds the knob.
+- Bolt on top: x -29 to -21, y -35 to -25 at rest, z 55 to 63.7, with a 45° ramp from (-26, -35) to (-21, -30).
+- In-stop: the rod's back end on the cradle step at y -6.2.
+
+**Lid** (joint `lid`, slider along +X, 0 to 80 and off; hard stop at -0.3). Tongues in two grooves in the front and back walls, closed at x -46.0. The latch tab hangs below it: x -35.3 to -29.3, y -38.7 to -31.0, z 57 to 64. The tab's right face stands 0.3 from the bolt's left face. The right wall is low (top z 56.4); an end flange on the lid closes the gap over it, and the tab passes over it when the lid slides off.
+
+**The order, in numbers:**
+
+| Try | What stops it | Where it stops |
+|---|---|---|
+| knob first | pin in the notch, sideways | knob 0.76° (gap 0.1) |
+| button first, or after the panel only | tooth on the disc's front face | button 0.2 (gap 0.1) |
+| lid before the button | tab on the bolt's hold face | lid 0.2 (gap 0.1) |
+| panel home with the knob turned | pin tip on the disc's back face | panel 5.1 |
+| knob home with the button pressed | tooth in the notch | knob 88.39° |
+| knob within 0.5° of 90 | tooth enters the notch | free |
+| button past 3.79 | bolt leaves the tab | lid free from button 4.36 |
+
+**Spring.** A compression spring in a Ø5.1 bore 8 deep in the rod's back end and a Ø5.1 seat 5 deep in the cradle's end wall, guided between them by a Ø5.1 half trough. Length 25.5 at rest, 20.0 pressed, 19.7 at the in-stop, 25.8 at the out-stop. Free length 30.0, rate 0.1 N/mm: 0.42 N at the out-stop, 0.45 N at rest, 1.00 N pressed.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

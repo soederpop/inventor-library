@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Toggle clamp · the Inventor's library</title>
+<meta name="description" content="A hand toggle clamp on a base: pull the handle down and a clamp arm swings down onto a 10 mm thick part and locks there, because the linkage passes just over its centre and stops on a hard stop." />
+<meta property="og:title" content="Toggle clamp · the Inventor's library" />
+<meta property="og:description" content="A hand toggle clamp on a base: pull the handle down and a clamp arm swings down onto a 10 mm thick part and locks there, because the linkage passes just over its centre and stops on a hard stop." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#16</span><span>over-centre lock</span></div>
+    <h1>Toggle clamp</h1>
+    <p class="lede">A hand toggle clamp on a base: pull the handle down and a clamp arm swings down onto a 10 mm thick part and locks there, because the linkage passes just over its centre and stops on a hard stop.</p>
+    <div class="box-facts"><div><b>33/33</b>proof checks pass</div><div><b>7</b>parts</div><div><b>8</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/channel-base-150x46/channel-base-150x46.glb" title="View in 3D"><img src="../../parts/channel-base-150x46/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">channel-base-150x46 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/channel-base-150x46/channel-base-150x46.glb">3D</button>
+    <a href="../../parts/channel-base-150x46/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/channel-base-150x46/drawing.pdf" download>PDF</a>
+    <a href="../../parts/channel-base-150x46/channel-base-150x46.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/channel-base-150x46/channel-base-150x46.step" download>STEP <small>72 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/work-block-10/work-block-10.glb" title="View in 3D"><img src="../../parts/work-block-10/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">work-block-10 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/work-block-10/work-block-10.glb">3D</button>
+    <a href="../../parts/work-block-10/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/work-block-10/drawing.pdf" download>PDF</a>
+    <a href="../../parts/work-block-10/work-block-10.3mf" download>3MF <small>13 KB</small></a>
+    <a href="../../parts/work-block-10/work-block-10.step" download>STEP <small>10 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/clamp-handle-c18/clamp-handle-c18.glb" title="View in 3D"><img src="../../parts/clamp-handle-c18/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">clamp-handle-c18 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/clamp-handle-c18/clamp-handle-c18.glb">3D</button>
+    <a href="../../parts/clamp-handle-c18/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/clamp-handle-c18/drawing.pdf" download>PDF</a>
+    <a href="../../parts/clamp-handle-c18/clamp-handle-c18.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/clamp-handle-c18/clamp-handle-c18.step" download>STEP <small>59 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/toggle-link-c27/toggle-link-c27.glb" title="View in 3D"><img src="../../parts/toggle-link-c27/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">toggle-link-c27 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/toggle-link-c27/toggle-link-c27.glb">3D</button>
+    <a href="../../parts/toggle-link-c27/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/toggle-link-c27/drawing.pdf" download>PDF</a>
+    <a href="../../parts/toggle-link-c27/toggle-link-c27.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/toggle-link-c27/toggle-link-c27.step" download>STEP <small>40 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/clamp-arm-r60/clamp-arm-r60.glb" title="View in 3D"><img src="../../parts/clamp-arm-r60/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">clamp-arm-r60 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/clamp-arm-r60/clamp-arm-r60.glb">3D</button>
+    <a href="../../parts/clamp-arm-r60/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/clamp-arm-r60/drawing.pdf" download>PDF</a>
+    <a href="../../parts/clamp-arm-r60/clamp-arm-r60.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/clamp-arm-r60/clamp-arm-r60.step" download>STEP <small>84 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.glb" title="View in 3D"><img src="../../parts/snap-axle-d6-tip-py/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6-tip-py</div>
+  <div class="shared">also in <a href="../universal-joint/">Universal joint</a>, <a href="../differential/">Bevel gear differential</a></div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.glb">3D</button>
+    
+    
+    <a href="../../parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.step" download>STEP <small>44 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6-tip-ny/snap-axle-d6-tip-ny.glb" title="View in 3D"><img src="../../parts/snap-axle-d6-tip-ny/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6-tip-ny</div>
+  <div class="shared">also in <a href="../universal-joint/">Universal joint</a></div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6-tip-ny/snap-axle-d6-tip-ny.glb">3D</button>
+    
+    
+    <a href="../../parts/snap-axle-d6-tip-ny/snap-axle-d6-tip-ny.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/snap-axle-d6-tip-ny/snap-axle-d6-tip-ny.step" download>STEP <small>44 KB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> the 10 mm work block drops onto the plate in front of the walls</li><li><b>2</b> handle drops into the channel against the left wall, crank up, grip back over the low post</li><li><b>3</b> axle goes in through the left wall and clicks on the handle hub</li><li><b>4</b> link drops onto the handle's front face, its lower bore over the crank-pin bore</li><li><b>5</b> axle goes in through the left wall's access hole, the handle and the link, and clicks</li><li><b>6</b> arm drops in against the right wall, pad onto the work block, tail bore over the link's upper bore</li><li><b>7</b> axle goes in through the right wall and clicks on the arm hub</li><li><b>8</b> axle goes in through the right wall's access hole, the arm tail and the link, and clicks</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>33/33 pass</span></div><ul class="checks"><li class="">handle: reaches its stop at -80 (exact)</li><li class="">handle: blocked 1° past the stop at -80 (exact)</li><li class="">handle: reaches its stop at 2.5 (exact)</li><li class="">handle: blocked 1° past the stop at 2.5 (exact)</li><li class="">handle: motion study checked the whole range -81.5 to 3.5</li><li class="">handle: blocked at -81.5 (motion study)</li><li class="">handle: blocked at 3.5 (motion study)</li><li class="">handle: no collision inside -80 to 2.5 (motion study)</li><li class="">arm follows its profile as handle moves (±0.02)</li><li class="">toggle follows its profile as handle moves (±0.02)</li><li class="">clamp-arm-r60 and work-block-10 never overlap along lock-in</li><li class="">clamp-arm-r60 keeps a 0 mm gap to work-block-10 where they touch (±0.02)</li><li class="">clamp-arm-r60 and work-block-10 never overlap along lock-in</li><li class="">clamp-arm-r60 keeps a 0.148 mm gap to work-block-10 where they touch (±0.02)</li><li class="">clamp-handle-c18 and toggle-link-c27 never overlap along stroke</li><li class="">clamp-handle-c18 keeps a 0.3 mm gap to toggle-link-c27 where they touch (±0.02)</li><li class="">toggle-link-c27 and clamp-arm-r60 never overlap along stroke</li><li class="">toggle-link-c27 keeps a 0.3 mm gap to clamp-arm-r60 where they touch (±0.02)</li><li class="">channel-base-150x46 and clamp-arm-r60 never overlap along stroke</li><li class="">channel-base-150x46 keeps a 0.3 mm gap to clamp-arm-r60 where they touch (±0.02)</li><li class="">channel-base-150x46 and clamp-handle-c18 never overlap along stroke</li><li class="">channel-base-150x46 keeps a 0.3 mm gap to clamp-handle-c18 where they touch (±0.02)</li><li class="">motion study lock-in checked every step</li><li class="">no part passes into another along lock-in</li><li class="">motion study clear-a checked every step</li><li class="">no part passes into another along clear-a</li><li class="">motion study clear-b checked every step</li><li class="">no part passes into another along clear-b</li><li class="">motion study clear-c checked every step</li><li class="">no part passes into another along clear-c</li><li class="">motion study clear-d checked every step</li><li class="">no part passes into another along clear-d</li><li class="">every exact measurement was complete</li></ul></div>
+    <div></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A hand toggle clamp on a base: pull the handle down and a clamp arm swings down onto a 10 mm thick part and locks there, because the linkage passes just over its centre and stops on a hard stop. Lift the handle and the arm swings up and out of the way, opening at least 90 degrees. Every part is printed, no metal. Prove that the linkage passes its centre by 2 to 5 degrees before the stop, the arm's open angle, the arm's height over the base when locked, and that no link hits another through the whole stroke.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Machine frame.** Origin in the plate's top face, on the left wall's inner face, at the x of the arm pivot. X forward towards the work, Z up, Y across the slot. Every joint axis is parallel to Y. Joint values are right-hand about -Y: positive turns +X towards +Z (counter-clockwise when you look at the clamp with X to the right and Z up).
+
+**Linkage (a four-bar).**
+- Handle pivot H (-10, 32), on the left wall. Crank H→P = 18.
+- Arm pivot A (0, 70), on the right wall. Tail A→Q = 12.207, Q at (-10, 77).
+- Toggle link P→Q = 27.
+- Ground H–A = 39.3.
+
+**Placed position = the dead centre.** H, P (-10, 50) and Q (-10, 77) lie on one vertical line. Every joint value is 0 here. The arm's pad bottom is at z 10.000, on the work block's top face.
+
+**Joints.** `handle` (base→handle at H), `toggle` (handle→link at P), `tail-pin` (link→arm at Q), `arm` (base→arm at A, closes the loop).
+
+**Stroke (solved every 0.001° of handle).**
+
+| Handle | Arm | Toggle joint | What happens |
+|---|---|---|---|
+| -80° | 100.43° | +108.30° | open, handle on the high post |
+| -40° | 39.54° | +70.59° | |
+| -10° | 2.79° | +17.35° | |
+| 0° | 0 | 0 | dead centre: arm lowest, pad touches the block |
+| +2.5° | 0.160° | -4.125° | locked, grip on the low post |
+
+The arm angle has its minimum at the dead centre and rises 0.160° as the handle goes on to the stop: the linkage has passed its centre. Past the centre, measured three ways: handle 2.5°, angle between the crank and the line H–Q 2.475°, toggle joint (crank to link) 4.125°. All three are inside 2 to 5.
+
+Transmission angle (link to arm tail) stays between 49.9° and 97.5° from the dead centre to fully open, so the handle drives the arm well everywhere. At the lock it is 56.7°.
+
+**Lock.** At the stop a force on the pad turns the arm open, which loads the link in compression along P→Q. Because P is 4.1° past the line H–Q on the far side, that force turns the handle towards its stop, not away. The arm cannot lift without first pushing the handle back through the centre, and that needs the pad to go 0.148 lower into the block.
+
+**Layers (machine y).** Every running gap is 0.30.
+- Left wall y -9.0 to 0. Handle y 0.3 to 9.3. Link y 9.6 to 18.6. Arm y 18.9 to 27.9. Right wall y 28.2 to 37.2.
+- The handle and the arm are two layers apart. They cannot touch at any angle, which is why the grip can swing up past the arm.
+- The two stop posts stand on the plate in the handle's layer only (y up to 9.3), against the left wall.
+
+**Axles.** Four library snap axles, 13.3 between head and barb, the same stacking as the four-bar: the head-side part has a 6.4 bore over a 2.6 counterbore, the barb-side part a 6.0 bore under a 3.0 counterbore. 0.3 + 6.4 + 0.3 + 6.0 + 0.3 = 13.3.
+- `axle-handle` (tip +Y) from outside the left wall into the handle hub. `axle-arm` (tip -Y) from outside the right wall into the arm hub.
+- `axle-toggle` (tip +Y) head in the handle's back, barb in the link's front. It goes in through a Ø10 access hole in the left wall at (-10, 50).
+- `axle-tail` (tip -Y) head in the arm's front, barb in the link's back. It goes in through a Ø10 access hole in the right wall at (-10, 77).
+- No barb tip stands out of its part: each is 1.3 inside, so the 0.3 layer gaps hold.
+
+**Stops.** Two posts, 10 wide with an R5 round top, axis along Y.
+- Low post, centre (-54.434, 18.049): the grip's flat underside lands on it 45 from H at handle +2.5°. 1° of handle there is 0.79, so the stop angle is not sensitive to print error.
+- High post, centre (3.901, 22.266): the crank's flat +X side lands on it 12 up the crank at handle -80°.
+
+**Assembly order.** The base stays in place. The work block drops onto the plate. The handle drops into the slot against the left wall; its axle goes in through the left wall and clicks. The link drops onto the handle; its axle goes in through the left wall's access hole, the handle and the link, and clicks. The arm drops in against the right wall, pad on the block; its axle goes in through the right wall and clicks; the tail axle goes in through the right wall's access hole, the arm and the link, and clicks.
+
+**Choices I made without the human:**
+- Handle as the crank of a four-bar, with the arm as the rocker. The handle has its own pivot on the base, so the proof drives one joint through the whole stroke.
+- Three layers between two walls, not two layers on one wall. In two layers the grip and the arm, both swinging 80 to 100°, crossed each other at the open end.
+- Crank 18, link 27 (crank shorter than link), so the over-centre reads inside 2 to 5 whether it is measured at the handle (2.5°) or at the toggle joint (4.1°).
+- Lock at handle +2.5°, the middle of the window [2.0°, 3.03°] where both readings stay inside 2 to 5.
+- Arm opens to 100.4°, 10° more than asked, set by the high post at handle -80°.
+- Pad touches a 10.000 block at the dead centre and rises 0.148 at the lock: locked pad height 10.15 over the plate. The rigid geometry gives zero clamping force; see worries.
+- A printed 26 × 14 × 10 work block is part of the machine, so the proof can measure the pad height on exact faces.
+- All four joints reuse library snap axles along Y. Printed axles, no metal.
+- PLA: base grey, handle red, link green, arm blue, block yellow, axles white.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

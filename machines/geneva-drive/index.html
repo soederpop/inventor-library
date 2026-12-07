@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Geneva drive · the Inventor's library</title>
+<meta name="description" content="A Geneva drive with a four-slot wheel: a continuously turning driver moves the wheel a quarter turn, then holds it still while the driver finishes its turn." />
+<meta property="og:title" content="Geneva drive · the Inventor's library" />
+<meta property="og:description" content="A Geneva drive with a four-slot wheel: a continuously turning driver moves the wheel a quarter turn, then holds it still while the driver finishes its turn." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#8</span><span>intermittent motion; research earns its keep</span></div>
+    <h1>Geneva drive</h1>
+    <p class="lede">A Geneva drive with a four-slot wheel: a continuously turning driver moves the wheel a quarter turn, then holds it still while the driver finishes its turn.</p>
+    <div class="box-facts"><div><b>8/8</b>proof checks pass</div><div><b>4</b>parts</div><div><b>4</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/geneva-base-c50/geneva-base-c50.glb" title="View in 3D"><img src="../../parts/geneva-base-c50/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">geneva-base-c50 <span class="rev">rev B</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/geneva-base-c50/geneva-base-c50.glb">3D</button>
+    <a href="../../parts/geneva-base-c50/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/geneva-base-c50/drawing.pdf" download>PDF</a>
+    <a href="../../parts/geneva-base-c50/geneva-base-c50.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/geneva-base-c50/geneva-base-c50.step" download>STEP <small>53 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6/snap-axle-d6.glb" title="View in 3D"><img src="../../parts/snap-axle-d6/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../rack-slider/">Rack and pinion slider</a>, <a href="../cam-follower/">Cam and follower</a>, <a href="../four-bar/">Crank-rocker linkage</a>, <a href="../ratchet-pawl/">Ratchet and pawl</a> and 18 more</div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6/snap-axle-d6.glb">3D</button>
+    <a href="../../parts/snap-axle-d6/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/snap-axle-d6/drawing.pdf" download>PDF</a>
+    <a href="../../parts/snap-axle-d6/snap-axle-d6.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/snap-axle-d6/snap-axle-d6.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/geneva-driver-c50/geneva-driver-c50.glb" title="View in 3D"><img src="../../parts/geneva-driver-c50/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">geneva-driver-c50 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../card-chain-advance/">Card chain and advance</a></div>
+  <div class="files">
+    <button data-glb="../../parts/geneva-driver-c50/geneva-driver-c50.glb">3D</button>
+    <a href="../../parts/geneva-driver-c50/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/geneva-driver-c50/drawing.pdf" download>PDF</a>
+    <a href="../../parts/geneva-driver-c50/geneva-driver-c50.3mf" download>3MF <small>0.9 MB</small></a>
+    <a href="../../parts/geneva-driver-c50/geneva-driver-c50.step" download>STEP <small>55 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/geneva-wheel-4-c50/geneva-wheel-4-c50.glb" title="View in 3D"><img src="../../parts/geneva-wheel-4-c50/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">geneva-wheel-4-c50 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/geneva-wheel-4-c50/geneva-wheel-4-c50.glb">3D</button>
+    <a href="../../parts/geneva-wheel-4-c50/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/geneva-wheel-4-c50/drawing.pdf" download>PDF</a>
+    <a href="../../parts/geneva-wheel-4-c50/geneva-wheel-4-c50.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/geneva-wheel-4-c50/geneva-wheel-4-c50.step" download>STEP <small>0.1 MB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> driver drops onto the plate over the first bore, pin away from the boss</li><li><b>2</b> wheel drops onto the boss; its scallop wraps the locking disc</li><li><b>3</b> driver axle goes up from below and clicks on the driver</li><li><b>4</b> wheel axle goes up through the boss and clicks on the wheel</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>8/8 pass</span></div><ul class="checks"><li class="">index: motion study checked the whole range -2 to 2</li><li class="">index: blocked at -2 (motion study)</li><li class="">index: blocked at 2 (motion study)</li><li class="">geneva-driver-c50 and geneva-wheel-4-c50 never overlap along full-turn</li><li class="">geneva-driver-c50 keeps a 0.3 mm gap to geneva-wheel-4-c50 where they touch (±0.02)</li><li class="">motion study full-turn checked every step</li><li class="">no part passes into another along full-turn</li><li class="">every exact measurement was complete</li></ul></div>
+    <div></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A Geneva drive with a four-slot wheel: a continuously turning driver moves the wheel a quarter turn, then holds it still while the driver finishes its turn. Every part is printed, no metal. Look up how real Geneva mechanisms are proportioned before you design. Prove the wheel moves exactly 90 degrees per driver turn, stays locked in between, and that nothing collides.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Machine frame.** The base plate's frame: origin on the driver axis in the plate's top face, Z up, X from the driver axis to the wheel axis at (50, 0). The machine stands on the plate's bottom face at z = -6.0.
+
+**Joints.**
+- `drive`: the driver turns about +Z through (0, 0, 0), continuously. Value θ in degrees, right-hand (counter-clockwise from above). At θ = 0 the pin is on -X, pointing away from the wheel: the middle of the dwell.
+- `index`: the wheel turns about +Z through (50, 0, 0). Value φ in degrees, right-hand.
+- The pin is at angle ψ = 180° + θ. It is in a slot for ψ from -45° to 45°, so θ from 135° to 225°. There φ = atan2(a sin ψ, a cos ψ − 50) − 225°, a = 35.355: 0 at θ = 135°, −45° at 180°, −90° at 225°. Elsewhere φ is constant: 0 before, −90° after. The wheel turns clockwise as the driver turns counter-clockwise, 90° in 90° of driver turn, and dwells for 270°.
+- Both axles are held rigid to the base in the proof. In use they turn freely in both bores.
+
+**Proportions (n = 4 slots, centre distance C = 50).** The classical external Geneva, from the references in Research:
+- Crank radius a = C sin(180°/n) = 50 sin 45° = 35.355.
+- Slot-mouth radius b = C cos(180°/n) = 35.355. With a² + b² = C² the pin enters tangentially: the slot is at right angles to the crank at entry and exit.
+- The driver turns 180° − 360°/n = 90° while the wheel moves; the dwell is the other 270°.
+- Peak wheel speed at mid-index: a / (C − a) = 2.414 times the driver's speed.
+- Pin Ø8.0 (strong in PLA at 12 long), slot 8.6 wide: 0.3 each side.
+- Wheel rim R36.0, a little above b: the slot walls must reach the pin's contact points at entry, √(b² + 4²) = 35.58.
+- Slot inner end: the pin centre reaches C − a = 14.645 from the wheel axis at mid-index; the slot's round end is centred at 13.645, 1.0 deeper, so the pin never bottoms.
+- Locking disc R27.5 on the driver; four locking arcs R27.8 on the wheel, centred 50 from the wheel axis on the bisectors between slots: 0.3 running clearance, concentric with the disc in the dwell. With R27.8 the arcs meet the rim 32.89° off each bisector, leaving a land 3.3 long before each slot mouth (slot edge 38.14° off). The thinnest wall, between an arc and a slot wall, is 3.25.
+- Relief in the locking disc: a circle R37.0 centred 50 from the driver axis on the pin side, so at mid-index it is concentric with the wheel's R36.0 rim, 1.0 clear. It opens the disc between 133.3° and 226.7° (driver frame), and the disc keeps 13.0 of material on the pin side of its axis.
+
+**Parts and layers (machine z).**
+- Base plate z -6.0 to 0, 138 × 92. Driver bore: stepped, ceiling at -3.4 (same as cam-frame). Wheel bore on a boss R6.5 to z 5.0, ceiling at 1.6 (bore 3.4 long, same as the driver bore).
+- Driver axle (snap-axle-d6): head top -3.7, barb back 9.6, tip 11.0.
+- Driver z 0.3 to 33.3: crank plate z 0.3 to 4.3 (disc R27.5 plus a tongue to the pin, end R6.5); locking disc z 4.3 to 18.3; pin z 4.3 to 16.3; step at 9.3; crank peg Ø8 at 18 on +X, z 18.3 to 33.3.
+- Wheel z 5.3 to 17.3. Step at 14.3.
+- Wheel axle (snap-axle-d6): head top 1.3, barb back 14.6, tip 16.0.
+
+**Every running gap where parts touch in use is 0.3**: both axles in both bores, both barbs over their steps, both heads under their ceilings, driver over the plate, wheel over the boss, pin in the slot, locking disc in the arc. The gaps that only have to be clear are wider: the wheel over the crank plate 1.0, the peg over the wheel 1.0, the relief round the rim 1.0 at least, the tongue round the boss 1.645. A wide clear gap keeps the 0.3 contacts the nearest ones, so the tracking proof reads them.
+
+**Assembly order.** Driver onto the plate over the first bore, at θ = 0. Wheel down onto the boss: at θ = 0 no part of the wheel comes within 27.8 of the driver axis, and the peg reaches 22.0, so it drops straight in. Then each axle up from below until its barb clicks on the step.
+
+**Choices I made without the human:**
+- External Geneva, one pin, four slots, centre distance 50. Big enough for Ø8 pins and 3 mm walls, small enough for a 138 × 92 plate.
+- The crank plate carries the pin from below and the locking disc stands on it, so the driver prints flat with no overhang and a crank peg on top. The wheel rides 1.0 above the crank plate on a raised boss.
+- Driver turns counter-clockwise for the proof; the mechanism works the same either way.
+- Sharp slot-mouth corners, no rounding: a round would change the gap where the pin passes the corner and the numbers would no longer be exact. The pin passes that corner at 0.292 at least.
+- PLA: base grey, driver orange, wheel blue, axles white.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

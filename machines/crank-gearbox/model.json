@@ -1,0 +1,1045 @@
+{
+  "name": "crank-gearbox",
+  "parts": [
+    {
+      "name": "ring-housing",
+      "step": "parts/ring-housing-m1p25-z64/ring-housing-m1p25-z64.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/ring-housing-m1p25-z64/ring-housing-m1p25-z64.glb"
+    },
+    {
+      "name": "sun-shaft",
+      "step": "parts/sun-shaft-m1p25-z16/sun-shaft-m1p25-z16.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/sun-shaft-m1p25-z16/sun-shaft-m1p25-z16.glb"
+    },
+    {
+      "name": "crank-arm",
+      "step": "parts/crank-arm-r35/crank-arm-r35.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          -0.3
+        ]
+      },
+      "glb": "../../parts/crank-arm-r35/crank-arm-r35.glb"
+    },
+    {
+      "name": "planet-gear-1",
+      "step": "parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.step",
+      "place": {
+        "translate": [
+          25,
+          0,
+          6
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.glb"
+    },
+    {
+      "name": "planet-gear-2",
+      "step": "parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.step",
+      "place": {
+        "translate": [
+          0,
+          25,
+          6
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.glb"
+    },
+    {
+      "name": "planet-gear-3",
+      "step": "parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.step",
+      "place": {
+        "translate": [
+          -25,
+          0,
+          6
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.glb"
+    },
+    {
+      "name": "planet-gear-4",
+      "step": "parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.step",
+      "place": {
+        "translate": [
+          0,
+          -25,
+          6
+        ]
+      },
+      "glb": "../../parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.glb"
+    },
+    {
+      "name": "planet-carrier",
+      "step": "parts/planet-carrier-4p-r25/planet-carrier-4p-r25.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          14.7
+        ]
+      },
+      "glb": "../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.glb"
+    },
+    {
+      "name": "axle-1",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          25,
+          0,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "axle-2",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          0,
+          25,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "axle-3",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          -25,
+          0,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "axle-4",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          0,
+          -25,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    },
+    {
+      "name": "twist-cover",
+      "step": "parts/twist-cover-d89/twist-cover-d89.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          21.3
+        ]
+      },
+      "glb": "../../parts/twist-cover-d89/twist-cover-d89.glb"
+    },
+    {
+      "name": "pointer",
+      "step": "parts/pointer-r40/pointer-r40.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          24.6
+        ]
+      },
+      "glb": "../../parts/pointer-r40/pointer-r40.glb"
+    }
+  ],
+  "joints": [
+    {
+      "name": "cover-lock",
+      "type": "rigid",
+      "a": {
+        "part": "ring-housing",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "twist-cover",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "crank",
+      "type": "revolute",
+      "a": {
+        "part": "ring-housing",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "sun-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "crank-fix",
+      "type": "rigid",
+      "a": {
+        "part": "sun-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "crank-arm",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output",
+      "type": "revolute",
+      "a": {
+        "part": "ring-housing",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pointer-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "pointer",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-1-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-1",
+        "point": [
+          25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-2-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-2",
+        "point": [
+          0,
+          25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-3-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          -25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-3",
+        "point": [
+          -25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "axle-4-fix",
+      "type": "rigid",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          -25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "axle-4",
+        "point": [
+          0,
+          -25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "planet-1",
+      "type": "revolute",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-gear-1",
+        "point": [
+          25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "planet-2",
+      "type": "revolute",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-gear-2",
+        "point": [
+          0,
+          25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "planet-3",
+      "type": "revolute",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          -25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-gear-3",
+        "point": [
+          -25,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "planet-4",
+      "type": "revolute",
+      "a": {
+        "part": "planet-carrier",
+        "point": [
+          0,
+          -25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "planet-gear-4",
+        "point": [
+          0,
+          -25,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "couplings": [
+    {
+      "name": "sun-to-carrier",
+      "a": "crank",
+      "b": "output",
+      "ratio": 0.2
+    },
+    {
+      "name": "sun-to-planet-1",
+      "a": "crank",
+      "b": "planet-1",
+      "ratio": -0.5333333333
+    },
+    {
+      "name": "sun-to-planet-2",
+      "a": "crank",
+      "b": "planet-2",
+      "ratio": -0.5333333333
+    },
+    {
+      "name": "sun-to-planet-3",
+      "a": "crank",
+      "b": "planet-3",
+      "ratio": -0.5333333333
+    },
+    {
+      "name": "sun-to-planet-4",
+      "a": "crank",
+      "b": "planet-4",
+      "ratio": -0.5333333333
+    }
+  ],
+  "drives": [
+    {
+      "name": "quarter-turns",
+      "steps": 4,
+      "keys": [
+        {
+          "joint": "crank",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              90
+            ],
+            [
+              2,
+              180
+            ],
+            [
+              3,
+              270
+            ],
+            [
+              4,
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ratio": [
+      {
+        "drive": "crank",
+        "follow": "output",
+        "at": [
+          0,
+          90,
+          180,
+          270,
+          360
+        ],
+        "ratio": 0.2,
+        "tolerance": 0.001
+      },
+      {
+        "drive": "crank",
+        "follow": "planet-1",
+        "at": [
+          0,
+          90,
+          180,
+          270,
+          360
+        ],
+        "ratio": -0.5333333333,
+        "tolerance": 0.001
+      },
+      {
+        "drive": "crank",
+        "follow": "planet-2",
+        "at": [
+          0,
+          90,
+          180,
+          270,
+          360
+        ],
+        "ratio": -0.5333333333,
+        "tolerance": 0.001
+      },
+      {
+        "drive": "crank",
+        "follow": "planet-3",
+        "at": [
+          0,
+          90,
+          180,
+          270,
+          360
+        ],
+        "ratio": -0.5333333333,
+        "tolerance": 0.001
+      },
+      {
+        "drive": "crank",
+        "follow": "planet-4",
+        "at": [
+          0,
+          90,
+          180,
+          270,
+          360
+        ],
+        "ratio": -0.5333333333,
+        "tolerance": 0.001
+      }
+    ],
+    "tracking": [
+      {
+        "study": "quarter-turns",
+        "parts": [
+          "sun-shaft",
+          "planet-gear-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      },
+      {
+        "study": "quarter-turns",
+        "parts": [
+          "sun-shaft",
+          "planet-gear-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      },
+      {
+        "study": "quarter-turns",
+        "parts": [
+          "sun-shaft",
+          "planet-gear-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      },
+      {
+        "study": "quarter-turns",
+        "parts": [
+          "sun-shaft",
+          "planet-gear-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      },
+      {
+        "study": "quarter-turns",
+        "parts": [
+          "planet-gear-1",
+          "ring-housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      },
+      {
+        "study": "quarter-turns",
+        "parts": [
+          "planet-gear-2",
+          "ring-housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      },
+      {
+        "study": "quarter-turns",
+        "parts": [
+          "planet-gear-3",
+          "ring-housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      },
+      {
+        "study": "quarter-turns",
+        "parts": [
+          "planet-gear-4",
+          "ring-housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02
+      }
+    ],
+    "clear": [
+      {
+        "joint": "crank",
+        "from": -5,
+        "to": 5,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      },
+      {
+        "joint": "crank",
+        "from": 0.5,
+        "to": 10.5,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      },
+      {
+        "joint": "crank",
+        "from": 5,
+        "to": 365,
+        "minGap": 0.3,
+        "gapTolerance": 0.05
+      }
+    ]
+  },
+  "assembly": [
+    {
+      "part": "sun-shaft",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "sun-shaft drops in from the front, hex end first, out through the back-wall bore"
+    },
+    {
+      "part": "crank-arm",
+      "from": [
+        0,
+        0,
+        -40
+      ],
+      "note": "crank arm pushes onto the hex from behind until the lips click"
+    },
+    {
+      "part": "planet-gear-1",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "planet 1 slides straight down into mesh with the sun and the ring"
+    },
+    {
+      "part": "planet-gear-2",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "planet 2 slides into mesh"
+    },
+    {
+      "part": "planet-gear-3",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "planet 3 slides into mesh"
+    },
+    {
+      "part": "planet-gear-4",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "planet 4 slides into mesh"
+    },
+    {
+      "part": "planet-carrier",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "carrier drops onto the planets, its four bores over the planet bores"
+    },
+    {
+      "part": "axle-1",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "axle 1 pushes in head-first from the front through carrier and planet; its barb clicks behind the planet"
+    },
+    {
+      "part": "axle-2",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "axle 2 clicks in"
+    },
+    {
+      "part": "axle-3",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "axle 3 clicks in"
+    },
+    {
+      "part": "axle-4",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "axle 4 clicks in"
+    },
+    {
+      "part": "twist-cover",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "cover drops on; in the real assembly it goes in 30 degrees clockwise of this, lugs down the entry slots, then twists 30 degrees counter-clockwise until the ridges click. A straight move cannot show the twist"
+    },
+    {
+      "part": "pointer",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "pointer pushes onto the output hex until the lips click, needle at the 12 o'clock tick"
+    }
+  ]
+}

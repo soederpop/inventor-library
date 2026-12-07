@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Spring padlock · the Inventor's library</title>
+<meta name="description" content="A printed padlock with no key: a U-shaped shackle that slides in the body, a spring that pushes the shackle up when it is free, and a latch that catches a notch in the shackle when the user pushes it shut." />
+<meta property="og:title" content="Spring padlock · the Inventor's library" />
+<meta property="og:description" content="A printed padlock with no key: a U-shaped shackle that slides in the body, a spring that pushes the shackle up when it is free, and a latch that catches a notch in the shackle when the user pushes it shut." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#32</span><span>a spring latch that catches on close and holds against a pull</span></div>
+    <h1>Spring padlock</h1>
+    <p class="lede">A printed padlock with no key: a U-shaped shackle that slides in the body, a spring that pushes the shackle up when it is free, and a latch that catches a notch in the shackle when the user pushes it shut.</p>
+    <div class="box-facts"><div><b>39/39</b>proof checks pass</div><div><b>4</b>parts</div><div><b>3</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/padlock-body-64x66/padlock-body-64x66.glb" title="View in 3D"><img src="../../parts/padlock-body-64x66/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">padlock-body-64x66 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/padlock-body-64x66/padlock-body-64x66.glb">3D</button>
+    <a href="../../parts/padlock-body-64x66/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/padlock-body-64x66/drawing.pdf" download>PDF</a>
+    <a href="../../parts/padlock-body-64x66/padlock-body-64x66.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/padlock-body-64x66/padlock-body-64x66.step" download>STEP <small>92 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/shackle-u40-s10/shackle-u40-s10.glb" title="View in 3D"><img src="../../parts/shackle-u40-s10/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">shackle-u40-s10 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/shackle-u40-s10/shackle-u40-s10.glb">3D</button>
+    <a href="../../parts/shackle-u40-s10/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/shackle-u40-s10/drawing.pdf" download>PDF</a>
+    <a href="../../parts/shackle-u40-s10/shackle-u40-s10.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/shackle-u40-s10/shackle-u40-s10.step" download>STEP <small>52 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/button-latch-bolt-t4/button-latch-bolt-t4.glb" title="View in 3D"><img src="../../parts/button-latch-bolt-t4/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">button-latch-bolt-t4 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../keycard-lock/">Keycard lock</a></div>
+  <div class="files">
+    <button data-glb="../../parts/button-latch-bolt-t4/button-latch-bolt-t4.glb">3D</button>
+    <a href="../../parts/button-latch-bolt-t4/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/button-latch-bolt-t4/drawing.pdf" download>PDF</a>
+    <a href="../../parts/button-latch-bolt-t4/button-latch-bolt-t4.3mf" download>3MF <small>50 KB</small></a>
+    <a href="../../parts/button-latch-bolt-t4/button-latch-bolt-t4.step" download>STEP <small>35 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/padlock-cover-64x66/padlock-cover-64x66.glb" title="View in 3D"><img src="../../parts/padlock-cover-64x66/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">padlock-cover-64x66 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/padlock-cover-64x66/padlock-cover-64x66.glb">3D</button>
+    <a href="../../parts/padlock-cover-64x66/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/padlock-cover-64x66/drawing.pdf" download>PDF</a>
+    <a href="../../parts/padlock-cover-64x66/padlock-cover-64x66.3mf" download>3MF <small>99 KB</small></a>
+    <a href="../../parts/padlock-cover-64x66/padlock-cover-64x66.step" download>STEP <small>27 KB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> shackle, with its spring in the long leg, goes down into the body from the front</li><li><b>2</b> latch bolt, with its spring, goes down into the body with the button pressed</li><li><b>3</b> cover closes the front; five M3 screws hold it</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>39/39 pass</span></div><ul class="checks"><li class="">shackle: reaches its stop at 0 (exact)</li><li class="">shackle: blocked 1° past the stop at 0 (exact)</li><li class="">shackle: reaches its stop at 25 (exact)</li><li class="">shackle: blocked 1° past the stop at 25 (exact)</li><li class="">latch: reaches its stop at 0 (exact)</li><li class="">latch: blocked 1° past the stop at 0 (exact)</li><li class="">latch: reaches its stop at 4 (exact)</li><li class="">latch: blocked 1° past the stop at 4 (exact)</li><li class="">contact solver placed every follower of close</li><li class="">latch goes where its designed table says along close (±0.05)</li><li class="">contact solver placed every follower of ramp</li><li class="">latch goes where its designed table says along ramp (±0.05)</li><li class="">contact solver placed every follower of hold-square</li><li class="">shackle goes where its designed table says along hold-square (±0.02)</li><li class="">contact solver placed every follower of press</li><li class="">shackle goes where its designed table says along press (±0.05)</li><li class="">shackle-u40-s10 and button-latch-bolt-t4 never overlap along close</li><li class="">shackle-u40-s10 keeps a 0.3 mm gap to button-latch-bolt-t4 where they touch (±0.05)</li><li class="">shackle-u40-s10 and button-latch-bolt-t4 never overlap along ramp</li><li class="">shackle-u40-s10 keeps a 0.3 mm gap to button-latch-bolt-t4 where they touch (±0.05)</li><li class="">shackle-u40-s10 and button-latch-bolt-t4 never overlap along hold-square</li><li class="">shackle-u40-s10 keeps a 0.3 mm gap to button-latch-bolt-t4 where they touch (±0.02)</li><li class="">shackle-u40-s10 and button-latch-bolt-t4 never overlap along press</li><li class="">shackle-u40-s10 keeps a 0.3 mm gap to button-latch-bolt-t4 where they touch (±0.05)</li><li class="">shackle-u40-s10 and padlock-body-64x66 never overlap along open-free</li><li class="">shackle-u40-s10 keeps a 0.3 mm gap to padlock-body-64x66 where they touch (±0.05)</li><li class="">shackle-u40-s10 and button-latch-bolt-t4 never overlap along open-free</li><li class="">shackle-u40-s10 keeps a 0.99 mm gap to button-latch-bolt-t4 where they touch (±0.05)</li><li class="">motion study close checked every step</li><li class="">no part passes into another along close</li><li class="">motion study ramp checked every step</li><li class="">no part passes into another along ramp</li><li class="">motion study hold-square checked every step</li><li class="">no part passes into another along hold-square</li><li class="">motion study press checked every step</li><li class="">no part passes into another along press</li><li class="">motion study open-free checked every step</li><li class="">no part passes into another along open-free</li><li class="">every exact measurement was complete</li></ul></div>
+    <div class="parts"><div class="parts-title"><span>physics sim</span><span>22/22 pass</span></div><ul class="checks"><li class="">Godot ran every scenario</li><li class="">pushed shut with 5 N, it latches and stays shut: contact tooth-on-leg sank no deeper than 0.1 mm</li><li class="">pushed shut with 5 N, it latches and stays shut: joint cover-fixed held together</li><li class="">pushed shut with 5 N, it latches and stays shut: joint latch held together</li><li class="">pushed shut with 5 N, it latches and stays shut: joint shackle held together</li><li class="">pushed shut with 5 N, it latches and stays shut: latch reaches 1 by 0.7 s</li><li class="">pushed shut with 5 N, it latches and stays shut: shackle reaches 0 by 0.7 s</li><li class="">pushed shut with 5 N, it latches and stays shut: latch settles at 4 ±0.3 within 1 s</li><li class="">pushed shut with 5 N, it latches and stays shut: shackle settles at 1 ±0.4 within 1.2 s</li><li class="">pulled with 50 N, it stays shut: contact tooth-on-leg sank no deeper than 0.1 mm</li><li class="">pulled with 50 N, it stays shut: joint cover-fixed held together</li><li class="">pulled with 50 N, it stays shut: joint latch held together</li><li class="">pulled with 50 N, it stays shut: joint shackle held together</li><li class="">pulled with 50 N, it stays shut: shackle stays between 0.6 and 1.4</li><li class="">pulled with 50 N, it stays shut: latch stays between 3.7 and 4.3</li><li class="">button pressed, the spring lifts the shackle fully open: contact tooth-on-leg sank no deeper than 0.1 mm</li><li class="">button pressed, the spring lifts the shackle fully open: joint cover-fixed held together</li><li class="">button pressed, the spring lifts the shackle fully open: joint latch held together</li><li class="">button pressed, the spring lifts the shackle fully open: joint shackle held together</li><li class="">button pressed, the spring lifts the shackle fully open: latch reaches 0 by 0.4 s</li><li class="">button pressed, the spring lifts the shackle fully open: shackle reaches 25 by 1.2 s</li><li class="">button pressed, the spring lifts the shackle fully open: shackle settles at 25 ±0.5 within 1.4 s</li></ul></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A printed padlock with no key: a U-shaped shackle that slides in the body, a spring that pushes the shackle up when it is free, and a latch that catches a notch in the shackle when the user pushes it shut. A button on the side moves the latch back and the shackle springs open. The latch has its own spring that pushes it into the notch. When the user pushes the shackle down, its end rides the latch back on a ramp, and the latch drops into the notch by itself. Body at most 80 mm tall. Printed parts and bought springs; give each spring's numbers and a printed seat for each end.
+
+Look up how a spring padlock and a door latch bolt are shaped before you design: the ramp that lets the latch pass one way, and the square face that holds the other way.
+
+Prove that the shackle closes from fully open with the latch riding the ramp and dropping into the notch, that the button moves the latch fully out of the notch, that the latch face holds the shackle square (no slope that turns a pull into a push on the latch), and that nothing overlaps. In the physics sim, prove three things: pushed shut with 5 N, the shackle latches and stays shut; pulled with 50 N, it stays shut; with the button pressed, the shackle spring lifts the shackle to fully open on its own.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>Machine frame: X across, Y up along the legs, Z from back to front. Everything that moves lies in the layer z 3.3 to 13.3.
+
+**Shackle** (joint `shackle`, slider along +Y, 0 to 25.0). Legs 10 x 10, centred on x = -20 (long) and x = 20 (short), in channels 10.6 wide.
+
+- Stop at 0: the short leg's end face (y = 48) lands on the body's ledge (y = 48).
+- Stop at 25.0: a 3 x 6 lug on the outside of the long leg's end (top at y = 20) meets the end of the lug channel (y = 45).
+- Open, the short leg's end is 7.0 above the body top. The long leg stays 27 deep in its channel.
+- Notch in the short leg's inner side: 3.6 deep (x 15 to 18.6), y 53 to 60 at shackle = 0. Its lower wall is square to Y. A 1.0 chamfer at 45° on the leg's inner end corner meets the ramp face to face.
+
+**Latch bolt** (joint `latch`, slider along +X, 0 to 4.0). 0 is the button fully pressed, 4.0 is the tooth fully in the notch.
+
+- A bar 8 high (y 36 to 44) runs under the short leg's ledge. Its right end narrows to the button (5 high), which leaves the body through a slot in the right wall.
+- A riser stands on the bar left of the short leg and carries the tooth: 4.0 long, underside square at y = 54, nose 2.0 high, then a 45° ramp up to the riser's top at y = 60.
+- Stop at 4.0: the shoulders beside the button meet the inside of the right wall (x = 27). Stop at 0: the bar's spring end meets the end of its cavity (x = -8).
+- At 4.0 the tooth reaches 3.0 into the notch (nose at x = 18, 0.6 short of the notch floor). At 0 the nose is at x = 14, 1.0 clear of the leg.
+- The riser's top runs 0.3 under the cavity roof, so a pull on the tooth goes straight into the body's 5.7 mm top wall.
+
+**Closing.** With the bolt out (4.0), the leg's chamfer meets the ramp at shackle = 10.0. From 10.0 down to 7.0 the bolt goes back 1 mm for each 1 mm of shackle: latch = shackle - 6. From 7.0 down to 1.0 the nose rides the leg's inner side at latch = 1.0. Below 1.0 the notch's lower wall is under the tooth and the latch spring throws the bolt to 4.0. The user feels the ledge at 0 and lets go; the shackle spring lifts the shackle 1.0 until the notch wall meets the tooth.
+
+**Opening.** The button moves the bolt from 4.0 to 0. When the nose passes the leg's side (latch &lt; 1.0) nothing holds the shackle and its spring lifts it to 25.0.
+
+**Springs.**
+
+- Shackle spring: lies along the long leg, x = -20. One end in a Ø6.6 bore 10 deep in the body (floor y = 3), the other in a Ø6.6 bore 30 deep in the leg (floor y = 44 + shackle). Length 41.0 shut, 66.0 open; the bores guide all but 26 mm of it. Free length 80, rate 0.06 N/mm: 2.34 N shut, 2.28 N latched, 0.84 N open.
+- Latch spring: lies along the bar, y = 40. One end in a Ø5.1 bore 4 deep in the body (floor x = -12), the other in a Ø5.1 bore 5 deep in the bar (floor x = -3 + latch). Length 9.0 pressed, 13.0 out. Free length 16, rate 0.08 N/mm: 0.24 N out, 0.48 N on the leg, 0.56 N pressed.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'y', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

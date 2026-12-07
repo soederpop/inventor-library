@@ -1,0 +1,734 @@
+{
+  "name": "universal-joint",
+  "parts": [
+    {
+      "name": "cardan-frame-b30",
+      "step": "parts/cardan-frame-b30/cardan-frame-b30.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/cardan-frame-b30/cardan-frame-b30.glb"
+    },
+    {
+      "name": "cardan-yoke-shaft-x",
+      "step": "parts/cardan-yoke-shaft-x/cardan-yoke-shaft-x.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/cardan-yoke-shaft-x/cardan-yoke-shaft-x.glb"
+    },
+    {
+      "name": "cardan-cross-c21",
+      "step": "parts/cardan-cross-c21/cardan-cross-c21.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/cardan-cross-c21/cardan-cross-c21.glb"
+    },
+    {
+      "name": "snap-axle-d6-tip-py",
+      "step": "parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.step",
+      "place": {
+        "translate": [
+          0,
+          -19,
+          0
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-py/snap-axle-d6-tip-py.glb"
+    },
+    {
+      "name": "snap-axle-d6-tip-ny",
+      "step": "parts/snap-axle-d6-tip-ny/snap-axle-d6-tip-ny.step",
+      "place": {
+        "translate": [
+          0,
+          19,
+          0
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-ny/snap-axle-d6-tip-ny.glb"
+    },
+    {
+      "name": "cardan-yoke-shaft-a30",
+      "step": "parts/cardan-yoke-shaft-a30/cardan-yoke-shaft-a30.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/cardan-yoke-shaft-a30/cardan-yoke-shaft-a30.glb"
+    },
+    {
+      "name": "snap-axle-d6",
+      "step": "parts/snap-axle-d6/snap-axle-d6.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          -19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6/snap-axle-d6.glb"
+    },
+    {
+      "name": "snap-axle-d6-tip-down",
+      "step": "parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          19
+        ]
+      },
+      "glb": "../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb"
+    }
+  ],
+  "joints": [
+    {
+      "name": "pin-py-in-cross",
+      "type": "rigid",
+      "a": {
+        "part": "cardan-cross-c21",
+        "point": [
+          0,
+          -19,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6-tip-py",
+        "point": [
+          0,
+          -19,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pin-ny-in-cross",
+      "type": "rigid",
+      "a": {
+        "part": "cardan-cross-c21",
+        "point": [
+          0,
+          19,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6-tip-ny",
+        "point": [
+          0,
+          19,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pin-nz-in-cross",
+      "type": "rigid",
+      "a": {
+        "part": "cardan-cross-c21",
+        "point": [
+          0,
+          0,
+          -19
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6",
+        "point": [
+          0,
+          0,
+          -19
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "pin-pz-in-cross",
+      "type": "rigid",
+      "a": {
+        "part": "cardan-cross-c21",
+        "point": [
+          0,
+          0,
+          19
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "snap-axle-d6-tip-down",
+        "point": [
+          0,
+          0,
+          19
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "input",
+      "type": "revolute",
+      "a": {
+        "part": "cardan-frame-b30",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "part": "cardan-yoke-shaft-x",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cross-in",
+      "type": "revolute",
+      "a": {
+        "part": "cardan-yoke-shaft-x",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "cardan-cross-c21",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "cross-out",
+      "type": "revolute",
+      "a": {
+        "part": "cardan-cross-c21",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cardan-yoke-shaft-a30",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output",
+      "type": "revolute",
+      "a": {
+        "part": "cardan-frame-b30",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0.866025,
+          0.5,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      },
+      "b": {
+        "part": "cardan-yoke-shaft-a30",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0.866025,
+          0.5,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "drives": [
+    {
+      "name": "full-turn",
+      "steps": 360,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              360,
+              360
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-q1",
+      "steps": 45,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              90
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-q2",
+      "steps": 50,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              90
+            ],
+            [
+              50,
+              180
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-q3",
+      "steps": 45,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              -90
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear-q4",
+      "steps": 50,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              -90
+            ],
+            [
+              50,
+              -180
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "profile": [
+      {
+        "drive": "input",
+        "follow": "output",
+        "tolerance": 0.1,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            22.5,
+            25.561
+          ],
+          [
+            67.5,
+            70.266
+          ],
+          [
+            112.5,
+            109.734
+          ],
+          [
+            157.5,
+            154.439
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -22.5,
+            -25.561
+          ],
+          [
+            -67.5,
+            -70.266
+          ],
+          [
+            -112.5,
+            -109.734
+          ],
+          [
+            -157.5,
+            -154.439
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "tracking": [
+      {
+        "study": "full-turn",
+        "parts": [
+          "cardan-yoke-shaft-x",
+          "cardan-cross-c21"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02,
+        "every": 15
+      },
+      {
+        "study": "full-turn",
+        "parts": [
+          "cardan-yoke-shaft-a30",
+          "cardan-cross-c21"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02,
+        "every": 15
+      },
+      {
+        "study": "full-turn",
+        "parts": [
+          "cardan-yoke-shaft-x",
+          "cardan-yoke-shaft-a30"
+        ],
+        "gap": 4.24,
+        "every": 5,
+        "tolerance": 0.1
+      },
+      {
+        "study": "full-turn",
+        "parts": [
+          "cardan-yoke-shaft-x",
+          "snap-axle-d6-tip-py"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02,
+        "every": 45
+      },
+      {
+        "study": "full-turn",
+        "parts": [
+          "cardan-yoke-shaft-a30",
+          "snap-axle-d6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02,
+        "every": 45
+      },
+      {
+        "study": "full-turn",
+        "parts": [
+          "cardan-frame-b30",
+          "cardan-yoke-shaft-x"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02,
+        "every": 45
+      },
+      {
+        "study": "full-turn",
+        "parts": [
+          "cardan-frame-b30",
+          "cardan-yoke-shaft-a30"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.02,
+        "every": 45
+      }
+    ],
+    "studyClear": [
+      {
+        "study": "clear-q1"
+      },
+      {
+        "study": "clear-q2"
+      },
+      {
+        "study": "clear-q3"
+      },
+      {
+        "study": "clear-q4"
+      }
+    ]
+  },
+  "assembly": [
+    {
+      "part": "cardan-yoke-shaft-x",
+      "from": [
+        12,
+        0,
+        0
+      ],
+      "note": "input fork-shaft goes in from inside the frame, shaft out through the input wall, until its barb clicks"
+    },
+    {
+      "part": "cardan-cross-c21",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "cross drops between the input arms, holes on the arm bores"
+    },
+    {
+      "part": "snap-axle-d6-tip-py",
+      "from": [
+        0,
+        -40,
+        0
+      ],
+      "note": "pin pushes in from -Y through the arm into the cross and clicks inside it"
+    },
+    {
+      "part": "snap-axle-d6-tip-ny",
+      "from": [
+        0,
+        40,
+        0
+      ],
+      "note": "pin pushes in from +Y through the other arm into the cross and clicks"
+    },
+    {
+      "part": "cardan-yoke-shaft-a30",
+      "from": [
+        -6.928,
+        -4,
+        0
+      ],
+      "note": "output fork-shaft slides outward along its axis, arms above and below the cross, shaft through the output wall until its barb clicks"
+    },
+    {
+      "part": "snap-axle-d6-tip-down",
+      "from": [
+        0,
+        0,
+        40
+      ],
+      "note": "pin pushes down through the top output arm into the cross and clicks"
+    },
+    {
+      "part": "snap-axle-d6",
+      "from": [
+        0,
+        0,
+        -40
+      ],
+      "note": "pin comes up through the plate access hole and the bottom output arm into the cross and clicks"
+    }
+  ]
+}

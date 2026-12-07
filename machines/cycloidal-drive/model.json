@@ -1,0 +1,4504 @@
+{
+  "name": "cycloidal-drive",
+  "parts": [
+    {
+      "name": "housing",
+      "step": "parts/cycloid-housing-12p-r33-d88/cycloid-housing-12p-r33-d88.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/cycloid-housing-12p-r33-d88/cycloid-housing-12p-r33-d88.glb"
+    },
+    {
+      "name": "cover",
+      "step": "parts/cycloid-cover-12p-r33-d88/cycloid-cover-12p-r33-d88.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          23.5
+        ]
+      },
+      "glb": "../../parts/cycloid-cover-12p-r33-d88/cycloid-cover-12p-r33-d88.glb"
+    },
+    {
+      "name": "ring-pin-1",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          33,
+          0,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-2",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          28.5788,
+          16.5,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-3",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          16.5,
+          28.5788,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-4",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          0,
+          33,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-5",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          -16.5,
+          28.5788,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-6",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          -28.5788,
+          16.5,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-7",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          -33,
+          0,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-8",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          -28.5788,
+          -16.5,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-9",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          -16.5,
+          -28.5788,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-10",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          0,
+          -33,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-11",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          16.5,
+          -28.5788,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "ring-pin-12",
+      "step": "parts/dowel-pin-d5-l24/dowel-pin-d5-l24.step",
+      "place": {
+        "translate": [
+          28.5788,
+          -16.5,
+          2
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l24/dowel-pin-d5-l24.glb"
+    },
+    {
+      "name": "eccentric-shaft",
+      "step": "parts/eccentric-shaft-e1p5-d8/eccentric-shaft-e1p5-d8.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "glb": "../../parts/eccentric-shaft-e1p5-d8/eccentric-shaft-e1p5-d8.glb"
+    },
+    {
+      "name": "cycloid-disc",
+      "step": "parts/cycloid-disc-z11-r33-e1p5/cycloid-disc-z11-r33-e1p5.step",
+      "place": {
+        "translate": [
+          1.5,
+          0,
+          8.5
+        ]
+      },
+      "glb": "../../parts/cycloid-disc-z11-r33-e1p5/cycloid-disc-z11-r33-e1p5.glb"
+    },
+    {
+      "name": "output-plate",
+      "step": "parts/output-plate-6p-r20-hub25/output-plate-6p-r20-hub25.step",
+      "place": {
+        "translate": [
+          0,
+          0,
+          17
+        ]
+      },
+      "glb": "../../parts/output-plate-6p-r20-hub25/output-plate-6p-r20-hub25.glb"
+    },
+    {
+      "name": "output-pin-1",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          20,
+          0,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-2",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          10,
+          17.3205,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-3",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -10,
+          17.3205,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-4",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -20,
+          0,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-5",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          -10,
+          -17.3205,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    },
+    {
+      "name": "output-pin-6",
+      "step": "parts/dowel-pin-d5-l12/dowel-pin-d5-l12.step",
+      "place": {
+        "translate": [
+          10,
+          -17.3205,
+          10
+        ]
+      },
+      "glb": "../../parts/dowel-pin-d5-l12/dowel-pin-d5-l12.glb"
+    }
+  ],
+  "joints": [
+    {
+      "name": "cover-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          23.5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cover",
+        "point": [
+          0,
+          0,
+          23.5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-1-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          33,
+          0,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-1",
+        "point": [
+          33,
+          0,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-2-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          28.5788,
+          16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-2",
+        "point": [
+          28.5788,
+          16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-3-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          16.5,
+          28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-3",
+        "point": [
+          16.5,
+          28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-4-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          33,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-4",
+        "point": [
+          0,
+          33,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-5-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -16.5,
+          28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-5",
+        "point": [
+          -16.5,
+          28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-6-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -28.5788,
+          16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-6",
+        "point": [
+          -28.5788,
+          16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-7-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -33,
+          0,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-7",
+        "point": [
+          -33,
+          0,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-8-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -28.5788,
+          -16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-8",
+        "point": [
+          -28.5788,
+          -16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-9-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          -16.5,
+          -28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-9",
+        "point": [
+          -16.5,
+          -28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-10-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          -33,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-10",
+        "point": [
+          0,
+          -33,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-11-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          16.5,
+          -28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-11",
+        "point": [
+          16.5,
+          -28.5788,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring-pin-12-fix",
+      "type": "rigid",
+      "a": {
+        "part": "housing",
+        "point": [
+          28.5788,
+          -16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "ring-pin-12",
+        "point": [
+          28.5788,
+          -16.5,
+          2
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "input",
+      "type": "revolute",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "eccentric-shaft",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "disc",
+      "type": "revolute",
+      "a": {
+        "part": "eccentric-shaft",
+        "point": [
+          1.5,
+          0,
+          8.5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "cycloid-disc",
+        "point": [
+          1.5,
+          0,
+          8.5
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output",
+      "type": "revolute",
+      "a": {
+        "part": "housing",
+        "point": [
+          0,
+          0,
+          17
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-plate",
+        "point": [
+          0,
+          0,
+          17
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-1-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          20,
+          0,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-1",
+        "point": [
+          20,
+          0,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-2-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          10,
+          17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-2",
+        "point": [
+          10,
+          17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-3-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          -10,
+          17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-3",
+        "point": [
+          -10,
+          17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-4-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          -20,
+          0,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-4",
+        "point": [
+          -20,
+          0,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-5-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          -10,
+          -17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-5",
+        "point": [
+          -10,
+          -17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "output-pin-6-fix",
+      "type": "rigid",
+      "a": {
+        "part": "output-plate",
+        "point": [
+          10,
+          -17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "part": "output-pin-6",
+        "point": [
+          10,
+          -17.3205,
+          10
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "drives": [
+    {
+      "name": "turn-1",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              360
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -392.7273
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              -32.7273
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-2",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              360
+            ],
+            [
+              24,
+              720
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -392.7273
+            ],
+            [
+              24,
+              -785.4545
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -32.7273
+            ],
+            [
+              24,
+              -65.4545
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-3",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              720
+            ],
+            [
+              24,
+              1080
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -785.4545
+            ],
+            [
+              24,
+              -1178.1818
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -65.4545
+            ],
+            [
+              24,
+              -98.1818
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-4",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              1080
+            ],
+            [
+              24,
+              1440
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -1178.1818
+            ],
+            [
+              24,
+              -1570.9091
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -98.1818
+            ],
+            [
+              24,
+              -130.9091
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-5",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              1440
+            ],
+            [
+              24,
+              1800
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -1570.9091
+            ],
+            [
+              24,
+              -1963.6364
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -130.9091
+            ],
+            [
+              24,
+              -163.6364
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-6",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              1800
+            ],
+            [
+              24,
+              2160
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -1963.6364
+            ],
+            [
+              24,
+              -2356.3636
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -163.6364
+            ],
+            [
+              24,
+              -196.3636
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-7",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              2160
+            ],
+            [
+              24,
+              2520
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -2356.3636
+            ],
+            [
+              24,
+              -2749.0909
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -196.3636
+            ],
+            [
+              24,
+              -229.0909
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-8",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              2520
+            ],
+            [
+              24,
+              2880
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -2749.0909
+            ],
+            [
+              24,
+              -3141.8182
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -229.0909
+            ],
+            [
+              24,
+              -261.8182
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-9",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              2880
+            ],
+            [
+              24,
+              3240
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -3141.8182
+            ],
+            [
+              24,
+              -3534.5455
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -261.8182
+            ],
+            [
+              24,
+              -294.5455
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-10",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              3240
+            ],
+            [
+              24,
+              3600
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -3534.5455
+            ],
+            [
+              24,
+              -3927.2727
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -294.5455
+            ],
+            [
+              24,
+              -327.2727
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turn-11",
+      "steps": 24,
+      "keys": [
+        {
+          "joint": "input",
+          "points": [
+            [
+              0,
+              3600
+            ],
+            [
+              24,
+              3960
+            ]
+          ]
+        },
+        {
+          "joint": "disc",
+          "points": [
+            [
+              0,
+              -3927.2727
+            ],
+            [
+              24,
+              -4320
+            ]
+          ]
+        },
+        {
+          "joint": "output",
+          "points": [
+            [
+              0,
+              -327.2727
+            ],
+            [
+              24,
+              -360
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "tracking": [
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-1",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-2",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-3",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-4",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-5",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-6",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-7",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-8",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-9",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-10",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-1"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-2"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-3"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-4"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-5"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-6"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-7"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-8"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-9"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-10"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-11"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "ring-pin-12"
+        ],
+        "gap": 0.25,
+        "tolerance": 0.15,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-1"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-2"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-3"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-4"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-5"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "output-pin-6"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 2
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "housing"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "output-plate"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "cycloid-disc",
+          "eccentric-shaft"
+        ],
+        "gap": 1.5,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "eccentric-shaft",
+          "housing"
+        ],
+        "gap": 0.3,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "eccentric-shaft",
+          "output-plate"
+        ],
+        "gap": 1.118,
+        "tolerance": 0.05,
+        "every": 6
+      },
+      {
+        "study": "turn-11",
+        "parts": [
+          "output-plate",
+          "cover"
+        ],
+        "gap": 0.5,
+        "tolerance": 0.05,
+        "every": 6
+      }
+    ]
+  },
+  "assembly": [
+    {
+      "part": "ring-pin-1",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "the 688 bearing is pressed into the floor seat first; then each Ø5 × 24 ring pin is pressed into its blind bore from the front"
+    },
+    {
+      "part": "ring-pin-2",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 2 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-3",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 3 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-4",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 4 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-5",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 5 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-6",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 6 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-7",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 7 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-8",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 8 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-9",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 9 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-10",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 10 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-11",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 11 pressed into its bore"
+    },
+    {
+      "part": "ring-pin-12",
+      "from": [
+        0,
+        0,
+        50
+      ],
+      "note": "ring pin 12 pressed into its bore"
+    },
+    {
+      "part": "eccentric-shaft",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "shaft drops in from the front, D stub first, through the 688 bearing; the collar comes to rest on the bearing"
+    },
+    {
+      "part": "cycloid-disc",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "disc, with its 6802 bearing pressed in, slides straight down over the eccentric and between the ring pins: every pin has 0.25 all round, so a straight move fits"
+    },
+    {
+      "part": "output-pin-1",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "the six Ø5 × 12 output pins are pressed into the output plate before it goes in; shown here dropping into the disc holes"
+    },
+    {
+      "part": "output-pin-2",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 2"
+    },
+    {
+      "part": "output-pin-3",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 3"
+    },
+    {
+      "part": "output-pin-4",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 4"
+    },
+    {
+      "part": "output-pin-5",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 5"
+    },
+    {
+      "part": "output-pin-6",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output pin 6"
+    },
+    {
+      "part": "output-plate",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "output plate, its 688 bearing pressed in, drops onto the shaft front journal with its pins in the disc holes"
+    },
+    {
+      "part": "cover",
+      "from": [
+        0,
+        0,
+        60
+      ],
+      "note": "cover, its 6805 bearing pressed in from the front, drops over the hub and onto the ring pin ends; four M3 × 25 screws hold it"
+    }
+  ]
+}

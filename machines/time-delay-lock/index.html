@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Time-delay lock · the Inventor's library</title>
+<meta name="description" content="A box with a bolt that a knob can draw back only after a delay." />
+<meta property="og:title" content="Time-delay lock · the Inventor's library" />
+<meta property="og:description" content="A box with a bolt that a knob can draw back only after a delay." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#39</span><span>time as a lock condition, the first rate the sim must prove</span></div>
+    <h1>Time-delay lock</h1>
+    <p class="lede">A box with a bolt that a knob can draw back only after a delay.</p>
+    <div class="box-facts"><div><b>37/37</b>proof checks pass</div><div><b>12</b>parts</div><div><b>11</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/delay-lock-case-140/delay-lock-case-140.glb" title="View in 3D"><img src="../../parts/delay-lock-case-140/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">delay-lock-case-140 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/delay-lock-case-140/delay-lock-case-140.glb">3D</button>
+    <a href="../../parts/delay-lock-case-140/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/delay-lock-case-140/drawing.pdf" download>PDF</a>
+    <a href="../../parts/delay-lock-case-140/delay-lock-case-140.3mf" download>3MF <small>0.5 MB</small></a>
+    <a href="../../parts/delay-lock-case-140/delay-lock-case-140.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/delay-lock-cover-140/delay-lock-cover-140.glb" title="View in 3D"><img src="../../parts/delay-lock-cover-140/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">delay-lock-cover-140 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/delay-lock-cover-140/delay-lock-cover-140.glb">3D</button>
+    <a href="../../parts/delay-lock-cover-140/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/delay-lock-cover-140/drawing.pdf" download>PDF</a>
+    <a href="../../parts/delay-lock-cover-140/delay-lock-cover-140.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/delay-lock-cover-140/delay-lock-cover-140.step" download>STEP <small>70 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/wind-lever-cam-r39/wind-lever-cam-r39.glb" title="View in 3D"><img src="../../parts/wind-lever-cam-r39/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">wind-lever-cam-r39 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/wind-lever-cam-r39/wind-lever-cam-r39.glb">3D</button>
+    <a href="../../parts/wind-lever-cam-r39/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/wind-lever-cam-r39/drawing.pdf" download>PDF</a>
+    <a href="../../parts/wind-lever-cam-r39/wind-lever-cam-r39.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/wind-lever-cam-r39/wind-lever-cam-r39.step" download>STEP <small>1.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/great-wheel-m1p25-z56/great-wheel-m1p25-z56.glb" title="View in 3D"><img src="../../parts/great-wheel-m1p25-z56/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">great-wheel-m1p25-z56 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/great-wheel-m1p25-z56/great-wheel-m1p25-z56.glb">3D</button>
+    <a href="../../parts/great-wheel-m1p25-z56/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/great-wheel-m1p25-z56/drawing.pdf" download>PDF</a>
+    <a href="../../parts/great-wheel-m1p25-z56/great-wheel-m1p25-z56.3mf" download>3MF <small>1.3 MB</small></a>
+    <a href="../../parts/great-wheel-m1p25-z56/great-wheel-m1p25-z56.step" download>STEP <small>3.4 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/click-pawl-r22/click-pawl-r22.glb" title="View in 3D"><img src="../../parts/click-pawl-r22/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">click-pawl-r22 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/click-pawl-r22/click-pawl-r22.glb">3D</button>
+    <a href="../../parts/click-pawl-r22/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/click-pawl-r22/drawing.pdf" download>PDF</a>
+    <a href="../../parts/click-pawl-r22/click-pawl-r22.3mf" download>3MF <small>68 KB</small></a>
+    <a href="../../parts/click-pawl-r22/click-pawl-r22.step" download>STEP <small>48 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/cluster-gear-m1p25-z48-z10/cluster-gear-m1p25-z48-z10.glb" title="View in 3D"><img src="../../parts/cluster-gear-m1p25-z48-z10/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">cluster-gear-m1p25-z48-z10 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/cluster-gear-m1p25-z48-z10/cluster-gear-m1p25-z48-z10.glb">3D</button>
+    <a href="../../parts/cluster-gear-m1p25-z48-z10/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/cluster-gear-m1p25-z48-z10/drawing.pdf" download>PDF</a>
+    <a href="../../parts/cluster-gear-m1p25-z48-z10/cluster-gear-m1p25-z48-z10.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/cluster-gear-m1p25-z48-z10/cluster-gear-m1p25-z48-z10.step" download>STEP <small>2.5 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/cluster-gear-m1p25-z30-z10/cluster-gear-m1p25-z30-z10.glb" title="View in 3D"><img src="../../parts/cluster-gear-m1p25-z30-z10/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">cluster-gear-m1p25-z30-z10 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/cluster-gear-m1p25-z30-z10/cluster-gear-m1p25-z30-z10.glb">3D</button>
+    <a href="../../parts/cluster-gear-m1p25-z30-z10/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/cluster-gear-m1p25-z30-z10/drawing.pdf" download>PDF</a>
+    <a href="../../parts/cluster-gear-m1p25-z30-z10/cluster-gear-m1p25-z30-z10.3mf" download>3MF <small>1.0 MB</small></a>
+    <a href="../../parts/cluster-gear-m1p25-z30-z10/cluster-gear-m1p25-z30-z10.step" download>STEP <small>2.3 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/escape-wheel-z15-pinion-z10/escape-wheel-z15-pinion-z10.glb" title="View in 3D"><img src="../../parts/escape-wheel-z15-pinion-z10/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">escape-wheel-z15-pinion-z10 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/escape-wheel-z15-pinion-z10/escape-wheel-z15-pinion-z10.glb">3D</button>
+    <a href="../../parts/escape-wheel-z15-pinion-z10/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/escape-wheel-z15-pinion-z10/drawing.pdf" download>PDF</a>
+    <a href="../../parts/escape-wheel-z15-pinion-z10/escape-wheel-z15-pinion-z10.3mf" download>3MF <small>0.8 MB</small></a>
+    <a href="../../parts/escape-wheel-z15-pinion-z10/escape-wheel-z15-pinion-z10.step" download>STEP <small>0.8 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/pin-pallet-anchor-fly60/pin-pallet-anchor-fly60.glb" title="View in 3D"><img src="../../parts/pin-pallet-anchor-fly60/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">pin-pallet-anchor-fly60 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/pin-pallet-anchor-fly60/pin-pallet-anchor-fly60.glb">3D</button>
+    <a href="../../parts/pin-pallet-anchor-fly60/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/pin-pallet-anchor-fly60/drawing.pdf" download>PDF</a>
+    <a href="../../parts/pin-pallet-anchor-fly60/pin-pallet-anchor-fly60.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/pin-pallet-anchor-fly60/pin-pallet-anchor-fly60.step" download>STEP <small>74 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/block-lever-hook-r20/block-lever-hook-r20.glb" title="View in 3D"><img src="../../parts/block-lever-hook-r20/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">block-lever-hook-r20 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/block-lever-hook-r20/block-lever-hook-r20.glb">3D</button>
+    <a href="../../parts/block-lever-hook-r20/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/block-lever-hook-r20/drawing.pdf" download>PDF</a>
+    <a href="../../parts/block-lever-hook-r20/block-lever-hook-r20.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/block-lever-hook-r20/block-lever-hook-r20.step" download>STEP <small>41 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/knob-pinion-m1p25-z18/knob-pinion-m1p25-z18.glb" title="View in 3D"><img src="../../parts/knob-pinion-m1p25-z18/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">knob-pinion-m1p25-z18 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/knob-pinion-m1p25-z18/knob-pinion-m1p25-z18.glb">3D</button>
+    <a href="../../parts/knob-pinion-m1p25-z18/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/knob-pinion-m1p25-z18/drawing.pdf" download>PDF</a>
+    <a href="../../parts/knob-pinion-m1p25-z18/knob-pinion-m1p25-z18.3mf" download>3MF <small>0.6 MB</small></a>
+    <a href="../../parts/knob-pinion-m1p25-z18/knob-pinion-m1p25-z18.step" download>STEP <small>1.4 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/rack-bolt-t12/rack-bolt-t12.glb" title="View in 3D"><img src="../../parts/rack-bolt-t12/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">rack-bolt-t12 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../puzzle-chest/">Puzzle chest</a></div>
+  <div class="files">
+    <button data-glb="../../parts/rack-bolt-t12/rack-bolt-t12.glb">3D</button>
+    <a href="../../parts/rack-bolt-t12/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/rack-bolt-t12/drawing.pdf" download>PDF</a>
+    <a href="../../parts/rack-bolt-t12/rack-bolt-t12.3mf" download>3MF <small>46 KB</small></a>
+    <a href="../../parts/rack-bolt-t12/rack-bolt-t12.step" download>STEP <small>0.1 MB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> the wind spring goes over the post first, lower leg behind the case pin; the wind lever comes down over it, the upper leg into the hole under its disc, then turned to its home post</li><li><b>2</b> the bolt goes down onto its bed, head into the open-topped slot in the right wall, lug into the rail pocket</li><li><b>3</b> the block lever goes down over its post, hook over the bolt tail, tail against the wind lever; then its spring between the stop block and the tail arm</li><li><b>4</b> the knob goes down over its post, its pinion into the bolt rack</li><li><b>5</b> the click goes down onto the wind lever disc, its hook in a ratchet notch, its pin up; its spring into the pocket</li><li><b>6</b> the great wheel goes down over the post, its bore onto the click pin</li><li><b>7</b> second wheel down over its post, pinion into the great wheel</li><li><b>8</b> third wheel down over its post, pinion into the second wheel</li><li><b>9</b> escape wheel down over its post, pinion into the third wheel</li><li><b>10</b> anchor down over its post, the two pins either side of a tooth</li><li><b>11</b> cover down over the knob and the wind tab onto the four pegs; its tongue closes the bolt slot</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>37/37 pass</span></div><ul class="checks"><li class="">bolt: reaches its stop at -12.3 (exact)</li><li class="">bolt: blocked 1° past the stop at -12.3 (exact)</li><li class="">bolt: reaches its stop at 0.3 (exact)</li><li class="">bolt: blocked 1° past the stop at 0.3 (exact)</li><li class="">escape follows great at ratio -80.64</li><li class="">contact solver placed every follower of wind</li><li class="">pawl goes where its designed table says along wind (±0.3)</li><li class="">block goes where its designed table says along wind (±0.3)</li><li class="">contact solver placed every follower of run</li><li class="">block goes where its designed table says along run (±0.3)</li><li class="">contact solver placed every follower of run-end</li><li class="">block goes where its designed table says along run-end (±0.3)</li><li class="">contact solver placed every follower of blocked</li><li class="">bolt goes where its designed table says along blocked (±0.1)</li><li class="">contact solver placed every follower of wind-home-stop</li><li class="">wind goes where its designed table says along wind-home-stop (±0.1)</li><li class="">contact solver placed every follower of wind-wound-stop</li><li class="">wind goes where its designed table says along wind-wound-stop (±0.1)</li><li class="">escape-wheel-z15-pinion-z10 and pin-pallet-anchor-fly60 never overlap along escape-turn</li><li class="">escape-wheel-z15-pinion-z10 keeps a 0.3 mm gap to pin-pallet-anchor-fly60 where they touch (±0.03)</li><li class="">motion study wind checked every step</li><li class="">no part passes into another along wind</li><li class="">motion study run checked every step</li><li class="">no part passes into another along run</li><li class="">motion study run-end checked every step</li><li class="">no part passes into another along run-end</li><li class="">motion study escape-pitch checked every step</li><li class="">no part passes into another along escape-pitch</li><li class="">motion study blocked checked every step</li><li class="">no part passes into another along blocked</li><li class="">motion study draw checked every step</li><li class="">no part passes into another along draw</li><li class="">motion study wind-home-stop checked every step</li><li class="">no part passes into another along wind-home-stop</li><li class="">motion study wind-wound-stop checked every step</li><li class="">no part passes into another along wind-wound-stop</li><li class="">every exact measurement was complete</li></ul></div>
+    <div class="parts"><div class="parts-title"><span>physics sim</span><span>73/73 pass</span></div><ul class="checks"><li class="">Godot ran every scenario</li><li class="">the wind lever winds the spring and sets the block: coupling bolt&gt;knob held within 1</li><li class="">the wind lever winds the spring and sets the block: coupling great&gt;second held within 1</li><li class="">the wind lever winds the spring and sets the block: coupling second&gt;third held within 1</li><li class="">the wind lever winds the spring and sets the block: coupling third&gt;escape held within 1</li><li class="">the wind lever winds the spring and sets the block: contact block-stop sank no deeper than 0.1 mm</li><li class="">the wind lever winds the spring and sets the block: contact cam sank no deeper than 0.1 mm</li><li class="">the wind lever winds the spring and sets the block: contact click sank no deeper than 0.1 mm</li><li class="">the wind lever winds the spring and sets the block: contact escapement sank no deeper than 0.1 mm</li><li class="">the wind lever winds the spring and sets the block: contact hook sank no deeper than 0.1 mm</li><li class="">the wind lever winds the spring and sets the block: contact wind-stops sank no deeper than 0.1 mm</li><li class="">the wind lever winds the spring and sets the block: joint anchor held together</li><li class="">the wind lever winds the spring and sets the block: joint block held together</li><li class="">the wind lever winds the spring and sets the block: joint bolt held together</li><li class="">the wind lever winds the spring and sets the block: joint cover-fixed held together</li><li class="">the wind lever winds the spring and sets the block: joint escape held together</li><li class="">the wind lever winds the spring and sets the block: joint great held together</li><li class="">the wind lever winds the spring and sets the block: joint knob held together</li><li class="">the wind lever winds the spring and sets the block: joint pawl held together</li><li class="">the wind lever winds the spring and sets the block: joint second held together</li><li class="">the wind lever winds the spring and sets the block: joint third held together</li><li class="">the wind lever winds the spring and sets the block: joint wind held together</li><li class="">the wind lever winds the spring and sets the block: wind reaches 90 by 0.6 s</li><li class="">the wind lever winds the spring and sets the block: block reaches -11.1 by 0.6 s</li><li class="">the wind lever winds the spring and sets the block: great stays between -1 and 3</li><li class="">from wound the block holds the bolt for 16 s: coupling bolt&gt;knob held within 1</li><li class="">from wound the block holds the bolt for 16 s: coupling great&gt;second held within 1</li><li class="">from wound the block holds the bolt for 16 s: coupling second&gt;third held within 1</li><li class="">from wound the block holds the bolt for 16 s: coupling third&gt;escape held within 1</li><li class="">from wound the block holds the bolt for 16 s: contact block-stop sank no deeper than 0.1 mm</li><li class="">from wound the block holds the bolt for 16 s: contact cam sank no deeper than 0.1 mm</li><li class="">from wound the block holds the bolt for 16 s: contact click sank no deeper than 0.1 mm</li><li class="">from wound the block holds the bolt for 16 s: contact escapement sank no deeper than 0.1 mm</li><li class="">from wound the block holds the bolt for 16 s: contact hook sank no deeper than 0.1 mm</li><li class="">from wound the block holds the bolt for 16 s: contact wind-stops sank no deeper than 0.1 mm</li><li class="">from wound the block holds the bolt for 16 s: joint anchor held together</li><li class="">from wound the block holds the bolt for 16 s: joint block held together</li><li class="">from wound the block holds the bolt for 16 s: joint bolt held together</li><li class="">from wound the block holds the bolt for 16 s: joint cover-fixed held together</li><li class="">from wound the block holds the bolt for 16 s: joint escape held together</li><li class="">from wound the block holds the bolt for 16 s: joint great held together</li><li class="">from wound the block holds the bolt for 16 s: joint knob held together</li><li class="">from wound the block holds the bolt for 16 s: joint pawl held together</li><li class="">from wound the block holds the bolt for 16 s: joint second held together</li><li class="">from wound the block holds the bolt for 16 s: joint third held together</li><li class="">from wound the block holds the bolt for 16 s: joint wind held together</li><li class="">from wound the block holds the bolt for 16 s: block stays between -12.5 and -2.5</li><li class="">from wound the block holds the bolt for 16 s: bolt stays between -0.6 and 0.35</li><li class="">from wound the block holds the bolt for 16 s: wind stays between 20 and 91</li><li class="">the block drops by 24 s and the knob then draws the bolt: coupling bolt&gt;knob held within 1</li><li class="">the block drops by 24 s and the knob then draws the bolt: coupling great&gt;second held within 1</li><li class="">the block drops by 24 s and the knob then draws the bolt: coupling second&gt;third held within 1</li><li class="">the block drops by 24 s and the knob then draws the bolt: coupling third&gt;escape held within 1</li><li class="">the block drops by 24 s and the knob then draws the bolt: contact block-stop sank no deeper than 0.1 mm</li><li class="">the block drops by 24 s and the knob then draws the bolt: contact cam sank no deeper than 0.1 mm</li><li class="">the block drops by 24 s and the knob then draws the bolt: contact click sank no deeper than 0.1 mm</li><li class="">the block drops by 24 s and the knob then draws the bolt: contact escapement sank no deeper than 0.1 mm</li><li class="">the block drops by 24 s and the knob then draws the bolt: contact hook sank no deeper than 0.1 mm</li><li class="">the block drops by 24 s and the knob then draws the bolt: contact wind-stops sank no deeper than 0.1 mm</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint anchor held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint block held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint bolt held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint cover-fixed held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint escape held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint great held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint knob held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint pawl held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint second held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint third held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: joint wind held together</li><li class="">the block drops by 24 s and the knob then draws the bolt: block reaches -0.5 by 24 s</li><li class="">the block drops by 24 s and the knob then draws the bolt: wind stays between -1 and 91</li><li class="">the block drops by 24 s and the knob then draws the bolt: bolt reaches -11.8 by 26 s</li></ul></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A box with a bolt that a knob can draw back only after a delay. Turning a wind lever winds a bought spring and starts a timer; while the timer runs, a blocking lever stops the bolt; when it has run down, the blocking lever drops and the knob can draw the bolt. The timer is a spring-driven gear train held back by a runaway escapement: an escape wheel and a pallet on an arm that rocks freely, with no balance spring. Set the delay to 20 seconds. Case at most 150 mm on each side. Printed parts and bought springs.
+
+Look up how a runaway escapement in a toy timer, a fuse timer or a parking meter works before you design, and say how you set its rate.
+
+Prove that the wind lever winds the spring and sets the block, that the train turns the escape wheel with the pallet catching every tooth, that the block drops at the end of the train's travel, and that the knob draws the bolt then and not before. Prove that nothing overlaps. In the physics sim, prove the delay: from wound, the block drops after 20 seconds, plus or minus 4 seconds. Work out the rate by hand first, from the pallet's inertia and the spring torque, and give both numbers in the proof plan.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>Plan view, machine X to the right wall (the bolt throws +X), Y to the back, Z up from the case floor. Every part turns about or slides along an axis parallel to Z, so every contact is planar. The zero pose is the lock run down: wind 0, block dropped, bolt thrown.
+
+- **Wind lever** (red, axis (-25.5, -30)). One piece: hub, cam disc (z 10 to 14), 24-tooth ratchet (z 14 to 18), and a tab at R38.5 that rises through the cover. A torsion spring (0.1927 N·mm/°, 150° preload) round its hub pushes it home (clockwise) onto a post. Turning the tab 90° counter-clockwise winds the spring to 240°: 28.9 N·mm at home, 46.2 N·mm wound. A second post stops the tab at 91.08°.
+- **Click** (black). On a Ø3 pin up into the great wheel at R22 from the axis, on the line tangent to R14.3. A push spring (0.1 N/mm) presses its hook into the ratchet. Winding, the ratchet slides under it (lift to -6.0°, six clicks). Running, the ratchet's radial face pushes the hook, and the great wheel turns with the wind lever: great = wind − 90. The hook has 0.8 of play at the driving face (see Log for why).
+- **Train** (module 1.25, shifts ±0.5 so every pair meshes at the standard centres): great wheel z56 (yellow) → second z10/z48 (white) → third z10/z30 (white, spoked) → escape pinion z10. Escape = −80.64 × great. Wind 86.45 to 12.4 turns the escape wheel about 5970°, 249 teeth, 498 beats.
+- **Runaway escapement.** Escape wheel (orange): 15 straight-flank teeth, tip R14, notch floor R10.5, land 0.6, 3 thick, spoked. Anchor (green): pivot 20.3191 from the wheel's axis, two Ø2.5 pins hanging into the wheel's layer at (9.0976, ±10.1039) from the pivot: 3.5 pitches apart, on the lines tangent to R15.1, so when one pin is on a tooth tip the other is deep in a notch. At every half pitch the free band of the anchor closes to a neck 0.385 wide each side at anchor 0: the wheel cannot advance unless the anchor swings through 0. No balance spring. A fly bar 62 long with two end blocks sets its inertia at 1150 g·mm².
+- **Block lever** (red, pivot (0.8, -49.9)). Its hook face is an arc of R20.5 about its own pivot; the bolt's tail face is an arc of R20.8 about the same point. Bolt pressure is radial: no torque on the lever. Its tail rises outside the cam's reach to a round finger R2 that rides the wind lever's cam at 26.3 from the wind axis. A push spring (0.1 N/mm, 3.3 N·mm on the lever when set) turns it towards dropped. Cam: R24 high arc for wind ≥ 26, ramp down to R19.5 between wind 26 and 12, low below 12. Set (-12°) the hook stands 0.3 behind the bolt's tail with 2.5 of overlap; dropped (0°, on a stop block) it is 0.74 clear above the bolt. The bolt comes free at wind 12.4.
+- **Bolt and knob.** Bolt (yellow) 7 × 4, slides on a bed in an open-topped slot in the right wall, a lug under it runs in a rail pocket: stops at -12.2 and +0.2. A rack on its top edge meshes the knob's z18 pinion (blue): 5.093° of knob per mm, -61.1° draws it 12.
+- **What stops the bolt early**: the hook (set for wind ≥ 26 and partly set to 12.4). **What stops the train**: the wind lever's home post. **What holds the timer still while winding**: the escapement (the click only drags the great wheel).
+
+The brief makes the block depend only on the timer: once run down, the bolt is free until someone winds again. That is what it asks for; a lock that is blocked at rest would need a second latch (not added).</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>

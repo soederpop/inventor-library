@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hand-crank 5:1 gearbox · the Inventor's library</title>
+<meta name="description" content="A gearbox you turn by hand: the output turns exactly 5 times slower than the crank, on the same axis." />
+<meta property="og:title" content="Hand-crank 5:1 gearbox · the Inventor's library" />
+<meta property="og:description" content="A gearbox you turn by hand: the output turns exactly 5 times slower than the crank, on the same axis." />
+<meta property="og:image" content="https://luca-js.soederpop.com/assets/og-inventor.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://luca-js.soederpop.com/assets/site.css" />
+<link rel="stylesheet" href="../../library.css" />
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.min.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","marked":"https://unpkg.com/marked@15.0.12/lib/marked.esm.js"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://luca-js.soederpop.com/"><i data-logo></i><span>luca</span></a>
+  <nav><a href="../../">Library</a><a href="https://luca-js.soederpop.com/stories/inventor/">The story</a><a href="https://luca-js.soederpop.com/desktop/">Desktop</a><a href="https://github.com/soederpop/inventor-library">GitHub</a></nav>
+</div></header>
+
+<section class="cover machine"><div class="wrap">
+  <div>
+    <div class="set-tag"><span class="num">#10</span><span>everything together, in a housing</span></div>
+    <h1>Hand-crank 5:1 gearbox</h1>
+    <p class="lede">A gearbox you turn by hand: the output turns exactly 5 times slower than the crank, on the same axis.</p>
+    <div class="box-facts"><div><b>28/28</b>proof checks pass</div><div><b>8</b>parts</div><div><b>13</b>assembly steps</div></div>
+  </div>
+  <div class="stagebox">
+    <div class="view card-frame" id="view"><div class="hud" id="hud"></div></div>
+    <div class="actions" style="margin-top:14px"><button class="btn ghost" id="replay">Replay</button><button class="btn ghost" id="xray" aria-pressed="false">X-ray</button><button class="btn ghost" id="whole" hidden>Back to the machine</button></div>
+  </div>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">1</div><div><div class="step-kicker">Parts</div><h2>Print it</h2></div></div>
+  <p class="muted" style="max-width:60ch;margin:0 0 24px">Every part, as the inventor's crew built it. Click a part to turn it in 3D. 3MF files open in any slicer; STEP files open in any CAD program. Bought parts such as springs and screws are listed in the brief.</p>
+  <div class="partgrid"><article class="part">
+  <button class="thumb" data-glb="../../parts/ring-housing-m1p25-z64/ring-housing-m1p25-z64.glb" title="View in 3D"><img src="../../parts/ring-housing-m1p25-z64/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">ring-housing-m1p25-z64 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/ring-housing-m1p25-z64/ring-housing-m1p25-z64.glb">3D</button>
+    <a href="../../parts/ring-housing-m1p25-z64/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/ring-housing-m1p25-z64/drawing.pdf" download>PDF</a>
+    <a href="../../parts/ring-housing-m1p25-z64/ring-housing-m1p25-z64.3mf" download>3MF <small>0.8 MB</small></a>
+    <a href="../../parts/ring-housing-m1p25-z64/ring-housing-m1p25-z64.step" download>STEP <small>2.4 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/sun-shaft-m1p25-z16/sun-shaft-m1p25-z16.glb" title="View in 3D"><img src="../../parts/sun-shaft-m1p25-z16/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">sun-shaft-m1p25-z16 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/sun-shaft-m1p25-z16/sun-shaft-m1p25-z16.glb">3D</button>
+    <a href="../../parts/sun-shaft-m1p25-z16/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/sun-shaft-m1p25-z16/drawing.pdf" download>PDF</a>
+    <a href="../../parts/sun-shaft-m1p25-z16/sun-shaft-m1p25-z16.3mf" download>3MF <small>0.3 MB</small></a>
+    <a href="../../parts/sun-shaft-m1p25-z16/sun-shaft-m1p25-z16.step" download>STEP <small>2.0 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/crank-arm-r35/crank-arm-r35.glb" title="View in 3D"><img src="../../parts/crank-arm-r35/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">crank-arm-r35 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../spirograph/">Spirograph</a>, <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/crank-arm-r35/crank-arm-r35.glb">3D</button>
+    <a href="../../parts/crank-arm-r35/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/crank-arm-r35/drawing.pdf" download>PDF</a>
+    <a href="../../parts/crank-arm-r35/crank-arm-r35.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/crank-arm-r35/crank-arm-r35.step" download>STEP <small>38 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.glb" title="View in 3D"><img src="../../parts/planet-gear-m1p25-z24/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">planet-gear-m1p25-z24 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.glb">3D</button>
+    <a href="../../parts/planet-gear-m1p25-z24/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/planet-gear-m1p25-z24/drawing.pdf" download>PDF</a>
+    <a href="../../parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.3mf" download>3MF <small>1.1 MB</small></a>
+    <a href="../../parts/planet-gear-m1p25-z24/planet-gear-m1p25-z24.step" download>STEP <small>1.0 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.glb" title="View in 3D"><img src="../../parts/planet-carrier-4p-r25/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">planet-carrier-4p-r25</div>
+  <div class="shared">also in <a href="../planetary-gearbox/">Planetary gearbox</a>, <a href="../two-stage-planetary/">Two-stage planetary</a>, <a href="../hand-winch/">Hand winch</a></div>
+  <div class="files">
+    <button data-glb="../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.glb">3D</button>
+    
+    
+    <a href="../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.3mf" download>3MF <small>0.1 MB</small></a>
+    <a href="../../parts/planet-carrier-4p-r25/planet-carrier-4p-r25.step" download>STEP <small>68 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb" title="View in 3D"><img src="../../parts/snap-axle-d6-tip-down/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">snap-axle-d6-tip-down</div>
+  <div class="shared">also in <a href="../universal-joint/">Universal joint</a>, <a href="../quick-return/">Quick-return mechanism</a>, <a href="../crank-automaton/">Crank automaton</a>, <a href="../planetary-gearbox/">Planetary gearbox</a> and 2 more</div>
+  <div class="files">
+    <button data-glb="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.glb">3D</button>
+    
+    
+    <a href="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/snap-axle-d6-tip-down/snap-axle-d6-tip-down.step" download>STEP <small>43 KB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/twist-cover-d89/twist-cover-d89.glb" title="View in 3D"><img src="../../parts/twist-cover-d89/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">twist-cover-d89 <span class="rev">rev A</span></div>
+  
+  <div class="files">
+    <button data-glb="../../parts/twist-cover-d89/twist-cover-d89.glb">3D</button>
+    <a href="../../parts/twist-cover-d89/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/twist-cover-d89/drawing.pdf" download>PDF</a>
+    <a href="../../parts/twist-cover-d89/twist-cover-d89.3mf" download>3MF <small>0.2 MB</small></a>
+    <a href="../../parts/twist-cover-d89/twist-cover-d89.step" download>STEP <small>0.2 MB</small></a>
+  </div>
+</article>
+<article class="part">
+  <button class="thumb" data-glb="../../parts/pointer-r40/pointer-r40.glb" title="View in 3D"><img src="../../parts/pointer-r40/thumb.png" alt="" loading="lazy" /></button>
+  <div class="pname">pointer-r40 <span class="rev">rev A</span></div>
+  <div class="shared">also in <a href="../worm-drive/">Worm drive, 20:1</a>, <a href="../two-speed-gearbox/">Two-speed gearbox</a></div>
+  <div class="files">
+    <button data-glb="../../parts/pointer-r40/pointer-r40.glb">3D</button>
+    <a href="../../parts/pointer-r40/drawing.jpg" data-drawing>Drawing</a>
+    <a href="../../parts/pointer-r40/drawing.pdf" download>PDF</a>
+    <a href="../../parts/pointer-r40/pointer-r40.3mf" download>3MF <small>56 KB</small></a>
+    <a href="../../parts/pointer-r40/pointer-r40.step" download>STEP <small>39 KB</small></a>
+  </div>
+</article></div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">2</div><div><div class="step-kicker">Assembly</div><h2>Put it together</h2></div></div>
+  <ol class="asm"><li><b>1</b> sun-shaft drops in from the front, hex end first, out through the back-wall bore</li><li><b>2</b> crank arm pushes onto the hex from behind until the lips click</li><li><b>3</b> planet 1 slides straight down into mesh with the sun and the ring</li><li><b>4</b> planet 2 slides into mesh</li><li><b>5</b> planet 3 slides into mesh</li><li><b>6</b> planet 4 slides into mesh</li><li><b>7</b> carrier drops onto the planets, its four bores over the planet bores</li><li><b>8</b> axle 1 pushes in head-first from the front through carrier and planet; its barb clicks behind the planet</li><li><b>9</b> axle 2 clicks in</li><li><b>10</b> axle 3 clicks in</li><li><b>11</b> axle 4 clicks in</li><li><b>12</b> cover drops on; in the real assembly it goes in 30 degrees clockwise of this, lugs down the entry slots, then twists 30 degrees counter-clockwise until the ridges click. A straight move cannot show the twist</li><li><b>13</b> pointer pushes onto the output hex until the lips click, needle at the 12 o'clock tick</li></ol>
+</div></section>
+
+<section class="step"><div class="wrap">
+  <div class="step-head"><div class="step-no">3</div><div><div class="step-kicker">Proof</div><h2>How we know it works</h2></div></div>
+  <div class="step-body">
+    <div class="parts"><div class="parts-title"><span>motion proof</span><span>28/28 pass</span></div><ul class="checks"><li class="">crank: moves freely -4.5 to 4.5</li><li class="">crank: exact nearest gap 0.3 mm every 5 inside the range</li><li class="">crank: moves freely 1 to 10</li><li class="">crank: exact nearest gap 0.3 mm every 5 inside the range</li><li class="">crank: moves freely 5.5 to 364.5</li><li class="">crank: exact nearest gap 0.3 mm every 5 inside the range</li><li class="">output follows crank at ratio 0.2</li><li class="">planet-1 follows crank at ratio -0.5333333333</li><li class="">planet-2 follows crank at ratio -0.5333333333</li><li class="">planet-3 follows crank at ratio -0.5333333333</li><li class="">planet-4 follows crank at ratio -0.5333333333</li><li class="">sun-shaft and planet-gear-1 never overlap along quarter-turns</li><li class="">sun-shaft keeps a 0.3 mm gap to planet-gear-1 where they touch (±0.02)</li><li class="">sun-shaft and planet-gear-2 never overlap along quarter-turns</li><li class="">sun-shaft keeps a 0.3 mm gap to planet-gear-2 where they touch (±0.02)</li><li class="">sun-shaft and planet-gear-3 never overlap along quarter-turns</li><li class="">sun-shaft keeps a 0.3 mm gap to planet-gear-3 where they touch (±0.02)</li><li class="">sun-shaft and planet-gear-4 never overlap along quarter-turns</li><li class="">sun-shaft keeps a 0.3 mm gap to planet-gear-4 where they touch (±0.02)</li><li class="">planet-gear-1 and ring-housing never overlap along quarter-turns</li><li class="">planet-gear-1 keeps a 0.3 mm gap to ring-housing where they touch (±0.02)</li><li class="">planet-gear-2 and ring-housing never overlap along quarter-turns</li><li class="">planet-gear-2 keeps a 0.3 mm gap to ring-housing where they touch (±0.02)</li><li class="">planet-gear-3 and ring-housing never overlap along quarter-turns</li><li class="">planet-gear-3 keeps a 0.3 mm gap to ring-housing where they touch (±0.02)</li><li class="">planet-gear-4 and ring-housing never overlap along quarter-turns</li><li class="">planet-gear-4 keeps a 0.3 mm gap to ring-housing where they touch (±0.02)</li><li class="">every exact measurement was complete</li></ul></div>
+    <div></div>
+  </div>
+</div></section>
+
+<section class="step alt"><div class="wrap">
+  <div class="step-head"><div class="step-no">4</div><div><div class="step-kicker">The inventor's notes</div><h2>Brief and mechanism</h2></div></div>
+  <div class="notes" data-md>A gearbox you turn by hand: the output turns exactly 5 times slower than the crank, on the same axis. The whole box fits in a cylinder 90 mm across and 70 mm long, crank and output not counted. The output carries a pointer so a viewer can see the reduction. The housing comes apart for assembly and closes with printed snap or twist-lock features. Every part is printed, no metal. Prove the ratio and the mesh at input angles 0, 90, 180, 270 and 360 degrees, and that no two parts overlap at any of them.</div>
+  <details class="notes"><summary>Mechanism, in full</summary><div data-md>**Machine frame.** Origin on the main axis, in the housing's back outer face. +Z points forward, from the crank towards the pointer. +Y is up (12 o'clock as a viewer sees the front), +X is to the viewer's right. Every part is placed by a translation only, so every part frame has these same axis directions.
+
+**Joints.**
+- `crank`: the sun-shaft turns about +Z through (0, 0, 0). Positive is counter-clockwise seen from the front.
+- `output`: the carrier turns about +Z through (0, 0, 0).
+- `planet-1` to `planet-4`: each planet turns on its axle about +Z through (25, 0), (0, 25), (-25, 0), (0, -25) in the carrier. The value is relative to the carrier.
+- Couplings: output = 0.2 × crank. Each planet = -0.5333333333 × crank (= -8/15). Check: the sun turns 0.8 × crank relative to the carrier, and an external mesh gives -(16/24) × 0.8 = -8/15. The ring turns -0.2 × crank relative to the carrier, and an internal mesh gives (64/24) × -0.2 = -8/15. Both meshes agree.
+- The housing is fixed. The cover is rigid to the housing, the crank arm rigid to the sun-shaft, the pointer and the four axles rigid to the carrier.
+
+**Teeth.** Module 1.25, 20° pressure angle, every gear standard (no profile shift) at standard centre distance 25.0 = 1.25 × (16 + 24) / 2 = 1.25 × (64 − 24) / 2. Addendum 1.25, dedendum 1.5625, so every tip-to-root gap is 0.3125. Every tooth is thinned by 0.31925 on its pitch circle (1.64424 instead of 1.96350), so every flank gap is 0.300 normal, the same as the library gears. The ring's spaces are 2.28275 wide on its pitch circle (3.92699 − 1.64424).
+- Sun: 16 teeth, pitch R10.0, base R9.3969, tip R11.25, root R8.4375.
+- Planet: 24 teeth, pitch R15.0, base R14.0954, tip R16.25, root R13.4375.
+- Ring: 64 teeth, pitch R40.0, base R37.5877, tip (inner) R38.75, root (outer) R41.5625.
+- No interference: the planet tip R16.25 is under the limit sqrt(14.0954² + (25 sin 20°)²) = 16.49 against the sun; the sun tip R11.25 is under 12.71; the ring's inner tip R38.75 is outside the limit sqrt(37.5877² + (25 sin 20°)²) = 38.55.
+- Four planets, 90° apart: (16 + 64) / 4 = 20, a whole number, so all four mesh at once. Planet tips are 2.86 apart.
+
+**Phase at crank 0.** Planet tooth 0 is on its +X axis, so every planet has a tooth pointing straight at the sun and one pointing straight out at the ring (24 teeth, 15° apart; 0°, 90°, 180°, 270° are all multiples). So the sun has tooth spaces centred on 0°, 90°, 180° and 270° (teeth centred on 11.25° + k × 22.5°), and the ring has spaces centred on k × 5.625° (0°, 90°, 180° and 270° are k = 0, 16, 32, 48).
+
+**Z levels (machine).**
+- Housing: back wall z 0 to 4.0 with a Ø10.6 bore; ring teeth z 4.0 to 15.0; upper bore Ø84.0 z 15.0 to the rim at 21.0; outside Ø89.4.
+- Sun-shaft: hex end z -7.6 to 0; journal Ø10.0 z 0 to 4.3; sun teeth z 4.3 to 14.4.
+- Crank arm hub: z -6.3 to -0.3 on the hex; the hex's lips catch its back face at z -6.6.
+- Planets: z 6.0 to 14.4 (face 8.4).
+- Carrier: disc Ø70 z 14.7 to 18.7 with four Ø6.6 bores at R25; journal Ø12.0 z 18.7 to 24.3; hex end z 24.3 to 31.9.
+- Axles (×4): head z 19.0 to 21.0 on the carrier's front; Ø6.0 shaft down through carrier and planet; barb back face z 5.7, tip z 4.3.
+- Cover: spigot z 15.3 to 21.3 (R36.0 to R41.7) with three lugs z 16.6 to 18.6; inner boss Ø22 z 19.0 to 21.3; plate z 21.3 to 24.3; bore Ø12.6.
+- Pointer hub: z 24.6 to 30.6; the output hex's lips catch its front face at z 30.9.
+- The box (housing and cover) spans z 0 to 24.3 and Ø89.4: inside the 90 × 70 cylinder. The crank (z -31.3 to 0) and the pointer (to z 31.9) are outside it, as the brief allows.
+
+**Retention.**
+- Sun-shaft: pulled back, the sun's back face stops on the back wall (0.3). Pushed forward, the crank hub stops on the back face (0.3).
+- Carrier: forward, its front face stops on the cover's inner boss (0.3). Backward, the pointer hub stops on the cover's front face (0.3).
+- Planets: between the carrier's back face (0.3) and the axle barbs (0.3).
+- Axles: the head stops on the carrier's front face (0.3); the cover plate is 0.3 above the head, so an axle cannot walk out even if its barb lets go.
+
+**Twist-lock.** Three lugs on the cover's spigot (centred on 0°, 120°, 240° when locked) run down three entry slots in the housing's upper bore (centred on 330°, 90°, 210°), then turn +30° (counter-clockwise seen from the front) along lock slots under a 2.1 mm ledge. Three detent tongues in the cover plate, 1.7 wide and 19 long, each carry a half-round ridge R0.9 on the underside. While the cover turns, each ridge rides on the housing rim and lifts its tongue 0.6 (bending strain about 0.75%); at the locked angle it drops into a R1.2 groove in the rim (at 60°, 180°, 300°). The crank's usual direction (positive) drags the cover the locking way through the carrier's friction.
+
+**Hex snap ends.** The sun-shaft and the carrier end in the same hex: 8.0 across flats, flats at y = ±4.0, with two lips (x -2.0 to 2.0, 0.6 high) on the flats and a 2.4 slot through the middle, 7.0 long. The crank arm and the pointer have the same socket: hex 8.6 across flats. The lips close 0.3 through the socket and catch its far face by 0.3. Torque goes through the hex flats.
+
+**Every running gap is 0.30 mm** (flanks 0.300 normal, tips 0.3125): sun and planet flanks, planet and ring flanks, journals in both bores, axles in carrier and planet bores, hex in sockets, every axial face pair, the lugs in their lock slots on all faces, the spigot in the bore, the ridges in their grooves. The proof reads the nearest gap of the whole machine at each step, so 0.30 is the right answer whichever pair it reads.
+
+**Assembly order.**
+1. Sun-shaft drops in from the front, hex end first, through the back-wall bore (hex corners R4.62 and lips R4.6 pass the R5.3 bore).
+2. Crank arm pushes onto the hex from behind until the lips click.
+3. Each planet drops in from the front, in mesh with the sun and the ring.
+4. Carrier drops in from the front onto the planets, its bores over the planet bores.
+5. Each axle pushes in head-first from the front through the carrier and its planet; the barb clicks behind the planet.
+6. Cover drops in with its lugs in the entry slots, then turns 30° counter-clockwise (seen from the front) until the ridges click.
+7. Pointer pushes onto the output hex until the lips click, pointing at the 12 o'clock tick.
+
+The assembly animation can only show straight moves, so it drops the cover in at its locked angle; its note says so.
+
+**Choices I made without the human:**
+- Planetary, ring fixed, sun in, carrier out. Exactly 5.000:1, coaxial.
+- Module 1.25 with 16/24/64 teeth. Module 1.5 does not fit Ø90 with a 64-tooth ring; module 1.0 teeth are under 1.3 thick after backlash.
+- The ring is cut into the housing wall, not a separate part.
+- Bayonet twist-lock with click detents, not hook snaps: the 6 mm spigot is too short for a hook that bends less than 3%.
+- The crank handle is a fixed peg, not a spinning grip: one part fewer.
+- Planets ride on four separate snap axles, not pins moulded on the carrier: a carrier with pins on its back and a shaft on its front cannot print without supports. The flat carrier prints on its back face.
+- Five dial ticks on the cover, 72° apart, so one crank turn = one tick.
+- Colours: housing grey, cover white, sun-shaft and crank arm orange, planets blue, carrier black, pointer red.</div></details>
+</div></section>
+
+<dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+import { viewer, playMachine, showPart } from '../../lib.js'
+import { marked } from 'marked'
+for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
+const model = await fetch('model.json').then((r) => r.json())
+const v = viewer(document.getElementById('view'))
+const hud = document.getElementById('hud'), whole = document.getElementById('whole'), xray = document.getElementById('xray')
+let machine
+const play = async () => {
+  machine = await playMachine(v, model, { up: 'z', onFrame: (f, { recorded }) => {
+    hud.textContent = f.step && recorded ? 'Assembly ' + f.step.index + ' of ' + f.step.count + ' · ' + f.step.note : f.phase === 'run' ? 'Running its recorded motion' : recorded ? 'Assembled' : 'Assembled · running its recorded motion'
+  } })
+  whole.hidden = true
+}
+await play()
+document.getElementById('replay').onclick = () => machine?.replay()
+xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
+whole.onclick = play
+for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
+  machine = null; whole.hidden = false
+  hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent
+  await showPart(v, b.dataset.glb)
+  document.getElementById('view').scrollIntoView({ behavior: 'smooth', block: 'center' })
+}
+const box = document.querySelector('dialog.lightbox')
+for (const a of document.querySelectorAll('[data-drawing]')) a.onclick = (e) => { e.preventDefault(); box.querySelector('img').src = a.href; box.showModal() }
+box.addEventListener('click', (e) => { if (e.target === box) box.close() })
+</script>
+<section class="closing"><div class="wrap">
+  <h2>Build your own inventor.</h2>
+  <p>He is made of the same Luca parts you get. Start in Luca Desktop.</p>
+  <a class="btn" href="https://github.com/soederpop/luca/releases/download/desktop-latest/Luca-Desktop.dmg" style="background:var(--ink);color:var(--paper);font-weight:700">Download Luca Desktop for Mac (.dmg)</a>
+</div></section>
+<script type="module">
+import { boot } from 'https://luca-js.soederpop.com/assets/bricks.js'
+boot()
+</script>
+</body>
+</html>
