@@ -9,7 +9,7 @@
 // Nothing here makes up motion; see each module's header for the blends it adds.
 import * as THREE from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
+import { OrbitControls } from './view-controls.mjs'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
 import { createMotion, createSimMotion } from './kinematics.mjs'
 import { createUser, USES } from './use.mjs'
@@ -86,6 +86,7 @@ export function viewer(el) {
       const dist = (r * pad) / Math.sin((camera.fov * Math.PI) / 360) / Math.min(1, camera.aspect)
       camera.position.copy(c).add(new THREE.Vector3(...dir).normalize().multiplyScalar(dist))
       controls.target.copy(c)
+      controls.update(); controls.saveHome()
       camera.near = dist / 100; camera.far = dist * 20; camera.updateProjectionMatrix()
       floor.position.y = box.min.y - 0.05
       key.position.copy(c).add(new THREE.Vector3(r * 2, r * 4, r * 3))
