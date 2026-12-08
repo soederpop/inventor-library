@@ -35,6 +35,8 @@
       <button class="btn ghost" data-mode="sim" hidden>Simulate</button>
       <button class="btn ghost" data-mode="assemble">Assemble</button>
       <button class="btn ghost" data-mode="use" hidden>Use it</button>
+      <button class="btn ghost" data-mode="draw" hidden>Draw</button>
+      <button class="btn ghost" data-mode="lapse" hidden>Time-lapse</button>
       <button class="btn ghost" id="xray" aria-pressed="false">X-ray</button>
     </div>
     <div class="usepanel" id="usepanel" hidden>
@@ -42,6 +44,14 @@
       <div class="useacts" id="useacts"></div>
       <form class="useadd" id="useadd" hidden><input id="usenum" inputmode="numeric" placeholder="a number" autocomplete="off" /><button class="btn">Add</button><button class="btn ghost" type="button" id="useclear">Clear</button></form>
       <ol class="usehow" id="usehow"></ol>
+    </div>
+    <div class="usepanel" id="drawpanel" hidden>
+      <canvas class="drawcanvas" id="drawcanvas" title="Click for the next drawing"></canvas>
+      <div class="useacts"><button class="btn ghost" id="drawprev">‹ Drawing</button><button class="btn ghost" id="drawnext">Drawing ›</button><button class="btn ghost" id="slower">Slower</button><button class="btn ghost" id="faster">Faster</button></div>
+    </div>
+    <div class="usepanel" id="lapsepanel" hidden>
+      <p class="lapsenote" id="lapsenote"></p>
+      <div class="useacts"><button class="btn ghost" data-speed="-1">Slower</button><button class="btn ghost" data-speed="1">Faster</button></div>
     </div>
   </div>
 </div></section>
@@ -149,16 +159,24 @@
 
 <dialog class="lightbox"><img alt="" /><form method="dialog"><button>Close</button></form></dialog>
 <script type="module">
-import { viewer, loadMachine, showPart } from '../../lib.js'
+import { viewer, loadMachine, showPart, paintTrace } from '../../lib.js'
 import { marked } from 'marked'
 for (const el of document.querySelectorAll('[data-md]')) el.innerHTML = marked.parse(el.textContent)
 const d = await fetch('machine.json').then((r) => r.json())
+if (d.trace) d.traceFile = await fetch(d.trace).then((r) => r.json())
 const v = viewer(document.getElementById('view'))
 const $ = (id) => document.getElementById(id)
 const hud = $('hud'), xray = $('xray'), panel = $('usepanel')
 const modes = [...document.querySelectorAll('[data-mode]')]
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
-let machine, user = null, userKind = '', shown = ''
+let machine, user = null, userKind = '', shown = '', player = null
+const panels = { use: $('usepanel'), draw: $('drawpanel'), lapse: $('lapsepanel') }
+const show = (mode) => { for (const [k, el] of Object.entries(panels)) el.hidden = k !== mode }
+$('drawprev').onclick = () => player?.pick?.(-1)
+$('drawnext').onclick = $('drawcanvas').onclick = () => player?.pick?.(1)
+$('slower').onclick = () => player?.slower?.()
+$('faster').onclick = () => player?.faster?.()
+for (const b of document.querySelectorAll('[data-speed]')) b.onclick = () => (b.dataset.speed > 0 ? player?.faster?.() : player?.slower?.())
 
 // Use it: one button per thing a person does, as the inventions page draws them.
 function drawActions() {
@@ -195,8 +213,10 @@ async function start(mode) {
     machine.xray(xray.getAttribute('aria-pressed') === 'true')
   }
   user = null; shown = ''
-  panel.hidden = mode !== 'use'
-  machine.start(mode, {
+  show(mode)
+  player = machine.start(mode, {
+    onDraw: (trace, upto) => paintTrace($('drawcanvas'), trace, upto),
+    onNote: (s) => { $('lapsenote').textContent = s },
     onHud: (lines) => { hud.textContent = lines.join('\n'); drawActions() },
     onUse: (u, kind) => {
       user = u; userKind = kind
@@ -213,12 +233,14 @@ machine = first
 for (const b of modes) {
   if (b.dataset.mode === 'sim') b.hidden = !first.hasSim
   if (b.dataset.mode === 'use') b.hidden = !first.usable
+  if (b.dataset.mode === 'draw') b.hidden = !first.drawable
+  if (b.dataset.mode === 'lapse') b.hidden = !first.calendar
   b.onclick = () => start(b.dataset.mode)
 }
-await start(first.hasSim ? 'sim' : 'assemble')
+await start(first.hasSim ? 'sim' : first.drawable ? 'draw' : first.calendar ? 'lapse' : 'assemble')
 xray.onclick = () => { const on = xray.getAttribute('aria-pressed') !== 'true'; xray.setAttribute('aria-pressed', on); machine?.xray(on) }
 for (const b of document.querySelectorAll('[data-glb]')) b.onclick = async () => {
-  machine = null; panel.hidden = true
+  machine = null; player = null; show('')
   for (const m of modes) m.setAttribute('aria-pressed', 'false')
   hud.textContent = b.closest('.part').querySelector('.pname').firstChild.textContent + ' · pick a mode to go back to the machine'
   await showPart(v, b.dataset.glb)

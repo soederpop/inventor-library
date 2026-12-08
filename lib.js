@@ -4,6 +4,8 @@
 //   Assemble  createMotion: the recorded assembly, then the motion proof's drive.
 //   Use it    use.mjs (locks, chests, gearboxes) or operate.mjs (the stylus adders):
 //             one button per thing a person does, each playing the proof's own drives.
+//   Draw      draw.mjs: the drawing machines posed from the proof's pen trace, with the ink.
+//   Time-lapse timelapse.mjs: the calendars turned once a day, beside the real calendar.
 // Nothing here makes up motion; see each module's header for the blends it adds.
 import * as THREE from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
@@ -12,8 +14,10 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
 import { createMotion, createSimMotion } from './kinematics.mjs'
 import { createUser, USES } from './use.mjs'
 import { createOperator, ADDERS } from './operate.mjs'
+import { createDrawing, paintTrace, paperAxes, onPaper } from './draw.mjs'
+import { createTimelapse, CALENDARS } from './timelapse.mjs'
 
-export { USES, ADDERS }
+export { USES, ADDERS, CALENDARS, paintTrace }
 const ORANGE = 0xee7a1a, BLUE = 0x1d5fc4, GREY = 0xdcd8cc, GREEN = 0x1f8a52
 const GLOW = new THREE.Color(0xd23c3c), DARK = new THREE.Color(0)
 const loader = new GLTFLoader()
@@ -156,10 +160,57 @@ export async function loadMachine(v, d, { up = 'z' } = {}) {
   const recorded = (d.assembly || []).length > 0
   const hasSim = (d.sim?.scenarios || []).some((s) => s.trace?.length)
   const usable = !!(USES[d.slug] || ADDERS[d.slug])
-  let xrayOn = false
+  const drawable = !!d.traceFile?.traces?.some((t) => t.samples?.length > 1)
+  const calendar = !!CALENDARS[d.slug]
+  const size = box.getSize(new THREE.Vector3()).length()
+  let xrayOn = false, extras = []
+  const dropExtras = () => { for (const o of extras) o.parent?.remove(o); extras = [] }
+  const byPart = (name) => groups.find((g) => g.userData.part === name)
+
+  // Draw: ink as line segments in the paper part's own frame, so it moves with the paper,
+  // and a dot on the pen tip. As inventions.html, with a sheet under the ink so it reads.
+  function ink(dr) {
+    dropExtras()
+    const t = dr.trace, paperG = byPart(dr.paper.part), axes = paperAxes(dr.paper)
+    const out = { segs: null, line: null, tip: null }
+    if (paperG) {
+      const home = paperG.userData.home.elements.slice(12, 15)
+      const local = (w) => [w[0] - home[0], w[1] - home[1], w[2] - home[2]]
+      const pos = [], segs = new Int32Array(t.samples.length)
+      for (let i = 1; i < t.samples.length; i++) {
+        const a = t.samples[i - 1], b = t.samples[i]
+        segs[i] = segs[i - 1]
+        if (!(a[3] && b[3])) continue
+        for (const q of [a, b]) pos.push(...local(onPaper(dr.paper, axes, q[1], q[2], 0.15)))
+        segs[i]++
+      }
+      const geo = new THREE.BufferGeometry()
+      geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3))
+      geo.setDrawRange(0, 0)
+      out.line = new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ color: 0x141414 }))
+      out.segs = segs
+      const xs = t.samples.map((q) => q[1]), ys = t.samples.map((q) => q[2]), m = 6
+      const [x0, x1, y0, y1] = [Math.min(...xs) - m, Math.max(...xs) + m, Math.min(...ys) - m, Math.max(...ys) + m]
+      const c = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]].map(([x, y]) => local(onPaper(dr.paper, axes, x, y, 0.08)))
+      const sg = new THREE.BufferGeometry()
+      sg.setAttribute('position', new THREE.Float32BufferAttribute([0, 1, 2, 0, 2, 3].flatMap((i) => c[i]), 3))
+      const sheet = new THREE.Mesh(sg, new THREE.MeshBasicMaterial({ color: 0xfbfaf6, side: THREE.DoubleSide, transparent: true, opacity: 0.92, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }))
+      paperG.add(out.line, sheet)
+      extras.push(out.line, sheet)
+    }
+    const pen = dr.pens.find((x) => x.name === t.pen), penG = pen && byPart(pen.part)
+    if (penG) {
+      const home = penG.userData.home.elements.slice(12, 15)
+      out.tip = new THREE.Mesh(new THREE.SphereGeometry(Math.max(0.6, size * 0.006), 16, 12), new THREE.MeshBasicMaterial({ color: 0xdd3333 }))
+      out.tip.position.set(pen.point[0] - home[0], pen.point[1] - home[1], pen.point[2] - home[2])
+      penG.add(out.tip)
+      extras.push(out.tip)
+    }
+    return out
+  }
 
   return {
-    recorded, hasSim, usable,
+    recorded, hasSim, usable, drawable, calendar,
     xray(on) {
       xrayOn = on
       for (const g of groups) if (g.userData.still) g.traverse((m) => {
@@ -168,13 +219,49 @@ export async function loadMachine(v, d, { up = 'z' } = {}) {
       })
     },
     /**
-     * @param mode - 'sim' | 'assemble' | 'use'
+     * @param mode - 'sim' | 'assemble' | 'use' | 'draw' | 'lapse'
      * @param hooks.onHud(lines) - text for the viewer's heads-up display
      * @param hooks.onUse(u) - for 'use': the user or operator, to draw its buttons
+     * @param hooks.onDraw(trace, upto) - for 'draw': paint the flat figure (paintTrace)
+     * @param hooks.onNote(text) - for 'lapse': what the calendar gets right and wrong
      */
-    start(mode, { onHud, onUse } = {}) {
+    start(mode, { onHud, onUse, onDraw, onNote } = {}) {
       let shown = ''
       const hud = (lines) => { const s = lines.join('\n'); if (s !== shown) { shown = s; onHud?.(lines) } }
+      dropExtras()
+      if (mode === 'draw') {
+        const dr = createDrawing(d, d.traceFile)
+        let pen = ink(dr)
+        v.tick = (dt) => {
+          dr.advance(dt)
+          const f = dr.frame(), t = dr.trace
+          apply(f)
+          if (pen.line) pen.line.geometry.setDrawRange(0, 2 * pen.segs[Math.min(t.samples.length - 1, Math.floor(f.upto))])
+          if (pen.tip) pen.tip.material.color.set(f.down ? 0xdd3333 : 0x999999)
+          onDraw?.(t, f.upto)
+          const sim = t.unit === 's'
+          const checks = [...(d.proof?.checks || []), ...(d.sim?.checks || [])].filter((c) => c.label.startsWith(`trace ${t.name}: `))
+          hud([`Drawing ${dr.index + 1} of ${dr.traces.length} · ${t.name}`,
+            `${sim ? `t ${f.at.toFixed(1)} of ${f.end.toFixed(1)} s` : `step ${Math.round(f.at)} of ${Math.round(f.end)}`} · pen ${f.down ? 'down' : 'up'} · ${dr.speed}x`,
+            ...(checks.length ? checks.slice(0, 3).map((c) => `${c.pass ? '✓' : '✗'} ${c.label.slice(`trace ${t.name}: `.length)}`) : [`Traced from ${t.source}: the pen tip read on the paper at every sample.`])])
+        }
+        return { pick(n) { dr.pick(dr.index + n); pen = ink(dr) }, faster: () => dr.faster(), slower: () => dr.slower() }
+      }
+      if (mode === 'lapse') {
+        const tl = createTimelapse(d, d.slug)
+        let note = ''
+        v.tick = (dt) => {
+          tl.advance(dt)
+          const f = tl.frame()
+          apply(f)
+          const sp = tl.speed
+          hud([`Today    ${f.real}`, `Machine  ${f.machine}  ${f.agrees ? '✓' : '✗ needs a hand correction'}`,
+            `Speed    ${sp < 1 ? `1 day every ${1 / sp} s` : `${sp} day${sp === 1 ? '' : 's'} a second`}`])
+          const n = `${tl.spec.note} A time-lapse of the mechanism's rule, posed like its motion test${f.restOnly ? '; at this speed each day is shown at rest' : ''}.`
+          if (n !== note) { note = n; onNote?.(n) }
+        }
+        return { faster: () => tl.faster(), slower: () => tl.slower() }
+      }
       if (mode === 'use') {
         const user = USES[d.slug] ? createUser(d, d.slug) : createOperator(d, d.slug)
         const kind = USES[d.slug] ? 'use' : 'operate'
